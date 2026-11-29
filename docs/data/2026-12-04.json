@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-04",
- "actualizado": "2026-11-28T14:49:51+00:00",
+ "actualizado": "2026-11-29T14:50:19+00:00",
  "partidos": [
   {
    "id": 565882,
@@ -36,8 +36,8 @@
     ],
     "cuotas_justas": [
      1.15,
-     10.83,
-     27.05
+     10.82,
+     27.03
     ],
     "resumen": "Gana FC Bayern München (claro favorito, 87%). se esperan goles (+2.5).",
     "confianza": "alta"
@@ -47,7 +47,7 @@
      "ataque": 0.776,
      "defensa": 0.339,
      "neto": 1.115,
-     "peso": 41.7,
+     "peso": 41.6,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -110,33 +110,33 @@
    "local": "Bologna FC 1909",
    "visitante": "AS Roma",
    "prediccion": {
-    "prob_1": 0.239,
-    "prob_X": 0.253,
-    "prob_2": 0.508,
+    "prob_1": 0.243,
+    "prob_X": 0.252,
+    "prob_2": 0.505,
     "goles_esperados": [
-     1.021,
-     1.604
+     1.027,
+     1.598
     ],
     "prob_over_2_5": 0.488,
     "prob_btts": 0.513,
     "marcadores": [
      [
       "1-1",
-      0.1204
+      0.1199
      ],
      [
       "0-1",
-      0.1144
+      0.1148
      ],
      [
       "1-2",
-      0.0951
+      0.095
      ]
     ],
     "cuotas_justas": [
-     4.18,
-     3.95,
-     1.97
+     4.12,
+     3.97,
+     1.98
     ],
     "resumen": "Gana AS Roma (ligero favorito, 51%).",
     "confianza": "alta"
@@ -144,16 +144,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.098,
-     "defensa": 0.13,
-     "neto": 0.228,
-     "peso": 48.4,
+     "defensa": 0.129,
+     "neto": 0.227,
+     "peso": 48.3,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.44,
-     "defensa": 0.35,
-     "neto": 0.791,
-     "peso": 47.3,
+     "ataque": 0.441,
+     "defensa": 0.348,
+     "neto": 0.789,
+     "peso": 47.2,
      "fiable": true
     },
     "forma_local": {
@@ -223,10 +223,10 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "AS Roma es más fuerte de fondo (neto +0.79 vs +0.23): ataca ~55% más que el promedio, encaja ~30% menos. Bologna FC 1909 juega en casa (~+12% de ventaja, ya contada). Goles esperados: 1.02 – 1.60; el modelo ve marcando más a AS Roma. Y la forma reciente lo confirma: AS Roma llega mejor (4G-1E-0P vs 3G-2E-0P).",
+    "explicacion": "AS Roma es más fuerte de fondo (neto +0.79 vs +0.23): ataca ~55% más que el promedio, encaja ~29% menos. Bologna FC 1909 juega en casa (~+13% de ventaja, ya contada). Goles esperados: 1.03 – 1.60; el modelo ve marcando más a AS Roma. Y la forma reciente lo confirma: AS Roma llega mejor (4G-1E-0P vs 3G-2E-0P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.761,
+     "prob": 0.757,
      "por_que": "Doble oportunidad: cubre que Bologna FC 1909 no gane. El escenario que queda afuera (gane Bologna FC 1909) es el menos probable (24%), así que el mercado se cumple ~76% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -242,19 +242,19 @@
    "local": "Toulouse FC",
    "visitante": "Paris Saint-Germain FC",
    "prediccion": {
-    "prob_1": 0.204,
-    "prob_X": 0.227,
-    "prob_2": 0.569,
+    "prob_1": 0.201,
+    "prob_X": 0.229,
+    "prob_2": 0.57,
     "goles_esperados": [
-     1.073,
-     1.924
+     1.046,
+     1.903
     ],
-    "prob_over_2_5": 0.576,
-    "prob_btts": 0.565,
+    "prob_over_2_5": 0.565,
+    "prob_btts": 0.555,
     "marcadores": [
      [
       "1-1",
-      0.1065
+      0.1078
      ],
      [
       "1-2",
@@ -262,30 +262,30 @@
      ],
      [
       "0-1",
-      0.0927
+      0.0961
      ]
     ],
     "cuotas_justas": [
-     4.89,
-     4.4,
-     1.76
+     4.97,
+     4.37,
+     1.75
     ],
     "resumen": "Gana Paris Saint-Germain FC (claro favorito, 57%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.054,
-     "defensa": 0.086,
+     "ataque": 0.045,
+     "defensa": 0.094,
      "neto": 0.14,
      "peso": 41.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.543,
-     "defensa": 0.385,
-     "neto": 0.928,
-     "peso": 42.3,
+     "ataque": 0.532,
+     "defensa": 0.409,
+     "neto": 0.942,
+     "peso": 43.2,
      "fiable": true
     },
     "forma_local": {
@@ -308,8 +308,8 @@
      "g": 5,
      "e": 0,
      "p": 0,
-     "gf": 14,
-     "gc": 4,
+     "gf": 13,
+     "gc": 3,
      "racha": [
       "G",
       "G",
@@ -355,14 +355,14 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "Paris Saint-Germain FC es más fuerte de fondo (neto +0.93 vs +0.14): ataca ~72% más que el promedio, encaja ~32% menos. Toulouse FC juega en casa (~+23% de ventaja, ya contada). Goles esperados: 1.07 – 1.92; el modelo ve marcando más a Paris Saint-Germain FC. Y la forma reciente lo confirma: Paris Saint-Germain FC llega mejor (5G-0E-0P vs 2G-2E-1P).",
+    "explicacion": "Paris Saint-Germain FC es más fuerte de fondo (neto +0.94 vs +0.14): ataca ~70% más que el promedio, encaja ~34% menos. Toulouse FC juega en casa (~+23% de ventaja, ya contada). Goles esperados: 1.05 – 1.90; el modelo ve marcando más a Paris Saint-Germain FC. Y la forma reciente lo confirma: Paris Saint-Germain FC llega mejor (5G-0E-0P vs 2G-2E-1P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.796,
+     "prob": 0.799,
      "por_que": "Doble oportunidad: cubre que Toulouse FC no gane. El escenario que queda afuera (gane Toulouse FC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.804
+      "prob": 0.797
      },
      "confianza": "alta"
     }
@@ -377,64 +377,64 @@
    "local": "Deportivo Alavés",
    "visitante": "RCD Espanyol de Barcelona",
    "prediccion": {
-    "prob_1": 0.432,
-    "prob_X": 0.294,
-    "prob_2": 0.274,
+    "prob_1": 0.441,
+    "prob_X": 0.292,
+    "prob_2": 0.267,
     "goles_esperados": [
-     1.272,
-     0.955
+     1.287,
+     0.937
     ],
-    "prob_over_2_5": 0.385,
-    "prob_btts": 0.448,
+    "prob_over_2_5": 0.384,
+    "prob_btts": 0.444,
     "marcadores": [
      [
-      "1-1",
-      0.1359
+      "1-0",
+      0.1352
      ],
      [
-      "1-0",
-      0.1323
+      "1-1",
+      0.1345
      ],
      [
       "0-0",
-      0.1127
+      0.1122
      ]
     ],
     "cuotas_justas": [
-     2.32,
-     3.4,
-     3.65
+     2.27,
+     3.43,
+     3.74
     ],
-    "resumen": "Gana Deportivo Alavés (ligero favorito, 43%). pocos goles (-2.5).",
+    "resumen": "Gana Deportivo Alavés (ligero favorito, 44%). pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.041,
-     "defensa": 0.04,
-     "neto": -0.001,
-     "peso": 48.0,
+     "ataque": -0.03,
+     "defensa": 0.065,
+     "neto": 0.036,
+     "peso": 48.9,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.109,
-     "defensa": 0.095,
-     "neto": -0.014,
-     "peso": 42.9,
+     "ataque": -0.119,
+     "defensa": 0.102,
+     "neto": -0.017,
+     "peso": 42.8,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 1,
+     "g": 2,
      "e": 2,
-     "p": 2,
-     "gf": 6,
-     "gc": 10,
+     "p": 1,
+     "gf": 7,
+     "gc": 9,
      "racha": [
-      "P",
       "E",
       "P",
       "E",
+      "G",
       "G"
      ]
     },
@@ -483,14 +483,14 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.00 vs -0.01). Deportivo Alavés juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.27 – 0.95; el modelo ve marcando más a Deportivo Alavés. También parejos en forma (1G-2E-2P vs 2G-1E-2P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.04 vs -0.02). Deportivo Alavés juega en casa (~+30% de ventaja, ya contada). Goles esperados: 1.29 – 0.94; el modelo ve marcando más a Deportivo Alavés. También parejos en forma (2G-2E-1P vs 2G-1E-2P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.615,
-     "por_que": "Pocos goles esperados en total (1.27 + 0.95 = 2.23). El modelo ve el partido cerrado (62% al under).",
+     "prob": 0.616,
+     "por_que": "Pocos goles esperados en total (1.29 + 0.94 = 2.22). El modelo ve el partido cerrado (62% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.814
+      "prob": 0.815
      },
      "confianza": "alta"
     }
