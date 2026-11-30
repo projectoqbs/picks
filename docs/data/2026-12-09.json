@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-09",
- "actualizado": "2026-11-29T14:50:19+00:00",
+ "actualizado": "2026-11-30T17:55:57+00:00",
  "partidos": [
   {
    "id": 575422,
@@ -16,9 +16,9 @@
     "prob_2": 0.475,
     "goles_esperados": [
      1.85,
-     2.202
+     2.203
     ],
-    "prob_over_2_5": 0.769,
+    "prob_over_2_5": 0.77,
     "prob_btts": 0.74,
     "marcadores": [
      [
@@ -92,7 +92,7 @@
     "explicacion": "Como 1907 es más fuerte de fondo (neto +0.73 vs +0.28): ataca ~90% más que el promedio. Real Betis Balompié juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.85 – 2.20; el modelo ve marcando más a Como 1907. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento. El modelo tiene pocos datos de Real Betis Balompié: tomalo con pinzas.",
     "recomendacion": {
      "mercado": "Más de 2.5 goles",
-     "prob": 0.769,
+     "prob": 0.77,
      "por_que": "Bastantes goles esperados (1.85 + 2.20 = 4.05). Probabilidad al over: 77%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
@@ -118,16 +118,16 @@
      0.759,
      1.604
     ],
-    "prob_over_2_5": 0.421,
+    "prob_over_2_5": 0.42,
     "prob_btts": 0.41,
     "marcadores": [
      [
       "0-1",
-      0.166
+      0.1661
      ],
      [
       "0-2",
-      0.1212
+      0.1211
      ],
      [
       "1-1",
@@ -135,7 +135,7 @@
      ]
     ],
     "cuotas_justas": [
-     5.25,
+     5.24,
      4.57,
      1.69
     ],
@@ -147,13 +147,13 @@
     "fuerza_local": {
      "ataque": -0.703,
      "defensa": -0.506,
-     "neto": -1.21,
+     "neto": -1.209,
      "peso": 6.6,
      "fiable": false
     },
     "fuerza_visitante": {
      "ataque": -0.325,
-     "defensa": 0.14,
+     "defensa": 0.139,
      "neto": -0.186,
      "peso": 7.3,
      "fiable": false
@@ -211,50 +211,50 @@
    "local": "Rayo Vallecano de Madrid",
    "visitante": "Athletic Club",
    "prediccion": {
-    "prob_1": 0.364,
-    "prob_X": 0.299,
-    "prob_2": 0.337,
+    "prob_1": 0.36,
+    "prob_X": 0.301,
+    "prob_2": 0.339,
     "goles_esperados": [
-     1.127,
-     1.073
+     1.119,
+     1.076
     ],
-    "prob_over_2_5": 0.377,
-    "prob_btts": 0.449,
+    "prob_over_2_5": 0.376,
+    "prob_btts": 0.448,
     "marcadores": [
      [
       "1-1",
-      0.1381
+      0.1386
      ],
      [
       "1-0",
-      0.1208
+      0.1201
      ],
      [
       "0-0",
-      0.115
+      0.116
      ]
     ],
     "cuotas_justas": [
-     2.75,
-     3.34,
-     2.97
+     2.77,
+     3.32,
+     2.95
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.117,
-     "defensa": 0.125,
-     "neto": 0.007,
-     "peso": 48.1,
+     "ataque": -0.118,
+     "defensa": 0.13,
+     "neto": 0.012,
+     "peso": 48.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.075,
-     "defensa": 0.147,
-     "neto": 0.223,
-     "peso": 48.1,
+     "ataque": 0.074,
+     "defensa": 0.153,
+     "neto": 0.227,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -324,11 +324,11 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Athletic Club es más fuerte de fondo (neto +0.22 vs +0.01): encaja ~14% menos. Rayo Vallecano de Madrid juega en casa (~+30% de ventaja, ya contada). Goles esperados: 1.13 – 1.07; el modelo ve marcando más a Rayo Vallecano de Madrid. Y la forma reciente lo confirma: Athletic Club llega mejor (3G-1E-1P vs 2G-0E-3P).",
+    "explicacion": "Athletic Club es más fuerte de fondo (neto +0.23 vs +0.01): encaja ~14% menos. Rayo Vallecano de Madrid juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.12 – 1.08; el modelo ve marcando más a Rayo Vallecano de Madrid. Y la forma reciente lo confirma: Athletic Club llega mejor (3G-1E-1P vs 2G-0E-3P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.623,
-     "por_que": "Pocos goles esperados en total (1.13 + 1.07 = 2.20). El modelo ve el partido cerrado (62% al under).",
+     "prob": 0.624,
+     "por_que": "Pocos goles esperados en total (1.12 + 1.08 = 2.20); la defensa de Athletic Club aprieta. El modelo ve el partido cerrado (62% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
       "prob": 0.82
@@ -380,9 +380,9 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.364,
-     "defensa": 0.715,
-     "neto": 1.079,
-     "peso": 18.4,
+     "defensa": 0.714,
+     "neto": 1.078,
+     "peso": 18.3,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -501,7 +501,7 @@
     },
     "fuerza_visitante": {
      "ataque": 0.153,
-     "defensa": 0.323,
+     "defensa": 0.322,
      "neto": 0.476,
      "peso": 15.0,
      "fiable": true
@@ -572,7 +572,7 @@
     "prob_2": 0.493,
     "goles_esperados": [
      1.453,
-     1.896
+     1.897
     ],
     "prob_over_2_5": 0.65,
     "prob_btts": 0.638,
@@ -600,15 +600,15 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.052,
-     "defensa": -0.044,
+     "ataque": 0.051,
+     "defensa": -0.045,
      "neto": 0.007,
-     "peso": 12.8,
+     "peso": 12.7,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.304,
-     "defensa": 0.245,
+     "defensa": 0.244,
      "neto": 0.548,
      "peso": 17.5,
      "fiable": true
@@ -705,7 +705,7 @@
     "resumen": "Gana Liverpool FC (claro favorito, 69%). se esperan goles (+2.5).",
     "confianza": "baja"
    },
-   "nota": "pocos datos: 'FC Porto' solo tiene 5.7 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
+   "nota": "pocos datos: 'FC Porto' solo tiene 5.6 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
    "analisis": {
     "fuerza_local": {
      "ataque": 0.424,
@@ -718,7 +718,7 @@
      "ataque": 0.008,
      "defensa": 0.106,
      "neto": 0.114,
-     "peso": 5.7,
+     "peso": 5.6,
      "fiable": false
     },
     "forma_local": {
@@ -794,7 +794,7 @@
      ],
      [
       "0-2",
-      0.0699
+      0.0698
      ]
     ],
     "cuotas_justas": [
@@ -805,17 +805,17 @@
     "resumen": "Gana FK Bodø/Glimt (claro favorito, 65%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "baja"
    },
-   "nota": "pocos datos: 'Racing Club de Lens' solo tiene 5.4 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
+   "nota": "pocos datos: 'Racing Club de Lens' solo tiene 5.3 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
    "analisis": {
     "fuerza_local": {
      "ataque": -0.28,
      "defensa": -0.611,
      "neto": -0.891,
-     "peso": 5.4,
+     "peso": 5.3,
      "fiable": false
     },
     "fuerza_visitante": {
-     "ataque": 0.023,
+     "ataque": 0.022,
      "defensa": 0.027,
      "neto": 0.049,
      "peso": 11.0,
@@ -878,7 +878,7 @@
     "prob_X": 0.159,
     "prob_2": 0.214,
     "goles_esperados": [
-     2.711,
+     2.712,
      1.56
     ],
     "prob_over_2_5": 0.799,
@@ -894,12 +894,12 @@
      ],
      [
       "2-2",
-      0.0625
+      0.0624
      ]
     ],
     "cuotas_justas": [
      1.59,
-     6.3,
+     6.31,
      4.68
     ],
     "resumen": "Gana LASK Linz (claro favorito, 63%). se esperan goles (+2.5). ambos marcan.",
@@ -978,7 +978,7 @@
     "prob_X": 0.22,
     "prob_2": 0.335,
     "goles_esperados": [
-     1.521,
+     1.522,
      1.278
     ],
     "prob_over_2_5": 0.53,
@@ -986,7 +986,7 @@
     "marcadores": [
      [
       "1-0",
-      0.1081
+      0.108
      ],
      [
       "1-1",
@@ -994,13 +994,13 @@
      ],
      [
       "0-1",
-      0.0933
+      0.0932
      ]
     ],
     "cuotas_justas": [
      2.25,
      4.55,
-     2.98
+     2.99
     ],
     "resumen": "Gana VfB Stuttgart (ligero favorito, 45%).",
     "confianza": "baja"
@@ -1009,7 +1009,7 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.094,
-     "defensa": 0.094,
+     "defensa": 0.095,
      "neto": 0.001,
      "peso": 6.6,
      "fiable": false

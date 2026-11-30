@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-07",
- "actualizado": "2026-11-29T14:50:19+00:00",
+ "actualizado": "2026-11-30T17:55:57+00:00",
  "partidos": [
   {
    "id": 558506,
@@ -11,33 +11,33 @@
    "local": "Venezia FC",
    "visitante": "US Sassuolo Calcio",
    "prediccion": {
-    "prob_1": 0.3,
-    "prob_X": 0.268,
-    "prob_2": 0.432,
+    "prob_1": 0.298,
+    "prob_X": 0.274,
+    "prob_2": 0.428,
     "goles_esperados": [
-     1.121,
-     1.401
+     1.094,
+     1.366
     ],
-    "prob_over_2_5": 0.462,
-    "prob_btts": 0.509,
+    "prob_over_2_5": 0.446,
+    "prob_btts": 0.497,
     "marcadores": [
      [
       "1-1",
-      0.1272
+      0.1298
      ],
      [
       "0-1",
-      0.1115
+      0.1146
      ],
      [
       "1-0",
-      0.089
+      0.0914
      ]
     ],
     "cuotas_justas": [
-     3.33,
-     3.74,
-     2.31
+     3.35,
+     3.65,
+     2.34
     ],
     "resumen": "Gana US Sassuolo Calcio (ligero favorito, 43%).",
     "confianza": "alta"
@@ -45,16 +45,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.405,
-     "defensa": -0.149,
-     "neto": -0.554,
+     "defensa": -0.15,
+     "neto": -0.555,
      "peso": 22.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.032,
-     "defensa": -0.243,
-     "neto": -0.211,
-     "peso": 36.9,
+     "ataque": 0.012,
+     "defensa": -0.217,
+     "neto": -0.205,
+     "peso": 37.8,
      "fiable": true
     },
     "forma_local": {
@@ -75,25 +75,28 @@
     "forma_visitante": {
      "pj": 5,
      "g": 0,
-     "e": 0,
-     "p": 5,
+     "e": 1,
+     "p": 4,
      "gf": 4,
-     "gc": 17,
+     "gc": 15,
      "racha": [
       "P",
       "P",
       "P",
       "P",
-      "P"
+      "E"
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "US Sassuolo Calcio es más fuerte de fondo (neto -0.21 vs -0.55): es más completo en general. Venezia FC juega en casa (~+13% de ventaja, ya contada). Goles esperados: 1.12 – 1.40; el modelo ve marcando más a US Sassuolo Calcio. Pero ojo: en forma reciente Venezia FC llega mejor que US Sassuolo Calcio, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "US Sassuolo Calcio es más fuerte de fondo (neto -0.20 vs -0.56): es más completo en general. Venezia FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.09 – 1.37; el modelo ve marcando más a US Sassuolo Calcio. Pero ojo: en forma reciente Venezia FC llega mejor que US Sassuolo Calcio, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.7,
+     "prob": 0.702,
      "por_que": "Doble oportunidad: cubre que Venezia FC no gane. El escenario que queda afuera (gane Venezia FC) es el menos probable (30%), así que el mercado se cumple ~70% de las veces.",
-     "alternativa": null,
+     "alternativa": {
+      "mercado": "Menos de 2.5 goles",
+      "prob": 0.554
+     },
      "confianza": "alta"
     }
    }
@@ -107,50 +110,50 @@
    "local": "ACF Fiorentina",
    "visitante": "Cagliari Calcio",
    "prediccion": {
-    "prob_1": 0.47,
-    "prob_X": 0.261,
-    "prob_2": 0.269,
+    "prob_1": 0.472,
+    "prob_X": 0.263,
+    "prob_2": 0.266,
     "goles_esperados": [
-     1.494,
-     1.064
+     1.501,
+     1.06
     ],
-    "prob_over_2_5": 0.471,
-    "prob_btts": 0.509,
+    "prob_over_2_5": 0.472,
+    "prob_btts": 0.51,
     "marcadores": [
      [
       "1-1",
-      0.1242
+      0.1249
      ],
      [
       "1-0",
-      0.1147
+      0.114
      ],
      [
       "2-1",
-      0.092
+      0.0922
      ]
     ],
     "cuotas_justas": [
-     2.13,
-     3.83,
-     3.72
+     2.12,
+     3.81,
+     3.76
     ],
     "resumen": "Gana ACF Fiorentina (ligero favorito, 47%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.078,
-     "defensa": -0.056,
+     "ataque": 0.08,
+     "defensa": -0.058,
      "neto": 0.022,
-     "peso": 48.3,
+     "peso": 48.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.151,
+     "ataque": -0.15,
      "defensa": -0.047,
-     "neto": -0.198,
-     "peso": 47.2,
+     "neto": -0.197,
+     "peso": 47.1,
      "fiable": true
     },
     "forma_local": {
@@ -220,10 +223,10 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "ACF Fiorentina es más fuerte de fondo (neto +0.02 vs -0.20): es más completo en general. ACF Fiorentina juega en casa (~+13% de ventaja, ya contada). Goles esperados: 1.49 – 1.06; el modelo ve marcando más a ACF Fiorentina. Y la forma reciente lo confirma: ACF Fiorentina llega mejor (1G-2E-2P vs 1G-0E-4P).",
+    "explicacion": "ACF Fiorentina es más fuerte de fondo (neto +0.02 vs -0.20): es más completo en general. ACF Fiorentina juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.50 – 1.06; el modelo ve marcando más a ACF Fiorentina. Y la forma reciente lo confirma: ACF Fiorentina llega mejor (1G-2E-2P vs 1G-0E-4P).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.731,
+     "prob": 0.734,
      "por_que": "Doble oportunidad: cubre que ACF Fiorentina no pierda. El escenario que queda afuera (gane Cagliari Calcio) es el menos probable (27%), así que el mercado se cumple ~73% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -239,65 +242,65 @@
    "local": "Sevilla FC",
    "visitante": "Málaga CF",
    "prediccion": {
-    "prob_1": 0.63,
-    "prob_X": 0.214,
-    "prob_2": 0.156,
+    "prob_1": 0.646,
+    "prob_X": 0.207,
+    "prob_2": 0.147,
     "goles_esperados": [
-     1.997,
+     2.077,
      0.886
     ],
-    "prob_over_2_5": 0.55,
-    "prob_btts": 0.511,
+    "prob_over_2_5": 0.568,
+    "prob_btts": 0.517,
     "marcadores": [
      [
       "2-0",
-      0.1116
+      0.1115
      ],
      [
       "1-0",
-      0.1087
+      0.1041
      ],
      [
-      "1-1",
-      0.102
+      "2-1",
+      0.0987
      ]
     ],
     "cuotas_justas": [
-     1.59,
-     4.66,
-     6.42
+     1.55,
+     4.83,
+     6.79
     ],
-    "resumen": "Gana Sevilla FC (claro favorito, 63%).",
+    "resumen": "Gana Sevilla FC (claro favorito, 65%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.019,
-     "defensa": -0.045,
-     "neto": -0.026,
-     "peso": 48.0,
+     "ataque": 0.06,
+     "defensa": -0.043,
+     "neto": 0.017,
+     "peso": 48.9,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.285,
-     "defensa": -0.29,
-     "neto": -0.575,
+     "ataque": -0.293,
+     "defensa": -0.288,
+     "neto": -0.582,
      "peso": 12.6,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 1,
+     "g": 2,
      "e": 2,
-     "p": 2,
-     "gf": 5,
-     "gc": 8,
+     "p": 1,
+     "gf": 8,
+     "gc": 6,
      "racha": [
-      "P",
       "G",
       "P",
       "E",
-      "E"
+      "E",
+      "G"
      ]
     },
     "forma_visitante": {
@@ -316,14 +319,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Sevilla FC es más fuerte de fondo (neto -0.03 vs -0.57): es más completo en general. Sevilla FC juega en casa (~+30% de ventaja, ya contada). Goles esperados: 2.00 – 0.89; el modelo ve marcando más a Sevilla FC. Y la forma reciente lo confirma: Sevilla FC llega mejor (1G-2E-2P vs 0G-1E-4P).",
+    "explicacion": "Sevilla FC es más fuerte de fondo (neto +0.02 vs -0.58): es más completo en general. Sevilla FC juega en casa (~+29% de ventaja, ya contada). Goles esperados: 2.08 – 0.89; el modelo ve marcando más a Sevilla FC. Y la forma reciente lo confirma: Sevilla FC llega mejor (2G-2E-1P vs 0G-1E-4P).",
     "recomendacion": {
-     "mercado": "1X",
-     "prob": 0.844,
-     "por_que": "Doble oportunidad: cubre que Sevilla FC no pierda. El escenario que queda afuera (gane Málaga CF) es el menos probable (16%), así que el mercado se cumple ~84% de las veces.",
+     "mercado": "1",
+     "prob": 0.646,
+     "por_que": "Sevilla FC es favorito en casa: marca más (2.08 vs 0.89) y es más fuerte de fondo (neto +0.02 vs -0.58). Probabilidad: 65%.",
      "alternativa": {
-      "mercado": "Más de 1.5 goles",
-      "prob": 0.786
+      "mercado": "1X",
+      "prob": 0.853
      },
      "confianza": "alta"
     }

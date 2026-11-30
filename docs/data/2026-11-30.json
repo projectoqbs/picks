@@ -1,6 +1,6 @@
 {
  "fecha": "2026-11-30",
- "actualizado": "2026-11-29T14:50:19+00:00",
+ "actualizado": "2026-11-30T17:55:57+00:00",
  "partidos": [
   {
    "id": 558516,
@@ -11,50 +11,50 @@
    "local": "US Lecce",
    "visitante": "Atalanta BC",
    "prediccion": {
-    "prob_1": 0.172,
-    "prob_X": 0.235,
-    "prob_2": 0.593,
+    "prob_1": 0.173,
+    "prob_X": 0.237,
+    "prob_2": 0.589,
     "goles_esperados": [
-     0.822,
-     1.749
+     0.826,
+     1.741
     ],
-    "prob_over_2_5": 0.474,
-    "prob_btts": 0.464,
+    "prob_over_2_5": 0.473,
+    "prob_btts": 0.465,
     "marcadores": [
      [
       "0-1",
-      0.1328
+      0.1319
      ],
      [
       "0-2",
-      0.1169
+      0.1163
      ],
      [
       "1-1",
-      0.1108
+      0.1122
      ]
     ],
     "cuotas_justas": [
-     5.8,
-     4.26,
-     1.69
+     5.77,
+     4.21,
+     1.7
     ],
     "resumen": "Gana Atalanta BC (claro favorito, 59%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.368,
+     "ataque": -0.367,
      "defensa": -0.11,
      "neto": -0.477,
-     "peso": 47.2,
+     "peso": 47.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.293,
-     "defensa": 0.104,
+     "ataque": 0.294,
+     "defensa": 0.103,
      "neto": 0.397,
-     "peso": 47.3,
+     "peso": 47.2,
      "fiable": true
     },
     "forma_local": {
@@ -124,14 +124,14 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "Atalanta BC es más fuerte de fondo (neto +0.40 vs -0.48): ataca ~34% más que el promedio, encaja ~10% menos. US Lecce juega en casa (~+13% de ventaja, ya contada). Goles esperados: 0.82 – 1.75; el modelo ve marcando más a Atalanta BC. Y la forma reciente lo confirma: Atalanta BC llega mejor (1G-3E-1P vs 0G-1E-4P).",
+    "explicacion": "Atalanta BC es más fuerte de fondo (neto +0.40 vs -0.48): ataca ~34% más que el promedio, encaja ~10% menos. US Lecce juega en casa (~+14% de ventaja, ya contada). Goles esperados: 0.83 – 1.74; el modelo ve marcando más a Atalanta BC. Y la forma reciente lo confirma: Atalanta BC llega mejor (1G-3E-1P vs 0G-1E-4P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.828,
+     "prob": 0.827,
      "por_que": "Doble oportunidad: cubre que US Lecce no gane. El escenario que queda afuera (gane US Lecce) es el menos probable (17%), así que el mercado se cumple ~83% de las veces.",
      "alternativa": {
       "mercado": "2",
-      "prob": 0.593
+      "prob": 0.589
      },
      "confianza": "alta"
     }
@@ -146,50 +146,50 @@
    "local": "Cagliari Calcio",
    "visitante": "AC Milan",
    "prediccion": {
-    "prob_1": 0.203,
-    "prob_X": 0.241,
-    "prob_2": 0.555,
+    "prob_1": 0.205,
+    "prob_X": 0.244,
+    "prob_2": 0.551,
     "goles_esperados": [
-     0.929,
-     1.704
+     0.933,
+     1.696
     ],
-    "prob_over_2_5": 0.49,
-    "prob_btts": 0.496,
+    "prob_over_2_5": 0.489,
+    "prob_btts": 0.497,
     "marcadores": [
      [
       "0-1",
-      0.1215
+      0.1205
      ],
      [
       "1-1",
-      0.1147
+      0.116
      ],
      [
       "0-2",
-      0.1043
+      0.1037
      ]
     ],
     "cuotas_justas": [
-     4.92,
-     4.14,
-     1.8
+     4.89,
+     4.1,
+     1.81
     ],
-    "resumen": "Gana AC Milan (claro favorito, 56%).",
+    "resumen": "Gana AC Milan (claro favorito, 55%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.151,
+     "ataque": -0.15,
      "defensa": -0.047,
-     "neto": -0.198,
-     "peso": 47.2,
+     "neto": -0.197,
+     "peso": 47.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.329,
-     "defensa": 0.198,
-     "neto": 0.528,
-     "peso": 47.3,
+     "ataque": 0.331,
+     "defensa": 0.197,
+     "neto": 0.529,
+     "peso": 47.2,
      "fiable": true
     },
     "forma_local": {
@@ -259,14 +259,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "AC Milan es más fuerte de fondo (neto +0.53 vs -0.20): ataca ~39% más que el promedio, encaja ~18% menos. Cagliari Calcio juega en casa (~+13% de ventaja, ya contada). Goles esperados: 0.93 – 1.70; el modelo ve marcando más a AC Milan. Y la forma reciente lo confirma: AC Milan llega mejor (4G-0E-1P vs 1G-0E-4P).",
+    "explicacion": "AC Milan es más fuerte de fondo (neto +0.53 vs -0.20): ataca ~39% más que el promedio, encaja ~18% menos. Cagliari Calcio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 0.93 – 1.70; el modelo ve marcando más a AC Milan. Y la forma reciente lo confirma: AC Milan llega mejor (4G-0E-1P vs 1G-0E-4P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.797,
+     "prob": 0.795,
      "por_que": "Doble oportunidad: cubre que Cagliari Calcio no gane. El escenario que queda afuera (gane Cagliari Calcio) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": {
       "mercado": "2",
-      "prob": 0.555
+      "prob": 0.551
      },
      "confianza": "alta"
     }
@@ -281,50 +281,50 @@
    "local": "RCD Espanyol de Barcelona",
    "visitante": "Getafe CF",
    "prediccion": {
-    "prob_1": 0.436,
-    "prob_X": 0.332,
-    "prob_2": 0.231,
+    "prob_1": 0.432,
+    "prob_X": 0.335,
+    "prob_2": 0.233,
     "goles_esperados": [
-     1.069,
-     0.694
+     1.058,
+     0.695
     ],
-    "prob_over_2_5": 0.26,
-    "prob_btts": 0.333,
+    "prob_over_2_5": 0.257,
+    "prob_btts": 0.331,
     "marcadores": [
      [
       "1-0",
-      0.1794
+      0.179
      ],
      [
       "0-0",
-      0.1754
+      0.1776
      ],
      [
       "1-1",
-      0.1312
+      0.1317
      ]
     ],
     "cuotas_justas": [
-     2.29,
-     3.01,
-     4.32
+     2.31,
+     2.99,
+     4.29
     ],
-    "resumen": "Gana RCD Espanyol de Barcelona (ligero favorito, 44%). pocos goles (-2.5).",
+    "resumen": "Gana RCD Espanyol de Barcelona (ligero favorito, 43%). pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.119,
-     "defensa": 0.102,
-     "neto": -0.017,
-     "peso": 42.8,
+     "ataque": -0.123,
+     "defensa": 0.108,
+     "neto": -0.015,
+     "peso": 42.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.382,
-     "defensa": 0.198,
-     "neto": -0.185,
-     "peso": 48.0,
+     "ataque": -0.385,
+     "defensa": 0.204,
+     "neto": -0.181,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -387,14 +387,14 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "RCD Espanyol de Barcelona es más fuerte de fondo (neto -0.02 vs -0.18): encaja ~10% menos. RCD Espanyol de Barcelona juega en casa (~+30% de ventaja, ya contada). Goles esperados: 1.07 – 0.69; el modelo ve marcando más a RCD Espanyol de Barcelona. Y la forma reciente lo confirma: RCD Espanyol de Barcelona llega mejor (2G-1E-2P vs 1G-1E-3P).",
+    "explicacion": "RCD Espanyol de Barcelona es más fuerte de fondo (neto -0.01 vs -0.18): encaja ~10% menos. RCD Espanyol de Barcelona juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.06 – 0.69; el modelo ve marcando más a RCD Espanyol de Barcelona. Y la forma reciente lo confirma: RCD Espanyol de Barcelona llega mejor (2G-1E-2P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.741,
-     "por_que": "Pocos goles esperados en total (1.07 + 0.69 = 1.76); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (74% al under).",
+     "prob": 0.743,
+     "por_que": "Pocos goles esperados en total (1.06 + 0.69 = 1.75); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (74% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.897
+      "prob": 0.899
      },
      "confianza": "alta"
     }

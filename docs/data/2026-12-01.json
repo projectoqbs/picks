@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-01",
- "actualizado": "2026-11-29T14:50:19+00:00",
+ "actualizado": "2026-11-30T17:55:57+00:00",
  "partidos": [
   {
    "id": 560668,
@@ -11,19 +11,19 @@
    "local": "Coventry City FC",
    "visitante": "Ipswich Town FC",
    "prediccion": {
-    "prob_1": 0.478,
+    "prob_1": 0.473,
     "prob_X": 0.232,
-    "prob_2": 0.29,
+    "prob_2": 0.295,
     "goles_esperados": [
-     1.969,
-     1.509
+     1.943,
+     1.508
     ],
-    "prob_over_2_5": 0.675,
-    "prob_btts": 0.677,
+    "prob_over_2_5": 0.67,
+    "prob_btts": 0.673,
     "marcadores": [
      [
       "1-1",
-      0.0988
+      0.0993
      ],
      [
       "2-1",
@@ -31,30 +31,30 @@
      ],
      [
       "1-2",
-      0.0692
+      0.07
      ]
     ],
     "cuotas_justas": [
-     2.09,
+     2.11,
      4.31,
-     3.45
+     3.39
     ],
-    "resumen": "Gana Coventry City FC (ligero favorito, 48%). se esperan goles (+2.5). ambos marcan.",
+    "resumen": "Gana Coventry City FC (ligero favorito, 47%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.065,
-     "defensa": -0.272,
-     "neto": -0.337,
+     "ataque": -0.071,
+     "defensa": -0.265,
+     "neto": -0.336,
      "peso": 10.9,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.082,
-     "defensa": -0.327,
-     "neto": -0.409,
-     "peso": 21.3,
+     "ataque": -0.088,
+     "defensa": -0.318,
+     "neto": -0.405,
+     "peso": 21.2,
      "fiable": true
     },
     "forma_local": {
@@ -88,14 +88,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.34 vs -0.41). Coventry City FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.97 – 1.51; el modelo ve marcando más a Coventry City FC. En forma reciente pinta algo mejor Coventry City FC (2G-0E-3P vs 0G-3E-2P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.34 vs -0.41). Coventry City FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.94 – 1.51; el modelo ve marcando más a Coventry City FC. En forma reciente pinta algo mejor Coventry City FC (2G-0E-3P vs 0G-3E-2P en 5).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
-     "prob": 0.677,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.97 y 1.51. Probabilidad: 68%.",
+     "prob": 0.673,
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.94 y 1.51. Probabilidad: 67%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.869
+      "prob": 0.865
      },
      "confianza": "alta"
     }
