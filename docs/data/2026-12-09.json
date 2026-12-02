@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-09",
- "actualizado": "2026-11-30T17:55:57+00:00",
+ "actualizado": "2026-12-02T00:48:49+00:00",
  "partidos": [
   {
    "id": 575422,
@@ -16,9 +16,9 @@
     "prob_2": 0.475,
     "goles_esperados": [
      1.85,
-     2.203
+     2.202
     ],
-    "prob_over_2_5": 0.77,
+    "prob_over_2_5": 0.769,
     "prob_btts": 0.74,
     "marcadores": [
      [
@@ -54,7 +54,7 @@
     "fuerza_visitante": {
      "ataque": 0.641,
      "defensa": 0.09,
-     "neto": 0.731,
+     "neto": 0.73,
      "peso": 4.6,
      "fiable": false
     },
@@ -92,7 +92,7 @@
     "explicacion": "Como 1907 es más fuerte de fondo (neto +0.73 vs +0.28): ataca ~90% más que el promedio. Real Betis Balompié juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.85 – 2.20; el modelo ve marcando más a Como 1907. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento. El modelo tiene pocos datos de Real Betis Balompié: tomalo con pinzas.",
     "recomendacion": {
      "mercado": "Más de 2.5 goles",
-     "prob": 0.77,
+     "prob": 0.769,
      "por_que": "Bastantes goles esperados (1.85 + 2.20 = 4.05). Probabilidad al over: 77%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
@@ -118,12 +118,12 @@
      0.759,
      1.604
     ],
-    "prob_over_2_5": 0.42,
+    "prob_over_2_5": 0.421,
     "prob_btts": 0.41,
     "marcadores": [
      [
       "0-1",
-      0.1661
+      0.166
      ],
      [
       "0-2",
@@ -215,19 +215,19 @@
     "prob_X": 0.301,
     "prob_2": 0.339,
     "goles_esperados": [
-     1.119,
-     1.076
+     1.121,
+     1.078
     ],
-    "prob_over_2_5": 0.376,
-    "prob_btts": 0.448,
+    "prob_over_2_5": 0.377,
+    "prob_btts": 0.45,
     "marcadores": [
      [
       "1-1",
-      0.1386
+      0.139
      ],
      [
       "1-0",
-      0.1201
+      0.1194
      ],
      [
       "0-0",
@@ -235,7 +235,7 @@
      ]
     ],
     "cuotas_justas": [
-     2.77,
+     2.78,
      3.32,
      2.95
     ],
@@ -244,17 +244,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.118,
-     "defensa": 0.13,
-     "neto": 0.012,
-     "peso": 48.0,
+     "ataque": -0.117,
+     "defensa": 0.129,
+     "neto": 0.013,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.074,
-     "defensa": 0.153,
+     "ataque": 0.076,
+     "defensa": 0.151,
      "neto": 0.227,
-     "peso": 47.9,
+     "peso": 47.8,
      "fiable": true
     },
     "forma_local": {
@@ -327,7 +327,7 @@
     "explicacion": "Athletic Club es más fuerte de fondo (neto +0.23 vs +0.01): encaja ~14% menos. Rayo Vallecano de Madrid juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.12 – 1.08; el modelo ve marcando más a Rayo Vallecano de Madrid. Y la forma reciente lo confirma: Athletic Club llega mejor (3G-1E-1P vs 2G-0E-3P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.624,
+     "prob": 0.623,
      "por_que": "Pocos goles esperados en total (1.12 + 1.08 = 2.20); la defensa de Athletic Club aprieta. El modelo ve el partido cerrado (62% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
@@ -386,10 +386,10 @@
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.617,
+     "ataque": 0.616,
      "defensa": 0.123,
      "neto": 0.739,
-     "peso": 17.9,
+     "peso": 17.8,
      "fiable": true
     },
     "forma_local": {
@@ -495,14 +495,14 @@
     "fuerza_local": {
      "ataque": 0.212,
      "defensa": 0.183,
-     "neto": 0.395,
-     "peso": 15.4,
+     "neto": 0.394,
+     "peso": 15.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.153,
      "defensa": 0.322,
-     "neto": 0.476,
+     "neto": 0.475,
      "peso": 15.0,
      "fiable": true
     },
@@ -545,7 +545,7 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.40 vs +0.48). Borussia Dortmund juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.58 – 1.30; el modelo ve marcando más a Borussia Dortmund. También parejos en forma (3G-1E-1P vs 3G-0E-2P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.39 vs +0.47). Borussia Dortmund juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.58 – 1.30; el modelo ve marcando más a Borussia Dortmund. También parejos en forma (3G-1E-1P vs 3G-0E-2P en 5).",
     "recomendacion": {
      "mercado": "12",
      "prob": 0.784,
@@ -572,7 +572,7 @@
     "prob_2": 0.493,
     "goles_esperados": [
      1.453,
-     1.897
+     1.896
     ],
     "prob_over_2_5": 0.65,
     "prob_btts": 0.638,
@@ -607,10 +607,10 @@
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.304,
+     "ataque": 0.303,
      "defensa": 0.244,
      "neto": 0.548,
-     "peso": 17.5,
+     "peso": 17.4,
      "fiable": true
     },
     "forma_local": {
@@ -652,7 +652,7 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "Club Atlético de Madrid es más fuerte de fondo (neto +0.55 vs +0.01): ataca ~36% más que el promedio, encaja ~22% menos. PSV juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.45 – 1.90; el modelo ve marcando más a Club Atlético de Madrid. Y la forma reciente lo confirma: Club Atlético de Madrid llega mejor (2G-1E-2P vs 1G-1E-3P).",
+    "explicacion": "Club Atlético de Madrid es más fuerte de fondo (neto +0.55 vs +0.01): ataca ~35% más que el promedio, encaja ~22% menos. PSV juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.45 – 1.90; el modelo ve marcando más a Club Atlético de Madrid. Y la forma reciente lo confirma: Club Atlético de Madrid llega mejor (2G-1E-2P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.691,
@@ -711,12 +711,12 @@
      "ataque": 0.424,
      "defensa": 0.284,
      "neto": 0.708,
-     "peso": 13.7,
+     "peso": 13.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.008,
-     "defensa": 0.106,
+     "defensa": 0.105,
      "neto": 0.114,
      "peso": 5.6,
      "fiable": false
@@ -778,8 +778,8 @@
     "prob_X": 0.16,
     "prob_2": 0.65,
     "goles_esperados": [
-     1.296,
-     2.522
+     1.297,
+     2.521
     ],
     "prob_over_2_5": 0.734,
     "prob_btts": 0.659,
@@ -798,7 +798,7 @@
      ]
     ],
     "cuotas_justas": [
-     5.26,
+     5.25,
      6.25,
      1.54
     ],
@@ -809,7 +809,7 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.28,
-     "defensa": -0.611,
+     "defensa": -0.61,
      "neto": -0.891,
      "peso": 5.3,
      "fiable": false
@@ -818,7 +818,7 @@
      "ataque": 0.022,
      "defensa": 0.027,
      "neto": 0.049,
-     "peso": 11.0,
+     "peso": 10.9,
      "fiable": true
     },
     "forma_local": {
@@ -878,7 +878,7 @@
     "prob_X": 0.159,
     "prob_2": 0.214,
     "goles_esperados": [
-     2.712,
+     2.711,
      1.56
     ],
     "prob_over_2_5": 0.799,
@@ -894,12 +894,12 @@
      ],
      [
       "2-2",
-      0.0624
+      0.0625
      ]
     ],
     "cuotas_justas": [
      1.59,
-     6.31,
+     6.3,
      4.68
     ],
     "resumen": "Gana LASK Linz (claro favorito, 63%). se esperan goles (+2.5). ambos marcan.",
@@ -981,7 +981,7 @@
      1.522,
      1.278
     ],
-    "prob_over_2_5": 0.53,
+    "prob_over_2_5": 0.531,
     "prob_btts": 0.548,
     "marcadores": [
      [

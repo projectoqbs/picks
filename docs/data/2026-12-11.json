@@ -1,0 +1,458 @@
+{
+ "fecha": "2026-12-11",
+ "actualizado": "2026-12-02T00:48:49+00:00",
+ "partidos": [
+  {
+   "id": 565888,
+   "competicion": "Bundesliga",
+   "competicion_codigo": "BL1",
+   "fecha_utc": "2026-12-11T19:30:00Z",
+   "jornada": 13,
+   "local": "Hamburger SV",
+   "visitante": "FC Schalke 04",
+   "prediccion": {
+    "prob_1": 0.522,
+    "prob_X": 0.295,
+    "prob_2": 0.182,
+    "goles_esperados": [
+     1.378,
+     0.704
+    ],
+    "prob_over_2_5": 0.345,
+    "prob_btts": 0.386,
+    "marcadores": [
+     [
+      "1-0",
+      0.1635
+     ],
+     [
+      "0-0",
+      0.1331
+     ],
+     [
+      "1-1",
+      0.1293
+     ]
+    ],
+    "cuotas_justas": [
+     1.91,
+     3.39,
+     5.48
+    ],
+    "resumen": "Gana Hamburger SV (ligero favorito, 52%). pocos goles (-2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.229,
+     "defensa": -0.019,
+     "neto": -0.248,
+     "peso": 28.6,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.653,
+     "defensa": -0.024,
+     "neto": -0.677,
+     "peso": 10.0,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 1,
+     "p": 3,
+     "gf": 4,
+     "gc": 9,
+     "racha": [
+      "P",
+      "P",
+      "G",
+      "P",
+      "E"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 0,
+     "e": 2,
+     "p": 3,
+     "gf": 2,
+     "gc": 12,
+     "racha": [
+      "E",
+      "P",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "cara_a_cara": [],
+    "explicacion": "Hamburger SV es más fuerte de fondo (neto -0.25 vs -0.68): es más completo en general. Hamburger SV juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.38 – 0.70; el modelo ve marcando más a Hamburger SV. Y la forma reciente lo confirma: Hamburger SV llega mejor (1G-1E-3P vs 0G-2E-3P).",
+    "recomendacion": {
+     "mercado": "Menos de 2.5 goles",
+     "prob": 0.655,
+     "por_que": "Pocos goles esperados en total (1.38 + 0.70 = 2.08). El modelo ve el partido cerrado (65% al under).",
+     "alternativa": {
+      "mercado": "Menos de 3.5 goles",
+      "prob": 0.842
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 558491,
+   "competicion": "Serie A",
+   "competicion_codigo": "SA",
+   "fecha_utc": "2026-12-11T19:45:00Z",
+   "jornada": 15,
+   "local": "Udinese Calcio",
+   "visitante": "Frosinone Calcio",
+   "prediccion": {
+    "prob_1": 0.316,
+    "prob_X": 0.227,
+    "prob_2": 0.457,
+    "goles_esperados": [
+     1.515,
+     1.852
+    ],
+    "prob_over_2_5": 0.654,
+    "prob_btts": 0.659,
+    "marcadores": [
+     [
+      "1-1",
+      0.098
+     ],
+     [
+      "1-2",
+      0.0896
+     ],
+     [
+      "2-1",
+      0.0733
+     ]
+    ],
+    "cuotas_justas": [
+     3.16,
+     4.41,
+     2.19
+    ],
+    "resumen": "Gana Frosinone Calcio (ligero favorito, 46%). se esperan goles (+2.5). ambos marcan.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.071,
+     "defensa": -0.085,
+     "neto": -0.157,
+     "peso": 48.0,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.382,
+     "defensa": -0.209,
+     "neto": 0.172,
+     "peso": 17.0,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 2,
+     "p": 2,
+     "gf": 5,
+     "gc": 8,
+     "racha": [
+      "E",
+      "P",
+      "P",
+      "E",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 3,
+     "e": 0,
+     "p": 2,
+     "gf": 11,
+     "gc": 7,
+     "racha": [
+      "G",
+      "G",
+      "P",
+      "P",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2024-05-26",
+      "local": "Frosinone Calcio",
+      "visitante": "Udinese Calcio",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2023-09-02",
+      "local": "Udinese Calcio",
+      "visitante": "Frosinone Calcio",
+      "goles_local": 0,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Frosinone Calcio es más fuerte de fondo (neto +0.17 vs -0.16): ataca ~47% más que el promedio. Udinese Calcio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.51 – 1.85; el modelo ve marcando más a Frosinone Calcio. Y la forma reciente lo confirma: Frosinone Calcio llega mejor (3G-0E-2P vs 1G-2E-2P).",
+    "recomendacion": {
+     "mercado": "Ambos marcan: Sí",
+     "prob": 0.659,
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.51 y 1.85. Probabilidad: 66%.",
+     "alternativa": {
+      "mercado": "Más de 1.5 goles",
+      "prob": 0.851
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 559602,
+   "competicion": "Ligue 1",
+   "competicion_codigo": "FL1",
+   "fecha_utc": "2026-12-11T19:45:00Z",
+   "jornada": 14,
+   "local": "AJ Auxerre",
+   "visitante": "Toulouse FC",
+   "prediccion": {
+    "prob_1": 0.329,
+    "prob_X": 0.272,
+    "prob_2": 0.399,
+    "goles_esperados": [
+     1.219,
+     1.369
+    ],
+    "prob_over_2_5": 0.478,
+    "prob_btts": 0.529,
+    "marcadores": [
+     [
+      "1-1",
+      0.1296
+     ],
+     [
+      "0-1",
+      0.0988
+     ],
+     [
+      "1-0",
+      0.0875
+     ]
+    ],
+    "cuotas_justas": [
+     3.04,
+     3.67,
+     2.51
+    ],
+    "resumen": "Partido parejo.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.123,
+     "defensa": -0.039,
+     "neto": -0.162,
+     "peso": 38.4,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.066,
+     "defensa": 0.087,
+     "neto": 0.152,
+     "peso": 42.3,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 0,
+     "e": 2,
+     "p": 3,
+     "gf": 3,
+     "gc": 10,
+     "racha": [
+      "E",
+      "P",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 2,
+     "p": 1,
+     "gf": 7,
+     "gc": 6,
+     "racha": [
+      "E",
+      "P",
+      "G",
+      "E",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-02-01",
+      "local": "Toulouse FC",
+      "visitante": "AJ Auxerre",
+      "goles_local": 0,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-09-21",
+      "local": "AJ Auxerre",
+      "visitante": "Toulouse FC",
+      "goles_local": 1,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-02-09",
+      "local": "AJ Auxerre",
+      "visitante": "Toulouse FC",
+      "goles_local": 2,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-12-01",
+      "local": "Toulouse FC",
+      "visitante": "AJ Auxerre",
+      "goles_local": 2,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Toulouse FC es más fuerte de fondo (neto +0.15 vs -0.16): es más completo en general. AJ Auxerre juega en casa (~+22% de ventaja, ya contada). Goles esperados: 1.22 – 1.37; el modelo ve marcando más a Toulouse FC. Y la forma reciente lo confirma: Toulouse FC llega mejor (2G-2E-1P vs 0G-2E-3P).",
+    "recomendacion": {
+     "mercado": "X2",
+     "prob": 0.671,
+     "por_que": "Doble oportunidad: cubre que AJ Auxerre no gane. El escenario que queda afuera (gane AJ Auxerre) es el menos probable (33%), así que el mercado se cumple ~67% de las veces.",
+     "alternativa": null,
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 564783,
+   "competicion": "La Liga",
+   "competicion_codigo": "PD",
+   "fecha_utc": "2026-12-11T20:00:00Z",
+   "jornada": 16,
+   "local": "Elche CF",
+   "visitante": "Sevilla FC",
+   "prediccion": {
+    "prob_1": 0.447,
+    "prob_X": 0.253,
+    "prob_2": 0.299,
+    "goles_esperados": [
+     1.609,
+     1.277
+    ],
+    "prob_over_2_5": 0.551,
+    "prob_btts": 0.581,
+    "marcadores": [
+     [
+      "1-1",
+      0.1189
+     ],
+     [
+      "2-1",
+      0.0922
+     ],
+     [
+      "1-0",
+      0.0855
+     ]
+    ],
+    "cuotas_justas": [
+     2.24,
+     3.95,
+     3.34
+    ],
+    "resumen": "Gana Elche CF (ligero favorito, 45%). ambos marcan.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.05,
+     "defensa": -0.055,
+     "neto": -0.006,
+     "peso": 33.3,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.061,
+     "defensa": -0.044,
+     "neto": 0.017,
+     "peso": 48.8,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 1,
+     "p": 3,
+     "gf": 6,
+     "gc": 7,
+     "racha": [
+      "G",
+      "P",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 2,
+     "p": 1,
+     "gf": 8,
+     "gc": 6,
+     "racha": [
+      "G",
+      "P",
+      "E",
+      "E",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-01-19",
+      "local": "Elche CF",
+      "visitante": "Sevilla FC",
+      "goles_local": 2,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2025-09-12",
+      "local": "Sevilla FC",
+      "visitante": "Elche CF",
+      "goles_local": 2,
+      "goles_visitante": 2
+     }
+    ],
+    "explicacion": "En fuerza de temporada están parejos (neto -0.01 vs +0.02). Elche CF juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.61 – 1.28; el modelo ve marcando más a Elche CF. En forma reciente pinta algo mejor Sevilla FC (1G-1E-3P vs 2G-2E-1P en 5).",
+    "recomendacion": {
+     "mercado": "Ambos marcan: Sí",
+     "prob": 0.581,
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.61 y 1.28. Probabilidad: 58%.",
+     "alternativa": {
+      "mercado": "Más de 1.5 goles",
+      "prob": 0.787
+     },
+     "confianza": "alta"
+    }
+   }
+  }
+ ]
+}

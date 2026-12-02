@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-04",
- "actualizado": "2026-11-30T17:55:57+00:00",
+ "actualizado": "2026-12-02T00:48:49+00:00",
  "partidos": [
   {
    "id": 565882,
@@ -47,14 +47,14 @@
      "ataque": 0.731,
      "defensa": 0.375,
      "neto": 1.106,
-     "peso": 42.5,
+     "peso": 42.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.037,
      "defensa": 0.067,
      "neto": 0.104,
-     "peso": 10.1,
+     "peso": 10.0,
      "fiable": true
     },
     "forma_local": {
@@ -110,23 +110,23 @@
    "local": "Bologna FC 1909",
    "visitante": "AS Roma",
    "prediccion": {
-    "prob_1": 0.236,
-    "prob_X": 0.252,
-    "prob_2": 0.511,
+    "prob_1": 0.237,
+    "prob_X": 0.251,
+    "prob_2": 0.512,
     "goles_esperados": [
-     1.016,
-     1.614
+     1.017,
+     1.616
     ],
-    "prob_over_2_5": 0.489,
+    "prob_over_2_5": 0.49,
     "prob_btts": 0.513,
     "marcadores": [
      [
       "1-1",
-      0.1201
+      0.1196
      ],
      [
       "0-1",
-      0.1145
+      0.1147
      ],
      [
       "1-2",
@@ -134,26 +134,26 @@
      ]
     ],
     "cuotas_justas": [
-     4.23,
-     3.96,
-     1.96
+     4.22,
+     3.98,
+     1.95
     ],
     "resumen": "Gana AS Roma (ligero favorito, 51%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.1,
-     "defensa": 0.126,
-     "neto": 0.227,
-     "peso": 48.2,
+     "ataque": 0.101,
+     "defensa": 0.125,
+     "neto": 0.226,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.455,
-     "defensa": 0.363,
+     "ataque": 0.456,
+     "defensa": 0.362,
      "neto": 0.818,
-     "peso": 48.1,
+     "peso": 48.0,
      "fiable": true
     },
     "forma_local": {
@@ -223,10 +223,10 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "AS Roma es más fuerte de fondo (neto +0.82 vs +0.23): ataca ~58% más que el promedio, encaja ~30% menos. Bologna FC 1909 juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.02 – 1.61; el modelo ve marcando más a AS Roma. Y la forma reciente lo confirma: AS Roma llega mejor (5G-0E-0P vs 3G-2E-0P).",
+    "explicacion": "AS Roma es más fuerte de fondo (neto +0.82 vs +0.23): ataca ~58% más que el promedio, encaja ~30% menos. Bologna FC 1909 juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.02 – 1.62; el modelo ve marcando más a AS Roma. Y la forma reciente lo confirma: AS Roma llega mejor (5G-0E-0P vs 3G-2E-0P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.764,
+     "prob": 0.763,
      "por_que": "Doble oportunidad: cubre que Bologna FC 1909 no gane. El escenario que queda afuera (gane Bologna FC 1909) es el menos probable (24%), así que el mercado se cumple ~76% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -247,7 +247,7 @@
     "prob_2": 0.57,
     "goles_esperados": [
      1.064,
-     1.923
+     1.922
     ],
     "prob_over_2_5": 0.574,
     "prob_btts": 0.563,
@@ -278,14 +278,14 @@
      "ataque": 0.066,
      "defensa": 0.087,
      "neto": 0.152,
-     "peso": 42.4,
+     "peso": 42.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.531,
-     "defensa": 0.411,
-     "neto": 0.942,
-     "peso": 43.1,
+     "defensa": 0.41,
+     "neto": 0.941,
+     "peso": 43.0,
      "fiable": true
     },
     "forma_local": {
@@ -378,49 +378,49 @@
    "visitante": "RCD Espanyol de Barcelona",
    "prediccion": {
     "prob_1": 0.438,
-    "prob_X": 0.294,
-    "prob_2": 0.269,
+    "prob_X": 0.297,
+    "prob_2": 0.265,
     "goles_esperados": [
-     1.275,
-     0.937
+     1.261,
+     0.918
     ],
-    "prob_over_2_5": 0.38,
-    "prob_btts": 0.443,
+    "prob_over_2_5": 0.372,
+    "prob_btts": 0.435,
     "marcadores": [
      [
-      "1-1",
-      0.1352
+      "1-0",
+      0.1378
      ],
      [
-      "1-0",
-      0.1352
+      "1-1",
+      0.1359
      ],
      [
       "0-0",
-      0.114
+      0.118
      ]
     ],
     "cuotas_justas": [
      2.29,
-     3.4,
-     3.72
+     3.37,
+     3.77
     ],
     "resumen": "Gana Deportivo Alavés (ligero favorito, 44%). pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.033,
+     "ataque": -0.032,
      "defensa": 0.071,
      "neto": 0.039,
-     "peso": 48.8,
+     "peso": 48.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.123,
-     "defensa": 0.108,
-     "neto": -0.015,
-     "peso": 42.7,
+     "ataque": -0.142,
+     "defensa": 0.119,
+     "neto": -0.024,
+     "peso": 43.6,
      "fiable": true
     },
     "forma_local": {
@@ -441,16 +441,16 @@
     "forma_visitante": {
      "pj": 5,
      "g": 2,
-     "e": 1,
-     "p": 2,
+     "e": 2,
+     "p": 1,
      "gf": 3,
-     "gc": 3,
+     "gc": 2,
      "racha": [
-      "P",
       "P",
       "G",
       "E",
-      "G"
+      "G",
+      "E"
      ]
     },
     "cara_a_cara": [
@@ -483,14 +483,14 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.04 vs -0.01). Deportivo Alavés juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.27 – 0.94; el modelo ve marcando más a Deportivo Alavés. También parejos en forma (2G-2E-1P vs 2G-1E-2P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.04 vs -0.02). Deportivo Alavés juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.26 – 0.92; el modelo ve marcando más a Deportivo Alavés. También parejos en forma (2G-2E-1P vs 2G-2E-1P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.62,
-     "por_que": "Pocos goles esperados en total (1.27 + 0.94 = 2.21). El modelo ve el partido cerrado (62% al under).",
+     "prob": 0.628,
+     "por_que": "Pocos goles esperados en total (1.26 + 0.92 = 2.18). El modelo ve el partido cerrado (63% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.817
+      "prob": 0.824
      },
      "confianza": "alta"
     }

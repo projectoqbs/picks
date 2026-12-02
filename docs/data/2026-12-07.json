@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-07",
- "actualizado": "2026-11-30T17:55:57+00:00",
+ "actualizado": "2026-12-02T00:48:49+00:00",
  "partidos": [
   {
    "id": 558506,
@@ -12,49 +12,49 @@
    "visitante": "US Sassuolo Calcio",
    "prediccion": {
     "prob_1": 0.298,
-    "prob_X": 0.274,
-    "prob_2": 0.428,
+    "prob_X": 0.273,
+    "prob_2": 0.429,
     "goles_esperados": [
-     1.094,
-     1.366
+     1.095,
+     1.367
     ],
     "prob_over_2_5": 0.446,
     "prob_btts": 0.497,
     "marcadores": [
      [
       "1-1",
-      0.1298
+      0.1293
      ],
      [
       "0-1",
-      0.1146
+      0.115
      ],
      [
       "1-0",
-      0.0914
+      0.0918
      ]
     ],
     "cuotas_justas": [
      3.35,
-     3.65,
-     2.34
+     3.67,
+     2.33
     ],
     "resumen": "Gana US Sassuolo Calcio (ligero favorito, 43%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.405,
+     "ataque": -0.404,
      "defensa": -0.15,
-     "neto": -0.555,
-     "peso": 22.2,
+     "neto": -0.554,
+     "peso": 22.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.012,
+     "ataque": 0.013,
      "defensa": -0.217,
-     "neto": -0.205,
-     "peso": 37.8,
+     "neto": -0.204,
+     "peso": 37.7,
      "fiable": true
     },
     "forma_local": {
@@ -88,7 +88,7 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "US Sassuolo Calcio es más fuerte de fondo (neto -0.20 vs -0.56): es más completo en general. Venezia FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.09 – 1.37; el modelo ve marcando más a US Sassuolo Calcio. Pero ojo: en forma reciente Venezia FC llega mejor que US Sassuolo Calcio, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "US Sassuolo Calcio es más fuerte de fondo (neto -0.20 vs -0.55): es más completo en general. Venezia FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.09 – 1.37; el modelo ve marcando más a US Sassuolo Calcio. Pero ojo: en forma reciente Venezia FC llega mejor que US Sassuolo Calcio, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.702,
@@ -110,50 +110,50 @@
    "local": "ACF Fiorentina",
    "visitante": "Cagliari Calcio",
    "prediccion": {
-    "prob_1": 0.472,
-    "prob_X": 0.263,
-    "prob_2": 0.266,
+    "prob_1": 0.473,
+    "prob_X": 0.264,
+    "prob_2": 0.264,
     "goles_esperados": [
-     1.501,
-     1.06
+     1.486,
+     1.041
     ],
-    "prob_over_2_5": 0.472,
-    "prob_btts": 0.51,
+    "prob_over_2_5": 0.463,
+    "prob_btts": 0.502,
     "marcadores": [
      [
       "1-1",
-      0.1249
+      0.1252
      ],
      [
       "1-0",
-      0.114
+      0.1172
      ],
      [
       "2-1",
-      0.0922
+      0.0918
      ]
     ],
     "cuotas_justas": [
-     2.12,
-     3.81,
-     3.76
+     2.11,
+     3.79,
+     3.79
     ],
     "resumen": "Gana ACF Fiorentina (ligero favorito, 47%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.08,
+     "ataque": 0.081,
      "defensa": -0.058,
      "neto": 0.022,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.15,
-     "defensa": -0.047,
-     "neto": -0.197,
-     "peso": 47.1,
+     "ataque": -0.168,
+     "defensa": -0.038,
+     "neto": -0.206,
+     "peso": 48.0,
      "fiable": true
     },
     "forma_local": {
@@ -177,12 +177,12 @@
      "e": 0,
      "p": 4,
      "gf": 4,
-     "gc": 10,
+     "gc": 9,
      "racha": [
       "P",
       "P",
-      "P",
       "G",
+      "P",
       "P"
      ]
     },
@@ -223,11 +223,11 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "ACF Fiorentina es más fuerte de fondo (neto +0.02 vs -0.20): es más completo en general. ACF Fiorentina juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.50 – 1.06; el modelo ve marcando más a ACF Fiorentina. Y la forma reciente lo confirma: ACF Fiorentina llega mejor (1G-2E-2P vs 1G-0E-4P).",
+    "explicacion": "ACF Fiorentina es más fuerte de fondo (neto +0.02 vs -0.21): es más completo en general. ACF Fiorentina juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.49 – 1.04; el modelo ve marcando más a ACF Fiorentina. Y la forma reciente lo confirma: ACF Fiorentina llega mejor (1G-2E-2P vs 1G-0E-4P).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.734,
-     "por_que": "Doble oportunidad: cubre que ACF Fiorentina no pierda. El escenario que queda afuera (gane Cagliari Calcio) es el menos probable (27%), así que el mercado se cumple ~73% de las veces.",
+     "prob": 0.736,
+     "por_que": "Doble oportunidad: cubre que ACF Fiorentina no pierda. El escenario que queda afuera (gane Cagliari Calcio) es el menos probable (26%), así que el mercado se cumple ~74% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -246,19 +246,19 @@
     "prob_X": 0.207,
     "prob_2": 0.147,
     "goles_esperados": [
-     2.077,
-     0.886
+     2.08,
+     0.887
     ],
-    "prob_over_2_5": 0.568,
-    "prob_btts": 0.517,
+    "prob_over_2_5": 0.569,
+    "prob_btts": 0.518,
     "marcadores": [
      [
       "2-0",
-      0.1115
+      0.1113
      ],
      [
       "1-0",
-      0.1041
+      0.1035
      ],
      [
       "2-1",
@@ -267,23 +267,23 @@
     ],
     "cuotas_justas": [
      1.55,
-     4.83,
-     6.79
+     4.82,
+     6.81
     ],
     "resumen": "Gana Sevilla FC (claro favorito, 65%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.06,
-     "defensa": -0.043,
+     "ataque": 0.061,
+     "defensa": -0.044,
      "neto": 0.017,
-     "peso": 48.9,
+     "peso": 48.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.293,
-     "defensa": -0.288,
+     "ataque": -0.292,
+     "defensa": -0.29,
      "neto": -0.582,
      "peso": 12.6,
      "fiable": true

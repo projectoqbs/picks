@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-08",
- "actualizado": "2026-11-30T17:55:57+00:00",
+ "actualizado": "2026-12-02T00:48:49+00:00",
  "partidos": [
   {
    "id": 575413,
@@ -16,14 +16,14 @@
     "prob_2": 0.252,
     "goles_esperados": [
      2.1,
-     1.335
+     1.336
     ],
     "prob_over_2_5": 0.667,
     "prob_btts": 0.635,
     "marcadores": [
      [
       "2-1",
-      0.0949
+      0.0948
      ],
      [
       "1-0",
@@ -37,7 +37,7 @@
     "cuotas_justas": [
      1.78,
      5.38,
-     3.97
+     3.96
     ],
     "resumen": "Gana Villarreal CF (claro favorito, 56%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "baja"
@@ -48,7 +48,7 @@
      "ataque": -0.145,
      "defensa": -0.308,
      "neto": -0.452,
-     "peso": 8.6,
+     "peso": 8.5,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -89,11 +89,11 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Villarreal CF es más fuerte de fondo (neto -0.45 vs -0.63): es más completo en general. Villarreal CF juega en casa (~+32% de ventaja, ya contada). Goles esperados: 2.10 – 1.33; el modelo ve marcando más a Villarreal CF. Y la forma reciente lo confirma: Villarreal CF llega mejor (2G-0E-3P vs 1G-0E-4P). El modelo tiene pocos datos de Sabah FK: tomalo con pinzas.",
+    "explicacion": "Villarreal CF es más fuerte de fondo (neto -0.45 vs -0.63): es más completo en general. Villarreal CF juega en casa (~+32% de ventaja, ya contada). Goles esperados: 2.10 – 1.34; el modelo ve marcando más a Villarreal CF. Y la forma reciente lo confirma: Villarreal CF llega mejor (2G-0E-3P vs 1G-0E-4P). El modelo tiene pocos datos de Sabah FK: tomalo con pinzas.",
     "recomendacion": {
      "mercado": "Más de 2.5 goles",
      "prob": 0.667,
-     "por_que": "Bastantes goles esperados (2.10 + 1.33 = 3.44); al menos una defensa floja. Probabilidad al over: 67%.",
+     "por_que": "Bastantes goles esperados (2.10 + 1.34 = 3.44); al menos una defensa floja. Probabilidad al over: 67%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
       "prob": 0.845
@@ -111,7 +111,7 @@
    "local": "Viking FK",
    "visitante": "Feyenoord Rotterdam",
    "prediccion": {
-    "prob_1": 0.614,
+    "prob_1": 0.613,
     "prob_X": 0.168,
     "prob_2": 0.218,
     "goles_esperados": [
@@ -251,10 +251,10 @@
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.317,
+     "ataque": 0.316,
      "defensa": 0.076,
      "neto": 0.392,
-     "peso": 13.7,
+     "peso": 13.6,
      "fiable": true
     },
     "forma_local": {
@@ -310,7 +310,7 @@
    "local": "Aston Villa FC",
    "visitante": "Paris Saint-Germain FC",
    "prediccion": {
-    "prob_1": 0.351,
+    "prob_1": 0.352,
     "prob_X": 0.194,
     "prob_2": 0.454,
     "goles_esperados": [
@@ -334,27 +334,27 @@
      ]
     ],
     "cuotas_justas": [
-     2.85,
+     2.84,
      5.15,
      2.2
     ],
     "resumen": "Gana Paris Saint-Germain FC (ligero favorito, 45%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "baja"
    },
-   "nota": "pocos datos: 'Aston Villa FC' solo tiene 7.9 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
+   "nota": "pocos datos: 'Aston Villa FC' solo tiene 7.8 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
    "analisis": {
     "fuerza_local": {
      "ataque": 0.299,
      "defensa": 0.388,
      "neto": 0.687,
-     "peso": 7.9,
+     "peso": 7.8,
      "fiable": false
     },
     "fuerza_visitante": {
-     "ataque": 0.757,
+     "ataque": 0.756,
      "defensa": 0.346,
-     "neto": 1.103,
-     "peso": 20.8,
+     "neto": 1.102,
+     "peso": 20.7,
      "fiable": true
     },
     "forma_local": {
@@ -429,10 +429,10 @@
     "prob_X": 0.039,
     "prob_2": 0.019,
     "goles_esperados": [
-     4.214,
-     0.561
+     4.212,
+     0.562
     ],
-    "prob_over_2_5": 0.855,
+    "prob_over_2_5": 0.854,
     "prob_btts": 0.421,
     "marcadores": [
      [
@@ -445,23 +445,23 @@
      ],
      [
       "5-0",
-      0.0938
+      0.0937
      ]
     ],
     "cuotas_justas": [
      1.06,
-     25.81,
-     52.7
+     25.78,
+     52.61
     ],
     "resumen": "Gana FC Bayern München (claro favorito, 94%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.621,
+     "ataque": 0.62,
      "defensa": 0.34,
-     "neto": 0.961,
-     "peso": 17.9,
+     "neto": 0.96,
+     "peso": 17.8,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -749,7 +749,7 @@
     "cuotas_justas": [
      1.56,
      5.99,
-     5.18
+     5.17
     ],
     "resumen": "Gana Manchester United FC (claro favorito, 64%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "baja"
@@ -759,7 +759,7 @@
     "fuerza_local": {
      "ataque": 0.241,
      "defensa": 0.001,
-     "neto": 0.242,
+     "neto": 0.241,
      "peso": 5.3,
      "fiable": false
     },
@@ -828,7 +828,7 @@
     "prob_2": 0.451,
     "goles_esperados": [
      1.349,
-     1.612
+     1.611
     ],
     "prob_over_2_5": 0.568,
     "prob_btts": 0.578,
@@ -865,9 +865,9 @@
     },
     "fuerza_visitante": {
      "ataque": 0.119,
-     "defensa": 0.041,
+     "defensa": 0.04,
      "neto": 0.159,
-     "peso": 11.7,
+     "peso": 11.6,
      "fiable": true
     },
     "forma_local": {
@@ -904,7 +904,7 @@
     "explicacion": "Galatasaray SK es más fuerte de fondo (neto +0.16 vs -0.29): ataca ~13% más que el promedio. PAE AEK juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.35 – 1.61; el modelo ve marcando más a Galatasaray SK. Y la forma reciente lo confirma: Galatasaray SK llega mejor (3G-0E-2P vs 1G-0E-4P). El modelo tiene pocos datos de PAE AEK: tomalo con pinzas.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.665,
+     "prob": 0.664,
      "por_que": "Doble oportunidad: cubre que PAE AEK no gane. El escenario que queda afuera (gane PAE AEK) es el menos probable (34%), así que el mercado se cumple ~66% de las veces.",
      "alternativa": {
       "mercado": "12",
