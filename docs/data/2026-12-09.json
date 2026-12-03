@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-09",
- "actualizado": "2026-12-02T00:48:49+00:00",
+ "actualizado": "2026-12-03T05:59:06+00:00",
  "partidos": [
   {
    "id": 575422,
@@ -52,7 +52,7 @@
      "fiable": false
     },
     "fuerza_visitante": {
-     "ataque": 0.641,
+     "ataque": 0.64,
      "defensa": 0.09,
      "neto": 0.73,
      "peso": 4.6,
@@ -113,9 +113,9 @@
    "prediccion": {
     "prob_1": 0.191,
     "prob_X": 0.219,
-    "prob_2": 0.591,
+    "prob_2": 0.59,
     "goles_esperados": [
-     0.759,
+     0.76,
      1.604
     ],
     "prob_over_2_5": 0.421,
@@ -123,11 +123,11 @@
     "marcadores": [
      [
       "0-1",
-      0.166
+      0.1659
      ],
      [
       "0-2",
-      0.1211
+      0.121
      ],
      [
       "1-1",
@@ -145,9 +145,9 @@
    "nota": "pocos datos: 'ŠK Slovan Bratislava' solo tiene 6.6 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.703,
+     "ataque": -0.702,
      "defensa": -0.506,
-     "neto": -1.209,
+     "neto": -1.208,
      "peso": 6.6,
      "fiable": false
     },
@@ -211,23 +211,23 @@
    "local": "Rayo Vallecano de Madrid",
    "visitante": "Athletic Club",
    "prediccion": {
-    "prob_1": 0.36,
+    "prob_1": 0.359,
     "prob_X": 0.301,
-    "prob_2": 0.339,
+    "prob_2": 0.34,
     "goles_esperados": [
-     1.121,
-     1.078
+     1.118,
+     1.08
     ],
     "prob_over_2_5": 0.377,
     "prob_btts": 0.45,
     "marcadores": [
      [
       "1-1",
-      0.139
+      0.1391
      ],
      [
       "1-0",
-      0.1194
+      0.1191
      ],
      [
       "0-0",
@@ -235,9 +235,9 @@
      ]
     ],
     "cuotas_justas": [
-     2.78,
+     2.79,
      3.32,
-     2.95
+     2.94
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
@@ -246,15 +246,15 @@
     "fuerza_local": {
      "ataque": -0.117,
      "defensa": 0.129,
-     "neto": 0.013,
-     "peso": 47.9,
+     "neto": 0.012,
+     "peso": 47.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.076,
-     "defensa": 0.151,
-     "neto": 0.227,
-     "peso": 47.8,
+     "defensa": 0.15,
+     "neto": 0.226,
+     "peso": 47.7,
      "fiable": true
     },
     "forma_local": {
@@ -324,7 +324,7 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Athletic Club es más fuerte de fondo (neto +0.23 vs +0.01): encaja ~14% menos. Rayo Vallecano de Madrid juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.12 – 1.08; el modelo ve marcando más a Rayo Vallecano de Madrid. Y la forma reciente lo confirma: Athletic Club llega mejor (3G-1E-1P vs 2G-0E-3P).",
+    "explicacion": "Athletic Club es más fuerte de fondo (neto +0.23 vs +0.01): encaja ~14% menos. Rayo Vallecano de Madrid juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.12 – 1.08; el modelo ve marcando más a Rayo Vallecano de Madrid. Y la forma reciente lo confirma: Athletic Club llega mejor (3G-1E-1P vs 2G-0E-3P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
      "prob": 0.623,
@@ -350,8 +350,8 @@
     "prob_X": 0.174,
     "prob_2": 0.208,
     "goles_esperados": [
-     2.243,
-     1.214
+     2.244,
+     1.215
     ],
     "prob_over_2_5": 0.671,
     "prob_btts": 0.617,
@@ -382,7 +382,7 @@
      "ataque": 0.364,
      "defensa": 0.714,
      "neto": 1.078,
-     "peso": 18.3,
+     "peso": 18.2,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -438,11 +438,11 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Arsenal FC es más fuerte de fondo (neto +1.08 vs +0.74): ataca ~44% más que el promedio, encaja ~51% menos. Arsenal FC juega en casa (~+32% de ventaja, ya contada). Goles esperados: 2.24 – 1.21; el modelo ve marcando más a Arsenal FC. Pero ojo: en forma reciente Real Madrid CF llega mejor que Arsenal FC, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "Arsenal FC es más fuerte de fondo (neto +1.08 vs +0.74): ataca ~44% más que el promedio, encaja ~51% menos. Arsenal FC juega en casa (~+32% de ventaja, ya contada). Goles esperados: 2.24 – 1.22; el modelo ve marcando más a Arsenal FC. Pero ojo: en forma reciente Real Madrid CF llega mejor que Arsenal FC, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "1",
      "prob": 0.617,
-     "por_que": "Arsenal FC es favorito en casa: marca más (2.24 vs 1.21) y es más fuerte de fondo (neto +1.08 vs +0.74). Probabilidad: 62%.",
+     "por_que": "Arsenal FC es favorito en casa: marca más (2.24 vs 1.22) y es más fuerte de fondo (neto +1.08 vs +0.74). Probabilidad: 62%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
       "prob": 0.848
@@ -503,7 +503,7 @@
      "ataque": 0.153,
      "defensa": 0.322,
      "neto": 0.475,
-     "peso": 15.0,
+     "peso": 14.9,
      "fiable": true
     },
     "forma_local": {
@@ -776,7 +776,7 @@
    "prediccion": {
     "prob_1": 0.19,
     "prob_X": 0.16,
-    "prob_2": 0.65,
+    "prob_2": 0.649,
     "goles_esperados": [
      1.297,
      2.521
@@ -810,7 +810,7 @@
     "fuerza_local": {
      "ataque": -0.28,
      "defensa": -0.61,
-     "neto": -0.891,
+     "neto": -0.89,
      "peso": 5.3,
      "fiable": false
     },
@@ -855,7 +855,7 @@
     "explicacion": "FK Bodø/Glimt es más fuerte de fondo (neto +0.05 vs -0.89): es más completo en general. Racing Club de Lens juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.30 – 2.52; el modelo ve marcando más a FK Bodø/Glimt. Y la forma reciente lo confirma: FK Bodø/Glimt llega mejor (2G-1E-2P vs 1G-0E-4P). El modelo tiene pocos datos de Racing Club de Lens: tomalo con pinzas.",
     "recomendacion": {
      "mercado": "2",
-     "prob": 0.65,
+     "prob": 0.649,
      "por_que": "El modelo ve a FK Bodø/Glimt marcando más que Racing Club de Lens pese a la localía (2.52 vs 1.30), y lo respalda una diferencia de fuerza clara (neto +0.05 vs -0.89). Probabilidad del modelo: 65%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
@@ -974,7 +974,7 @@
    "local": "VfB Stuttgart",
    "visitante": "Lille OSC",
    "prediccion": {
-    "prob_1": 0.445,
+    "prob_1": 0.446,
     "prob_X": 0.22,
     "prob_2": 0.335,
     "goles_esperados": [
@@ -998,7 +998,7 @@
      ]
     ],
     "cuotas_justas": [
-     2.25,
+     2.24,
      4.55,
      2.99
     ],
@@ -1009,7 +1009,7 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.094,
-     "defensa": 0.095,
+     "defensa": 0.094,
      "neto": 0.001,
      "peso": 6.6,
      "fiable": false

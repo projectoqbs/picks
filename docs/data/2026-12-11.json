@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-11",
- "actualizado": "2026-12-02T00:48:49+00:00",
+ "actualizado": "2026-12-03T05:59:06+00:00",
  "partidos": [
   {
    "id": 565888,
@@ -27,7 +27,7 @@
      ],
      [
       "0-0",
-      0.1331
+      0.133
      ],
      [
       "1-1",
@@ -47,7 +47,7 @@
      "ataque": -0.229,
      "defensa": -0.019,
      "neto": -0.248,
-     "peso": 28.6,
+     "peso": 28.5,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -146,14 +146,14 @@
      "ataque": -0.071,
      "defensa": -0.085,
      "neto": -0.157,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.382,
      "defensa": -0.209,
      "neto": 0.172,
-     "peso": 17.0,
+     "peso": 16.9,
      "fiable": true
     },
     "forma_local": {
@@ -231,7 +231,7 @@
      1.219,
      1.369
     ],
-    "prob_over_2_5": 0.478,
+    "prob_over_2_5": 0.479,
     "prob_btts": 0.529,
     "marcadores": [
      [
@@ -240,17 +240,17 @@
      ],
      [
       "0-1",
-      0.0988
+      0.0987
      ],
      [
       "1-0",
-      0.0875
+      0.0874
      ]
     ],
     "cuotas_justas": [
      3.04,
-     3.67,
-     2.51
+     3.68,
+     2.5
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
@@ -260,14 +260,14 @@
      "ataque": -0.123,
      "defensa": -0.039,
      "neto": -0.162,
-     "peso": 38.4,
+     "peso": 38.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.066,
-     "defensa": 0.087,
+     "defensa": 0.086,
      "neto": 0.152,
-     "peso": 42.3,
+     "peso": 42.2,
      "fiable": true
     },
     "forma_local": {
@@ -349,33 +349,33 @@
    "local": "Elche CF",
    "visitante": "Sevilla FC",
    "prediccion": {
-    "prob_1": 0.447,
+    "prob_1": 0.446,
     "prob_X": 0.253,
-    "prob_2": 0.299,
+    "prob_2": 0.301,
     "goles_esperados": [
-     1.609,
-     1.277
+     1.605,
+     1.28
     ],
     "prob_over_2_5": 0.551,
     "prob_btts": 0.581,
     "marcadores": [
      [
       "1-1",
-      0.1189
+      0.119
      ],
      [
       "2-1",
-      0.0922
+      0.0921
      ],
      [
       "1-0",
-      0.0855
+      0.0853
      ]
     ],
     "cuotas_justas": [
      2.24,
      3.95,
-     3.34
+     3.32
     ],
     "resumen": "Gana Elche CF (ligero favorito, 45%). ambos marcan.",
     "confianza": "alta"
@@ -383,16 +383,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.05,
-     "defensa": -0.055,
+     "defensa": -0.056,
      "neto": -0.006,
-     "peso": 33.3,
+     "peso": 33.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.061,
      "defensa": -0.044,
      "neto": 0.017,
-     "peso": 48.8,
+     "peso": 48.6,
      "fiable": true
     },
     "forma_local": {
@@ -441,11 +441,11 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.01 vs +0.02). Elche CF juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.61 – 1.28; el modelo ve marcando más a Elche CF. En forma reciente pinta algo mejor Sevilla FC (1G-1E-3P vs 2G-2E-1P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.01 vs +0.02). Elche CF juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.60 – 1.28; el modelo ve marcando más a Elche CF. En forma reciente pinta algo mejor Sevilla FC (1G-1E-3P vs 2G-2E-1P en 5).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
      "prob": 0.581,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.61 y 1.28. Probabilidad: 58%.",
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.60 y 1.28. Probabilidad: 58%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
       "prob": 0.787

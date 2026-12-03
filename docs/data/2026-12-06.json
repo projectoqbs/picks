@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-06",
- "actualizado": "2026-12-02T00:48:49+00:00",
+ "actualizado": "2026-12-03T05:59:06+00:00",
  "partidos": [
   {
    "id": 558499,
@@ -36,7 +36,7 @@
     ],
     "cuotas_justas": [
      2.47,
-     3.51,
+     3.52,
      3.22
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
@@ -47,14 +47,14 @@
      "ataque": -0.112,
      "defensa": 0.031,
      "neto": -0.081,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.06,
      "defensa": -0.059,
      "neto": -0.119,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -146,50 +146,50 @@
    "local": "CA Osasuna",
    "visitante": "Elche CF",
    "prediccion": {
-    "prob_1": 0.421,
+    "prob_1": 0.419,
     "prob_X": 0.267,
-    "prob_2": 0.312,
+    "prob_2": 0.314,
     "goles_esperados": [
-     1.452,
-     1.217
+     1.449,
+     1.221
     ],
     "prob_over_2_5": 0.499,
     "prob_btts": 0.544,
     "marcadores": [
      [
       "1-1",
-      0.127
+      0.1271
      ],
      [
       "1-0",
-      0.0961
+      0.0958
      ],
      [
       "2-1",
-      0.0889
+      0.0888
      ]
     ],
     "cuotas_justas": [
-     2.38,
-     3.75,
-     3.2
+     2.39,
+     3.74,
+     3.19
     ],
-    "resumen": "Gana CA Osasuna (ligero favorito, 42%).",
+    "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
      "ataque": -0.064,
-     "defensa": -0.019,
+     "defensa": -0.02,
      "neto": -0.083,
-     "peso": 48.8,
+     "peso": 48.7,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.05,
-     "defensa": -0.055,
+     "defensa": -0.056,
      "neto": -0.006,
-     "peso": 33.3,
+     "peso": 33.2,
      "fiable": true
     },
     "forma_local": {
@@ -238,7 +238,7 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.08 vs -0.01). CA Osasuna juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.45 – 1.22; el modelo ve marcando más a CA Osasuna. También parejos en forma (1G-2E-2P vs 1G-1E-3P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.08 vs -0.01). CA Osasuna juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.45 – 1.22; el modelo ve marcando más a CA Osasuna. También parejos en forma (1G-2E-2P vs 1G-1E-3P en 5).",
     "recomendacion": null
    }
   },
@@ -252,49 +252,49 @@
    "visitante": "Sunderland AFC",
    "prediccion": {
     "prob_1": 0.532,
-    "prob_X": 0.263,
-    "prob_2": 0.205,
+    "prob_X": 0.265,
+    "prob_2": 0.203,
     "goles_esperados": [
-     1.637,
-     0.928
+     1.648,
+     0.932
     ],
-    "prob_over_2_5": 0.473,
-    "prob_btts": 0.495,
+    "prob_over_2_5": 0.477,
+    "prob_btts": 0.499,
     "marcadores": [
      [
       "1-1",
-      0.125
+      0.1261
      ],
      [
       "1-0",
-      0.1178
+      0.1152
      ],
      [
       "2-0",
-      0.103
+      0.1029
      ]
     ],
     "cuotas_justas": [
      1.88,
-     3.81,
-     4.87
+     3.78,
+     4.93
     ],
     "resumen": "Gana Newcastle United FC (ligero favorito, 53%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.177,
-     "defensa": 0.035,
-     "neto": 0.212,
-     "peso": 46.8,
+     "ataque": 0.181,
+     "defensa": 0.037,
+     "neto": 0.218,
+     "peso": 47.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.269,
-     "defensa": 0.1,
-     "neto": -0.168,
-     "peso": 31.4,
+     "ataque": -0.257,
+     "defensa": 0.096,
+     "neto": -0.162,
+     "peso": 32.3,
      "fiable": true
     },
     "forma_local": {
@@ -303,27 +303,27 @@
      "e": 2,
      "p": 1,
      "gf": 6,
-     "gc": 4,
+     "gc": 5,
      "racha": [
-      "G",
       "P",
       "E",
       "E",
+      "G",
       "G"
      ]
     },
     "forma_visitante": {
      "pj": 5,
      "g": 1,
-     "e": 2,
-     "p": 2,
-     "gf": 2,
-     "gc": 5,
+     "e": 1,
+     "p": 3,
+     "gf": 3,
+     "gc": 7,
      "racha": [
-      "E",
       "P",
       "G",
       "E",
+      "P",
       "P"
      ]
     },
@@ -343,11 +343,11 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Newcastle United FC es más fuerte de fondo (neto +0.21 vs -0.17): ataca ~19% más que el promedio. Newcastle United FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.64 – 0.93; el modelo ve marcando más a Newcastle United FC. Y la forma reciente lo confirma: Newcastle United FC llega mejor (2G-2E-1P vs 1G-2E-2P).",
+    "explicacion": "Newcastle United FC es más fuerte de fondo (neto +0.22 vs -0.16): ataca ~20% más que el promedio. Newcastle United FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.65 – 0.93; el modelo ve marcando más a Newcastle United FC. Y la forma reciente lo confirma: Newcastle United FC llega mejor (2G-2E-1P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.795,
-     "por_que": "Doble oportunidad: cubre que Newcastle United FC no pierda. El escenario que queda afuera (gane Sunderland AFC) es el menos probable (21%), así que el mercado se cumple ~79% de las veces.",
+     "prob": 0.797,
+     "por_que": "Doble oportunidad: cubre que Newcastle United FC no pierda. El escenario que queda afuera (gane Sunderland AFC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -362,50 +362,50 @@
    "local": "Everton FC",
    "visitante": "Fulham FC",
    "prediccion": {
-    "prob_1": 0.398,
-    "prob_X": 0.31,
+    "prob_1": 0.395,
+    "prob_X": 0.313,
     "prob_2": 0.292,
     "goles_esperados": [
-     1.188,
-     0.979
+     1.191,
+     0.987
     ],
-    "prob_over_2_5": 0.368,
-    "prob_btts": 0.443,
+    "prob_over_2_5": 0.371,
+    "prob_btts": 0.448,
     "marcadores": [
      [
       "1-1",
-      0.1424
-     ],
-     [
-      "1-0",
-      0.1268
+      0.1442
      ],
      [
       "0-0",
-      0.1238
+      0.1244
+     ],
+     [
+      "1-0",
+      0.1239
      ]
     ],
     "cuotas_justas": [
-     2.52,
-     3.22,
-     3.42
+     2.53,
+     3.19,
+     3.43
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.134,
-     "defensa": 0.173,
-     "neto": 0.039,
-     "peso": 46.8,
+     "ataque": -0.131,
+     "defensa": 0.163,
+     "neto": 0.032,
+     "peso": 47.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.077,
-     "defensa": 0.11,
-     "neto": 0.033,
-     "peso": 46.8,
+     "ataque": -0.074,
+     "defensa": 0.109,
+     "neto": 0.034,
+     "peso": 46.7,
      "fiable": true
     },
     "forma_local": {
@@ -413,14 +413,14 @@
      "g": 2,
      "e": 1,
      "p": 2,
-     "gf": 5,
+     "gf": 6,
      "gc": 8,
      "racha": [
-      "P",
       "G",
       "G",
       "P",
-      "E"
+      "E",
+      "P"
      ]
     },
     "forma_visitante": {
@@ -475,14 +475,14 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.04 vs +0.03). Everton FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.19 – 0.98; el modelo ve marcando más a Everton FC. También parejos en forma (2G-1E-2P vs 1G-3E-1P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.03 vs +0.03). Everton FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.19 – 0.99; el modelo ve marcando más a Everton FC. También parejos en forma (2G-1E-2P vs 1G-3E-1P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.632,
-     "por_que": "Pocos goles esperados en total (1.19 + 0.98 = 2.17); la defensa de Everton FC aprieta. El modelo ve el partido cerrado (63% al under).",
+     "prob": 0.629,
+     "por_que": "Pocos goles esperados en total (1.19 + 0.99 = 2.18); la defensa de Everton FC aprieta. El modelo ve el partido cerrado (63% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.826
+      "prob": 0.824
      },
      "confianza": "alta"
     }
@@ -533,14 +533,14 @@
      "ataque": 0.205,
      "defensa": 0.213,
      "neto": 0.418,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.299,
      "defensa": 0.099,
      "neto": 0.397,
-     "peso": 48.1,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -665,14 +665,14 @@
      "ataque": -0.249,
      "defensa": -0.154,
      "neto": -0.403,
-     "peso": 10.9,
+     "peso": 10.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.182,
      "defensa": 0.177,
      "neto": 0.359,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "forma_local": {
@@ -768,7 +768,7 @@
      "ataque": 0.264,
      "defensa": 0.414,
      "neto": 0.678,
-     "peso": 42.4,
+     "peso": 42.3,
      "fiable": true
     },
     "forma_local": {
@@ -824,50 +824,50 @@
    "local": "Athletic Club",
    "visitante": "Real Madrid CF",
    "prediccion": {
-    "prob_1": 0.231,
-    "prob_X": 0.253,
-    "prob_2": 0.516,
+    "prob_1": 0.221,
+    "prob_X": 0.249,
+    "prob_2": 0.53,
     "goles_esperados": [
-     1.034,
-     1.662
+     1.01,
+     1.694
     ],
-    "prob_over_2_5": 0.505,
-    "prob_btts": 0.527,
+    "prob_over_2_5": 0.507,
+    "prob_btts": 0.523,
     "marcadores": [
      [
       "1-1",
-      0.1203
+      0.1188
      ],
      [
       "0-1",
-      0.1078
+      0.1091
      ],
      [
       "1-2",
-      0.0964
+      0.097
      ]
     ],
     "cuotas_justas": [
-     4.32,
-     3.96,
-     1.94
+     4.53,
+     4.01,
+     1.89
     ],
-    "resumen": "Gana Real Madrid CF (ligero favorito, 52%).",
+    "resumen": "Gana Real Madrid CF (ligero favorito, 53%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
      "ataque": 0.076,
-     "defensa": 0.151,
-     "neto": 0.227,
-     "peso": 47.8,
+     "defensa": 0.15,
+     "neto": 0.226,
+     "peso": 47.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.531,
-     "defensa": 0.424,
-     "neto": 0.955,
-     "peso": 48.7,
+     "ataque": 0.547,
+     "defensa": 0.445,
+     "neto": 0.993,
+     "peso": 49.6,
      "fiable": true
     },
     "forma_local": {
@@ -890,14 +890,14 @@
      "g": 4,
      "e": 0,
      "p": 1,
-     "gf": 11,
-     "gc": 4,
+     "gf": 13,
+     "gc": 3,
      "racha": [
       "G",
       "G",
       "G",
-      "G",
-      "P"
+      "P",
+      "G"
      ]
     },
     "cara_a_cara": [
@@ -937,11 +937,11 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Real Madrid CF es más fuerte de fondo (neto +0.95 vs +0.23): ataca ~70% más que el promedio, encaja ~35% menos. Athletic Club juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.03 – 1.66; el modelo ve marcando más a Real Madrid CF. Y la forma reciente lo confirma: Real Madrid CF llega mejor (4G-0E-1P vs 3G-1E-1P).",
+    "explicacion": "Real Madrid CF es más fuerte de fondo (neto +0.99 vs +0.23): ataca ~73% más que el promedio, encaja ~36% menos. Athletic Club juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.01 – 1.69; el modelo ve marcando más a Real Madrid CF. Y la forma reciente lo confirma: Real Madrid CF llega mejor (4G-0E-1P vs 3G-1E-1P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.769,
-     "por_que": "Doble oportunidad: cubre que Athletic Club no gane. El escenario que queda afuera (gane Athletic Club) es el menos probable (23%), así que el mercado se cumple ~77% de las veces.",
+     "prob": 0.779,
+     "por_que": "Doble oportunidad: cubre que Athletic Club no gane. El escenario que queda afuera (gane Athletic Club) es el menos probable (22%), así que el mercado se cumple ~78% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -990,16 +990,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.286,
-     "defensa": -0.088,
+     "defensa": -0.087,
      "neto": 0.198,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.09,
      "defensa": 0.04,
      "neto": 0.13,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "forma_local": {
@@ -1092,49 +1092,49 @@
    "visitante": "Arsenal FC",
    "prediccion": {
     "prob_1": 0.177,
-    "prob_X": 0.257,
-    "prob_2": 0.566,
+    "prob_X": 0.261,
+    "prob_2": 0.562,
     "goles_esperados": [
      0.833,
-     1.676
+     1.667
     ],
-    "prob_over_2_5": 0.459,
-    "prob_btts": 0.467,
+    "prob_over_2_5": 0.456,
+    "prob_btts": 0.468,
     "marcadores": [
      [
       "0-1",
-      0.1284
+      0.1273
      ],
      [
       "1-1",
-      0.1215
+      0.1235
      ],
      [
       "0-2",
-      0.1142
+      0.114
      ]
     ],
     "cuotas_justas": [
-     5.65,
-     3.89,
-     1.77
+     5.66,
+     3.83,
+     1.78
     ],
-    "resumen": "Gana Arsenal FC (claro favorito, 57%).",
+    "resumen": "Gana Arsenal FC (claro favorito, 56%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.025,
-     "defensa": 0.026,
+     "ataque": 0.027,
+     "defensa": 0.024,
      "neto": 0.051,
-     "peso": 46.8,
+     "peso": 46.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.314,
-     "defensa": 0.623,
-     "neto": 0.937,
-     "peso": 46.8,
+     "ataque": 0.311,
+     "defensa": 0.624,
+     "neto": 0.934,
+     "peso": 47.7,
      "fiable": true
     },
     "forma_local": {
@@ -1154,15 +1154,15 @@
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 3,
-     "e": 2,
+     "g": 2,
+     "e": 3,
      "p": 0,
-     "gf": 8,
-     "gc": 4,
+     "gf": 7,
+     "gc": 5,
      "racha": [
       "G",
       "G",
-      "G",
+      "E",
       "E",
       "E"
      ]
@@ -1204,14 +1204,14 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "Arsenal FC es más fuerte de fondo (neto +0.94 vs +0.05): ataca ~37% más que el promedio, encaja ~46% menos. Tottenham Hotspur FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 0.83 – 1.68; el modelo ve marcando más a Arsenal FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Arsenal FC es más fuerte de fondo (neto +0.93 vs +0.05): ataca ~36% más que el promedio, encaja ~46% menos. Tottenham Hotspur FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 0.83 – 1.67; el modelo ve marcando más a Arsenal FC. Pero ojo: en forma reciente Tottenham Hotspur FC llega mejor que Arsenal FC, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.823,
      "por_que": "Doble oportunidad: cubre que Tottenham Hotspur FC no gane. El escenario que queda afuera (gane Tottenham Hotspur FC) es el menos probable (18%), así que el mercado se cumple ~82% de las veces.",
      "alternativa": {
       "mercado": "2",
-      "prob": 0.566
+      "prob": 0.562
      },
      "confianza": "alta"
     }
@@ -1231,7 +1231,7 @@
     "prob_2": 0.512,
     "goles_esperados": [
      1.586,
-     2.2
+     2.199
     ],
     "prob_over_2_5": 0.729,
     "prob_btts": 0.713,
@@ -1242,7 +1242,7 @@
      ],
      [
       "1-1",
-      0.0846
+      0.0847
      ],
      [
       "2-2",
@@ -1268,8 +1268,8 @@
     "fuerza_visitante": {
      "ataque": 0.281,
      "defensa": 0.14,
-     "neto": 0.421,
-     "peso": 42.4,
+     "neto": 0.42,
+     "peso": 42.3,
      "fiable": true
     },
     "forma_local": {
@@ -1361,14 +1361,14 @@
      "ataque": 0.218,
      "defensa": 0.298,
      "neto": 0.516,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.071,
      "defensa": -0.085,
      "neto": -0.157,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -1460,12 +1460,12 @@
    "local": "Getafe CF",
    "visitante": "Valencia CF",
    "prediccion": {
-    "prob_1": 0.363,
+    "prob_1": 0.361,
     "prob_X": 0.344,
-    "prob_2": 0.293,
+    "prob_2": 0.294,
     "goles_esperados": [
-     0.934,
-     0.808
+     0.932,
+     0.811
     ],
     "prob_over_2_5": 0.254,
     "prob_btts": 0.342,
@@ -1476,17 +1476,17 @@
      ],
      [
       "1-0",
-      0.1587
+      0.1582
      ],
      [
       "1-1",
-      0.1371
+      0.1372
      ]
     ],
     "cuotas_justas": [
-     2.76,
+     2.77,
      2.9,
-     3.41
+     3.4
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
@@ -1494,16 +1494,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.4,
-     "defensa": 0.22,
+     "defensa": 0.219,
      "neto": -0.18,
-     "peso": 48.8,
+     "peso": 48.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.121,
      "defensa": 0.05,
      "neto": -0.071,
-     "peso": 48.8,
+     "peso": 48.7,
      "fiable": true
     },
     "forma_local": {
@@ -1573,7 +1573,7 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.18 vs -0.07). Getafe CF juega en casa (~+29% de ventaja, ya contada). Goles esperados: 0.93 – 0.81; el modelo ve marcando más a Getafe CF. En forma reciente pinta algo mejor Valencia CF (1G-1E-3P vs 2G-1E-2P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.18 vs -0.07). Getafe CF juega en casa (~+28% de ventaja, ya contada). Goles esperados: 0.93 – 0.81; el modelo ve marcando más a Getafe CF. En forma reciente pinta algo mejor Valencia CF (1G-1E-3P vs 2G-1E-2P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
      "prob": 0.746,
@@ -1631,14 +1631,14 @@
      "ataque": 0.323,
      "defensa": 0.214,
      "neto": 0.537,
-     "peso": 48.1,
+     "peso": 48.0,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.309,
      "defensa": -0.046,
      "neto": -0.355,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "forma_local": {
@@ -1739,7 +1739,7 @@
      ],
      [
       "1-1",
-      0.0953
+      0.0954
      ],
      [
       "2-0",
@@ -1759,14 +1759,14 @@
      "ataque": 0.358,
      "defensa": 0.067,
      "neto": 0.425,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.084,
      "defensa": 0.026,
      "neto": 0.111,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "forma_local": {
@@ -1858,32 +1858,32 @@
    "local": "Club Atlético de Madrid",
    "visitante": "Real Betis Balompié",
    "prediccion": {
-    "prob_1": 0.57,
-    "prob_X": 0.233,
+    "prob_1": 0.569,
+    "prob_X": 0.234,
     "prob_2": 0.197,
     "goles_esperados": [
-     1.86,
-     1.005
+     1.85,
+     1.0
     ],
-    "prob_over_2_5": 0.546,
-    "prob_btts": 0.539,
+    "prob_over_2_5": 0.542,
+    "prob_btts": 0.537,
     "marcadores": [
      [
       "1-1",
-      0.1105
+      0.111
      ],
      [
       "1-0",
-      0.1021
+      0.103
      ],
      [
-      "2-1",
-      0.0991
+      "2-0",
+      0.099
      ]
     ],
     "cuotas_justas": [
-     1.75,
-     4.29,
+     1.76,
+     4.28,
      5.07
     ],
     "resumen": "Gana Club Atlético de Madrid (claro favorito, 57%).",
@@ -1891,32 +1891,32 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.368,
-     "defensa": 0.324,
-     "neto": 0.691,
-     "peso": 48.7,
+     "ataque": 0.365,
+     "defensa": 0.33,
+     "neto": 0.695,
+     "peso": 49.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.2,
-     "defensa": 0.129,
+     "defensa": 0.128,
      "neto": 0.329,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 4,
+     "g": 3,
      "e": 0,
-     "p": 1,
+     "p": 2,
      "gf": 10,
-     "gc": 4,
+     "gc": 6,
      "racha": [
-      "G",
       "G",
       "P",
       "G",
-      "G"
+      "G",
+      "P"
      ]
     },
     "forma_visitante": {
@@ -1971,14 +1971,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Club Atlético de Madrid es más fuerte de fondo (neto +0.69 vs +0.33): ataca ~44% más que el promedio, encaja ~28% menos. Club Atlético de Madrid juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.86 – 1.00; el modelo ve marcando más a Club Atlético de Madrid. Y la forma reciente lo confirma: Club Atlético de Madrid llega mejor (4G-0E-1P vs 2G-2E-1P).",
+    "explicacion": "Club Atlético de Madrid es más fuerte de fondo (neto +0.69 vs +0.33): ataca ~44% más que el promedio, encaja ~28% menos. Club Atlético de Madrid juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.85 – 1.00; el modelo ve marcando más a Club Atlético de Madrid. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "1X",
      "prob": 0.803,
      "por_que": "Doble oportunidad: cubre que Club Atlético de Madrid no pierda. El escenario que queda afuera (gane Real Betis Balompié) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.784
+      "prob": 0.781
      },
      "confianza": "alta"
     }

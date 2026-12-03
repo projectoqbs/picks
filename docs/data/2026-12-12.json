@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-12",
- "actualizado": "2026-12-02T00:48:49+00:00",
+ "actualizado": "2026-12-03T05:59:06+00:00",
  "partidos": [
   {
    "id": 564782,
@@ -11,12 +11,12 @@
    "local": "Levante UD",
    "visitante": "Deportivo Alavés",
    "prediccion": {
-    "prob_1": 0.403,
-    "prob_X": 0.27,
-    "prob_2": 0.327,
+    "prob_1": 0.401,
+    "prob_X": 0.271,
+    "prob_2": 0.329,
     "goles_esperados": [
-     1.396,
-     1.233
+     1.393,
+     1.238
     ],
     "prob_over_2_5": 0.489,
     "prob_btts": 0.538,
@@ -27,17 +27,17 @@
      ],
      [
       "1-0",
-      0.0961
+      0.0957
      ],
      [
       "2-1",
-      0.0867
+      0.0865
      ]
     ],
     "cuotas_justas": [
-     2.48,
+     2.5,
      3.7,
-     3.06
+     3.04
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
@@ -45,16 +45,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.023,
-     "defensa": -0.114,
-     "neto": -0.09,
-     "peso": 33.4,
+     "defensa": -0.115,
+     "neto": -0.092,
+     "peso": 33.3,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.032,
+     "ataque": -0.031,
      "defensa": 0.071,
-     "neto": 0.039,
-     "peso": 48.7,
+     "neto": 0.04,
+     "peso": 48.6,
      "fiable": true
     },
     "forma_local": {
@@ -103,10 +103,10 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Deportivo Alavés es más fuerte de fondo (neto +0.04 vs -0.09): es más completo en general. Levante UD juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.40 – 1.23; el modelo ve marcando más a Levante UD. Y la forma reciente lo confirma: Deportivo Alavés llega mejor (2G-2E-1P vs 0G-2E-3P).",
+    "explicacion": "Deportivo Alavés es más fuerte de fondo (neto +0.04 vs -0.09): es más completo en general. Levante UD juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.39 – 1.24; el modelo ve marcando más a Levante UD. Y la forma reciente lo confirma: Deportivo Alavés llega mejor (2G-2E-1P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.597,
+     "prob": 0.599,
      "por_que": "Doble oportunidad: cubre que Levante UD no gane. El escenario que queda afuera (gane Levante UD) es el menos probable (40%), así que el mercado se cumple ~60% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -142,7 +142,7 @@
      ],
      [
       "0-0",
-      0.1239
+      0.1238
      ]
     ],
     "cuotas_justas": [
@@ -158,7 +158,7 @@
      "ataque": -0.168,
      "defensa": -0.038,
      "neto": -0.206,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -340,7 +340,7 @@
     "prob_2": 0.117,
     "goles_esperados": [
      2.397,
-     0.897
+     0.898
     ],
     "prob_over_2_5": 0.639,
     "prob_btts": 0.544,
@@ -370,15 +370,15 @@
     "fuerza_local": {
      "ataque": 0.281,
      "defensa": 0.14,
-     "neto": 0.421,
-     "peso": 42.4,
+     "neto": 0.42,
+     "peso": 42.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.251,
      "defensa": -0.068,
      "neto": -0.319,
-     "peso": 42.2,
+     "peso": 42.1,
      "fiable": true
     },
     "forma_local": {
@@ -496,7 +496,7 @@
     "cuotas_justas": [
      1.5,
      5.07,
-     7.48
+     7.47
     ],
     "resumen": "Gana Borussia Dortmund (claro favorito, 67%). se esperan goles (+2.5).",
     "confianza": "alta"
@@ -506,14 +506,14 @@
      "ataque": 0.264,
      "defensa": 0.414,
      "neto": 0.678,
-     "peso": 42.4,
+     "peso": 42.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.049,
      "defensa": -0.023,
      "neto": 0.025,
-     "peso": 42.4,
+     "peso": 42.3,
      "fiable": true
     },
     "forma_local": {
@@ -606,7 +606,7 @@
    "visitante": "RB Leipzig",
    "prediccion": {
     "prob_1": 0.258,
-    "prob_X": 0.235,
+    "prob_X": 0.234,
     "prob_2": 0.508,
     "goles_esperados": [
      1.337,
@@ -641,14 +641,14 @@
      "ataque": -0.081,
      "defensa": -0.005,
      "neto": -0.087,
-     "peso": 33.1,
+     "peso": 33.0,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.372,
      "defensa": 0.154,
      "neto": 0.526,
-     "peso": 42.4,
+     "peso": 42.3,
      "fiable": true
     },
     "forma_local": {
@@ -733,19 +733,19 @@
    "local": "Ipswich Town FC",
    "visitante": "Newcastle United FC",
    "prediccion": {
-    "prob_1": 0.226,
-    "prob_X": 0.224,
-    "prob_2": 0.55,
+    "prob_1": 0.224,
+    "prob_X": 0.227,
+    "prob_2": 0.549,
     "goles_esperados": [
-     1.277,
-     2.067
+     1.275,
+     2.069
     ],
     "prob_over_2_5": 0.649,
-    "prob_btts": 0.636,
+    "prob_btts": 0.637,
     "marcadores": [
      [
       "1-1",
-      0.0996
+      0.1009
      ],
      [
       "1-2",
@@ -753,12 +753,12 @@
      ],
      [
       "0-2",
-      0.0754
+      0.0756
      ]
     ],
     "cuotas_justas": [
-     4.42,
      4.46,
+     4.41,
      1.82
     ],
     "resumen": "Gana Newcastle United FC (ligero favorito, 55%). se esperan goles (+2.5). ambos marcan.",
@@ -766,17 +766,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.136,
-     "defensa": -0.32,
-     "neto": -0.456,
-     "peso": 22.2,
+     "ataque": -0.135,
+     "defensa": -0.322,
+     "neto": -0.457,
+     "peso": 22.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.177,
-     "defensa": 0.035,
-     "neto": 0.212,
-     "peso": 46.8,
+     "ataque": 0.181,
+     "defensa": 0.037,
+     "neto": 0.218,
+     "peso": 47.7,
      "fiable": true
     },
     "forma_local": {
@@ -800,12 +800,12 @@
      "e": 2,
      "p": 1,
      "gf": 6,
-     "gc": 4,
+     "gc": 5,
      "racha": [
-      "G",
       "P",
       "E",
       "E",
+      "G",
       "G"
      ]
     },
@@ -825,14 +825,14 @@
       "goles_visitante": 4
      }
     ],
-    "explicacion": "Newcastle United FC es más fuerte de fondo (neto +0.21 vs -0.46): ataca ~19% más que el promedio. Ipswich Town FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.28 – 2.07; el modelo ve marcando más a Newcastle United FC. Y la forma reciente lo confirma: Newcastle United FC llega mejor (2G-2E-1P vs 0G-2E-3P).",
+    "explicacion": "Newcastle United FC es más fuerte de fondo (neto +0.22 vs -0.46): ataca ~20% más que el promedio. Ipswich Town FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.27 – 2.07; el modelo ve marcando más a Newcastle United FC. Y la forma reciente lo confirma: Newcastle United FC llega mejor (2G-2E-1P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.774,
-     "por_que": "Doble oportunidad: cubre que Ipswich Town FC no gane. El escenario que queda afuera (gane Ipswich Town FC) es el menos probable (23%), así que el mercado se cumple ~77% de las veces.",
+     "prob": 0.776,
+     "por_que": "Doble oportunidad: cubre que Ipswich Town FC no gane. El escenario que queda afuera (gane Ipswich Town FC) es el menos probable (22%), así que el mercado se cumple ~78% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.853
+      "prob": 0.854
      },
      "confianza": "alta"
     }
@@ -847,50 +847,50 @@
    "local": "Liverpool FC",
    "visitante": "Leeds United FC",
    "prediccion": {
-    "prob_1": 0.513,
-    "prob_X": 0.258,
-    "prob_2": 0.229,
+    "prob_1": 0.52,
+    "prob_X": 0.259,
+    "prob_2": 0.221,
     "goles_esperados": [
-     1.682,
-     1.051
+     1.699,
+     1.035
     ],
-    "prob_over_2_5": 0.514,
-    "prob_btts": 0.537,
+    "prob_over_2_5": 0.515,
+    "prob_btts": 0.536,
     "marcadores": [
      [
       "1-1",
-      0.1229
+      0.1237
      ],
      [
       "1-0",
-      0.1014
+      0.1008
      ],
      [
       "2-1",
-      0.0967
+      0.097
      ]
     ],
     "cuotas_justas": [
-     1.95,
-     3.88,
-     4.37
+     1.92,
+     3.86,
+     4.53
     ],
-    "resumen": "Gana Liverpool FC (ligero favorito, 51%).",
+    "resumen": "Gana Liverpool FC (ligero favorito, 52%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.323,
-     "defensa": 0.211,
-     "neto": 0.534,
-     "peso": 46.8,
+     "ataque": 0.328,
+     "defensa": 0.205,
+     "neto": 0.533,
+     "peso": 47.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.031,
-     "defensa": 0.219,
-     "neto": 0.25,
-     "peso": 31.4,
+     "ataque": 0.015,
+     "defensa": 0.213,
+     "neto": 0.228,
+     "peso": 32.3,
      "fiable": true
     },
     "forma_local": {
@@ -899,28 +899,28 @@
      "e": 1,
      "p": 1,
      "gf": 10,
-     "gc": 3,
+     "gc": 4,
      "racha": [
-      "G",
       "P",
       "G",
       "G",
-      "E"
+      "E",
+      "G"
      ]
     },
     "forma_visitante": {
      "pj": 5,
      "g": 3,
-     "e": 1,
-     "p": 1,
+     "e": 0,
+     "p": 2,
      "gf": 8,
-     "gc": 3,
+     "gc": 5,
      "racha": [
-      "E",
       "P",
       "G",
       "G",
-      "G"
+      "G",
+      "P"
      ]
     },
     "cara_a_cara": [
@@ -939,11 +939,11 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "Liverpool FC es más fuerte de fondo (neto +0.53 vs +0.25): ataca ~38% más que el promedio, encaja ~19% menos. Liverpool FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.68 – 1.05; el modelo ve marcando más a Liverpool FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Liverpool FC es más fuerte de fondo (neto +0.53 vs +0.23): ataca ~39% más que el promedio, encaja ~19% menos. Liverpool FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.70 – 1.03; el modelo ve marcando más a Liverpool FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.771,
-     "por_que": "Doble oportunidad: cubre que Liverpool FC no pierda. El escenario que queda afuera (gane Leeds United FC) es el menos probable (23%), así que el mercado se cumple ~77% de las veces.",
+     "prob": 0.779,
+     "por_que": "Doble oportunidad: cubre que Liverpool FC no pierda. El escenario que queda afuera (gane Leeds United FC) es el menos probable (22%), así que el mercado se cumple ~78% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -958,32 +958,32 @@
    "local": "Fulham FC",
    "visitante": "Brentford FC",
    "prediccion": {
-    "prob_1": 0.326,
-    "prob_X": 0.277,
-    "prob_2": 0.397,
+    "prob_1": 0.323,
+    "prob_X": 0.281,
+    "prob_2": 0.396,
     "goles_esperados": [
-     1.25,
+     1.246,
      1.404
     ],
-    "prob_over_2_5": 0.495,
-    "prob_btts": 0.547,
+    "prob_over_2_5": 0.494,
+    "prob_btts": 0.548,
     "marcadores": [
      [
       "1-1",
-      0.1321
+      0.1339
      ],
      [
       "0-1",
-      0.0903
+      0.0889
      ],
      [
       "1-2",
-      0.0867
+      0.0868
      ]
     ],
     "cuotas_justas": [
-     3.07,
-     3.61,
+     3.1,
+     3.56,
      2.52
     ],
     "resumen": "Partido parejo.",
@@ -991,17 +991,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.077,
-     "defensa": 0.11,
-     "neto": 0.033,
-     "peso": 46.8,
+     "ataque": -0.074,
+     "defensa": 0.109,
+     "neto": 0.034,
+     "peso": 46.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.221,
-     "defensa": 0.116,
-     "neto": 0.337,
-     "peso": 46.8,
+     "ataque": 0.224,
+     "defensa": 0.12,
+     "neto": 0.344,
+     "peso": 47.7,
      "fiable": true
     },
     "forma_local": {
@@ -1027,11 +1027,11 @@
      "gf": 11,
      "gc": 3,
      "racha": [
-      "E",
       "G",
       "P",
       "G",
-      "G"
+      "G",
+      "E"
      ]
     },
     "cara_a_cara": [
@@ -1074,8 +1074,8 @@
     "explicacion": "Brentford FC es más fuerte de fondo (neto +0.34 vs +0.03): ataca ~25% más que el promedio, encaja ~11% menos. Fulham FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.25 – 1.40; el modelo ve marcando más a Brentford FC. Y la forma reciente lo confirma: Brentford FC llega mejor (3G-1E-1P vs 1G-3E-1P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.674,
-     "por_que": "Doble oportunidad: cubre que Fulham FC no gane. El escenario que queda afuera (gane Fulham FC) es el menos probable (33%), así que el mercado se cumple ~67% de las veces.",
+     "prob": 0.677,
+     "por_que": "Doble oportunidad: cubre que Fulham FC no gane. El escenario que queda afuera (gane Fulham FC) es el menos probable (32%), así que el mercado se cumple ~68% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -1090,33 +1090,33 @@
    "local": "Villarreal CF",
    "visitante": "Rayo Vallecano de Madrid",
    "prediccion": {
-    "prob_1": 0.587,
-    "prob_X": 0.232,
+    "prob_1": 0.586,
+    "prob_X": 0.233,
     "prob_2": 0.181,
     "goles_esperados": [
-     1.851,
-     0.926
+     1.847,
+     0.928
     ],
     "prob_over_2_5": 0.525,
     "prob_btts": 0.513,
     "marcadores": [
      [
       "1-0",
-      0.1112
+      0.1111
      ],
      [
       "1-1",
-      0.1106
+      0.1109
      ],
      [
       "2-0",
-      0.1066
+      0.1063
      ]
     ],
     "cuotas_justas": [
-     1.7,
-     4.31,
-     5.54
+     1.71,
+     4.3,
+     5.51
     ],
     "resumen": "Gana Villarreal CF (claro favorito, 59%).",
     "confianza": "alta"
@@ -1126,14 +1126,14 @@
      "ataque": 0.363,
      "defensa": 0.088,
      "neto": 0.451,
-     "peso": 48.8,
+     "peso": 48.7,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.117,
      "defensa": 0.129,
-     "neto": 0.013,
-     "peso": 47.9,
+     "neto": 0.012,
+     "peso": 47.8,
      "fiable": true
     },
     "forma_local": {
@@ -1203,14 +1203,14 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Villarreal CF es más fuerte de fondo (neto +0.45 vs +0.01): ataca ~44% más que el promedio. Villarreal CF juega en casa (~+29% de ventaja, ya contada). Goles esperados: 1.85 – 0.93; el modelo ve marcando más a Villarreal CF. Y la forma reciente lo confirma: Villarreal CF llega mejor (3G-0E-2P vs 2G-0E-3P).",
+    "explicacion": "Villarreal CF es más fuerte de fondo (neto +0.45 vs +0.01): ataca ~44% más que el promedio. Villarreal CF juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.85 – 0.93; el modelo ve marcando más a Villarreal CF. Y la forma reciente lo confirma: Villarreal CF llega mejor (3G-0E-2P vs 2G-0E-3P).",
     "recomendacion": {
      "mercado": "1X",
      "prob": 0.819,
      "por_que": "Doble oportunidad: cubre que Villarreal CF no pierda. El escenario que queda afuera (gane Rayo Vallecano de Madrid) es el menos probable (18%), así que el mercado se cumple ~82% de las veces.",
      "alternativa": {
       "mercado": "1",
-      "prob": 0.587
+      "prob": 0.586
      },
      "confianza": "alta"
     }
@@ -1230,7 +1230,7 @@
     "prob_2": 0.152,
     "goles_esperados": [
      2.131,
-     0.938
+     0.937
     ],
     "prob_over_2_5": 0.592,
     "prob_btts": 0.539,
@@ -1261,14 +1261,14 @@
      "ataque": 0.531,
      "defensa": 0.41,
      "neto": 0.941,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.137,
      "defensa": 0.182,
      "neto": 0.318,
-     "peso": 29.2,
+     "peso": 29.1,
      "fiable": true
     },
     "forma_local": {
@@ -1372,17 +1372,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.362,
+     "ataque": -0.361,
      "defensa": -0.115,
      "neto": -0.476,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.013,
      "defensa": -0.217,
      "neto": -0.204,
-     "peso": 37.7,
+     "peso": 37.6,
      "fiable": true
     },
     "forma_local": {
@@ -1459,105 +1459,6 @@
    }
   },
   {
-   "id": 564779,
-   "competicion": "La Liga",
-   "competicion_codigo": "PD",
-   "fecha_utc": "2026-12-12T17:30:00Z",
-   "jornada": 16,
-   "local": "Málaga CF",
-   "visitante": "FC Barcelona",
-   "prediccion": {
-    "prob_1": 0.05,
-    "prob_X": 0.095,
-    "prob_2": 0.856,
-    "goles_esperados": [
-     0.825,
-     3.466
-    ],
-    "prob_over_2_5": 0.801,
-    "prob_btts": 0.545,
-    "marcadores": [
-     [
-      "0-3",
-      0.0951
-     ],
-     [
-      "0-4",
-      0.0824
-     ],
-     [
-      "0-2",
-      0.0824
-     ]
-    ],
-    "cuotas_justas": [
-     20.05,
-     10.59,
-     1.17
-    ],
-    "resumen": "Gana FC Barcelona (claro favorito, 86%). se esperan goles (+2.5).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.292,
-     "defensa": -0.29,
-     "neto": -0.582,
-     "peso": 12.6,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.825,
-     "defensa": 0.283,
-     "neto": 1.108,
-     "peso": 48.7,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 0,
-     "e": 1,
-     "p": 4,
-     "gf": 6,
-     "gc": 10,
-     "racha": [
-      "E",
-      "P",
-      "P",
-      "P",
-      "P"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 4,
-     "e": 0,
-     "p": 1,
-     "gf": 17,
-     "gc": 7,
-     "racha": [
-      "P",
-      "G",
-      "G",
-      "G",
-      "G"
-     ]
-    },
-    "cara_a_cara": [],
-    "explicacion": "FC Barcelona es más fuerte de fondo (neto +1.11 vs -0.58): ataca ~128% más que el promedio, encaja ~25% menos. Málaga CF juega en casa (~+29% de ventaja, ya contada). Goles esperados: 0.82 – 3.47; el modelo ve marcando más a FC Barcelona. Y la forma reciente lo confirma: FC Barcelona llega mejor (4G-0E-1P vs 0G-1E-4P).",
-    "recomendacion": {
-     "mercado": "2",
-     "prob": 0.856,
-     "por_que": "El modelo ve a FC Barcelona marcando más que Málaga CF pese a la localía (3.47 vs 0.82), y lo respalda una diferencia de fuerza clara (neto +1.11 vs -0.58). Probabilidad del modelo: 86%.",
-     "alternativa": {
-      "mercado": "X2",
-      "prob": 0.95
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
    "id": 560689,
    "competicion": "Premier League",
    "competicion_codigo": "PL",
@@ -1566,80 +1467,80 @@
    "local": "Manchester City FC",
    "visitante": "Chelsea FC",
    "prediccion": {
-    "prob_1": 0.622,
-    "prob_X": 0.203,
-    "prob_2": 0.175,
+    "prob_1": 0.627,
+    "prob_X": 0.204,
+    "prob_2": 0.169,
     "goles_esperados": [
-     2.292,
-     1.161
+     2.299,
+     1.139
     ],
-    "prob_over_2_5": 0.67,
-    "prob_btts": 0.623,
+    "prob_over_2_5": 0.667,
+    "prob_btts": 0.619,
     "marcadores": [
      [
       "2-1",
-      0.0965
+      0.0967
      ],
      [
       "1-1",
-      0.0901
+      0.0911
      ],
      [
       "2-0",
-      0.0832
+      0.0849
      ]
     ],
     "cuotas_justas": [
-     1.61,
-     4.92,
-     5.71
+     1.6,
+     4.89,
+     5.91
     ],
-    "resumen": "Gana Manchester City FC (claro favorito, 62%). se esperan goles (+2.5). ambos marcan.",
+    "resumen": "Gana Manchester City FC (claro favorito, 63%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.405,
-     "defensa": 0.316,
-     "neto": 0.722,
-     "peso": 46.9,
+     "ataque": 0.409,
+     "defensa": 0.332,
+     "neto": 0.741,
+     "peso": 47.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.237,
-     "defensa": -0.008,
-     "neto": 0.228,
-     "peso": 46.8,
+     "ataque": 0.238,
+     "defensa": -0.009,
+     "neto": 0.229,
+     "peso": 47.7,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 0,
+     "g": 1,
      "e": 2,
-     "p": 3,
-     "gf": 5,
-     "gc": 9,
+     "p": 2,
+     "gf": 6,
+     "gc": 7,
      "racha": [
       "P",
       "P",
-      "P",
       "E",
-      "E"
+      "E",
+      "G"
      ]
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 1,
+     "g": 2,
      "e": 0,
-     "p": 4,
-     "gf": 5,
-     "gc": 10,
+     "p": 3,
+     "gf": 7,
+     "gc": 9,
      "racha": [
-      "P",
       "G",
       "P",
       "P",
-      "P"
+      "P",
+      "G"
      ]
     },
     "cara_a_cara": [
@@ -1679,14 +1580,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.72 vs +0.23): ataca ~50% más que el promedio, encaja ~27% menos. Manchester City FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 2.29 – 1.16; el modelo ve marcando más a Manchester City FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.74 vs +0.23): ataca ~51% más que el promedio, encaja ~28% menos. Manchester City FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 2.30 – 1.14; el modelo ve marcando más a Manchester City FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "1",
-     "prob": 0.622,
-     "por_que": "Manchester City FC es favorito en casa: marca más (2.29 vs 1.16) y es más fuerte de fondo (neto +0.72 vs +0.23). Probabilidad: 62%.",
+     "prob": 0.627,
+     "por_que": "Manchester City FC es favorito en casa: marca más (2.30 vs 1.14) y es más fuerte de fondo (neto +0.74 vs +0.23). Probabilidad: 63%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.865
+      "prob": 0.864
      },
      "confianza": "alta"
     }
@@ -1737,14 +1638,14 @@
      "ataque": -0.028,
      "defensa": -0.1,
      "neto": -0.129,
-     "peso": 42.4,
+     "peso": 42.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.174,
      "defensa": -0.038,
      "neto": 0.136,
-     "peso": 42.4,
+     "peso": 42.3,
      "fiable": true
     },
     "forma_local": {
@@ -1828,6 +1729,105 @@
    }
   },
   {
+   "id": 564779,
+   "competicion": "La Liga",
+   "competicion_codigo": "PD",
+   "fecha_utc": "2026-12-12T17:30:00Z",
+   "jornada": 16,
+   "local": "Málaga CF",
+   "visitante": "FC Barcelona",
+   "prediccion": {
+    "prob_1": 0.049,
+    "prob_X": 0.094,
+    "prob_2": 0.857,
+    "goles_esperados": [
+     0.819,
+     3.465
+    ],
+    "prob_over_2_5": 0.8,
+    "prob_btts": 0.543,
+    "marcadores": [
+     [
+      "0-3",
+      0.0957
+     ],
+     [
+      "0-4",
+      0.0829
+     ],
+     [
+      "0-2",
+      0.0829
+     ]
+    ],
+    "cuotas_justas": [
+     20.25,
+     10.62,
+     1.17
+    ],
+    "resumen": "Gana FC Barcelona (claro favorito, 86%). se esperan goles (+2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.292,
+     "defensa": -0.29,
+     "neto": -0.581,
+     "peso": 12.5,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.823,
+     "defensa": 0.287,
+     "neto": 1.11,
+     "peso": 49.6,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 0,
+     "e": 1,
+     "p": 4,
+     "gf": 6,
+     "gc": 10,
+     "racha": [
+      "E",
+      "P",
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 5,
+     "e": 0,
+     "p": 0,
+     "gf": 18,
+     "gc": 6,
+     "racha": [
+      "G",
+      "G",
+      "G",
+      "G",
+      "G"
+     ]
+    },
+    "cara_a_cara": [],
+    "explicacion": "FC Barcelona es más fuerte de fondo (neto +1.11 vs -0.58): ataca ~128% más que el promedio, encaja ~25% menos. Málaga CF juega en casa (~+28% de ventaja, ya contada). Goles esperados: 0.82 – 3.46; el modelo ve marcando más a FC Barcelona. Y la forma reciente lo confirma: FC Barcelona llega mejor (5G-0E-0P vs 0G-1E-4P).",
+    "recomendacion": {
+     "mercado": "2",
+     "prob": 0.857,
+     "por_que": "El modelo ve a FC Barcelona marcando más que Málaga CF pese a la localía (3.46 vs 0.82), y lo respalda una diferencia de fuerza clara (neto +1.11 vs -0.58). Probabilidad del modelo: 86%.",
+     "alternativa": {
+      "mercado": "X2",
+      "prob": 0.951
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
    "id": 558490,
    "competicion": "Serie A",
    "competicion_codigo": "SA",
@@ -1856,7 +1856,7 @@
      ],
      [
       "2-0",
-      0.106
+      0.1059
      ]
     ],
     "cuotas_justas": [
@@ -1869,17 +1869,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.293,
+     "ataque": 0.292,
      "defensa": 0.377,
      "neto": 0.67,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.101,
      "defensa": 0.125,
-     "neto": 0.226,
-     "peso": 48.1,
+     "neto": 0.227,
+     "peso": 48.0,
      "fiable": true
     },
     "forma_local": {
@@ -2000,14 +2000,14 @@
      "ataque": 0.084,
      "defensa": 0.026,
      "neto": 0.111,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.254,
      "defensa": 0.189,
      "neto": 0.444,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "forma_local": {
@@ -2135,14 +2135,14 @@
      "ataque": -0.371,
      "defensa": -0.14,
      "neto": -0.511,
-     "peso": 38.4,
+     "peso": 38.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.218,
      "defensa": -0.022,
      "neto": 0.196,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "forma_local": {
@@ -2228,11 +2228,11 @@
     "prob_X": 0.224,
     "prob_2": 0.172,
     "goles_esperados": [
-     1.918,
+     1.917,
      0.923
     ],
     "prob_over_2_5": 0.54,
-    "prob_btts": 0.518,
+    "prob_btts": 0.517,
     "marcadores": [
      [
       "1-0",
@@ -2240,7 +2240,7 @@
      ],
      [
       "2-0",
-      0.1073
+      0.1074
      ],
      [
       "1-1",
@@ -2260,14 +2260,14 @@
      "ataque": 0.09,
      "defensa": 0.04,
      "neto": 0.13,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.249,
      "defensa": -0.154,
      "neto": -0.403,
-     "peso": 10.9,
+     "peso": 10.8,
      "fiable": true
     },
     "forma_local": {
@@ -2304,11 +2304,11 @@
     "explicacion": "Stade Brestois 29 es más fuerte de fondo (neto +0.13 vs -0.40): es más completo en general. Stade Brestois 29 juega en casa (~+22% de ventaja, ya contada). Goles esperados: 1.92 – 0.92; el modelo ve marcando más a Stade Brestois 29. Y la forma reciente lo confirma: Stade Brestois 29 llega mejor (4G-0E-1P vs 2G-1E-2P).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.827,
+     "prob": 0.828,
      "por_que": "Doble oportunidad: cubre que Stade Brestois 29 no pierda. El escenario que queda afuera (gane ES Troyes AC) es el menos probable (17%), así que el mercado se cumple ~83% de las veces.",
      "alternativa": {
       "mercado": "12",
-      "prob": 0.775
+      "prob": 0.776
      },
      "confianza": "alta"
     }
@@ -2359,14 +2359,14 @@
      "ataque": -0.245,
      "defensa": -0.143,
      "neto": -0.387,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.105,
      "defensa": -0.116,
      "neto": -0.012,
-     "peso": 10.9,
+     "peso": 10.8,
      "fiable": true
     },
     "forma_local": {
@@ -2422,23 +2422,23 @@
    "local": "Real Betis Balompié",
    "visitante": "Real Racing Club de Santander",
    "prediccion": {
-    "prob_1": 0.68,
+    "prob_1": 0.678,
     "prob_X": 0.167,
-    "prob_2": 0.153,
+    "prob_2": 0.154,
     "goles_esperados": [
-     2.761,
-     1.291
+     2.754,
+     1.293
     ],
     "prob_over_2_5": 0.769,
-    "prob_btts": 0.681,
+    "prob_btts": 0.682,
     "marcadores": [
      [
       "2-1",
-      0.0856
+      0.0857
      ],
      [
       "3-1",
-      0.0788
+      0.0787
      ],
      [
       "2-0",
@@ -2447,8 +2447,8 @@
     ],
     "cuotas_justas": [
      1.47,
-     6.0,
-     6.53
+     5.97,
+     6.49
     ],
     "resumen": "Gana Real Betis Balompié (claro favorito, 68%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
@@ -2456,15 +2456,15 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.2,
-     "defensa": 0.129,
+     "defensa": 0.128,
      "neto": 0.329,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.256,
+     "ataque": 0.255,
      "defensa": -0.434,
-     "neto": -0.177,
+     "neto": -0.178,
      "peso": 12.5,
      "fiable": true
     },
@@ -2499,11 +2499,11 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Real Betis Balompié es más fuerte de fondo (neto +0.33 vs -0.18): ataca ~22% más que el promedio, encaja ~12% menos. Real Betis Balompié juega en casa (~+29% de ventaja, ya contada). Goles esperados: 2.76 – 1.29; el modelo ve marcando más a Real Betis Balompié. Pero ojo: en forma reciente Real Racing Club de Santander llega mejor que Real Betis Balompié, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "Real Betis Balompié es más fuerte de fondo (neto +0.33 vs -0.18): ataca ~22% más que el promedio, encaja ~12% menos. Real Betis Balompié juega en casa (~+28% de ventaja, ya contada). Goles esperados: 2.75 – 1.29; el modelo ve marcando más a Real Betis Balompié. Pero ojo: en forma reciente Real Racing Club de Santander llega mejor que Real Betis Balompié, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "Más de 2.5 goles",
      "prob": 0.769,
-     "por_que": "Bastantes goles esperados (2.76 + 1.29 = 4.05); al menos una defensa floja. Probabilidad al over: 77%.",
+     "por_que": "Bastantes goles esperados (2.75 + 1.29 = 4.05); al menos una defensa floja. Probabilidad al over: 77%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
       "prob": 0.914
