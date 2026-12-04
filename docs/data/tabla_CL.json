@@ -12,7 +12,7 @@
   },
   {
    "equipo": "Arsenal FC",
-   "ataque": 0.364,
+   "ataque": 0.363,
    "defensa": 0.714,
    "neto": 1.077,
    "peso": 18.2,
@@ -22,15 +22,15 @@
    "equipo": "FC Bayern München",
    "ataque": 0.62,
    "defensa": 0.34,
-   "neto": 0.959,
-   "peso": 17.8,
+   "neto": 0.96,
+   "peso": 17.7,
    "fiable": true
   },
   {
    "equipo": "FC Barcelona",
    "ataque": 0.678,
    "defensa": 0.134,
-   "neto": 0.812,
+   "neto": 0.811,
    "peso": 16.2,
    "fiable": true
   },
@@ -38,24 +38,24 @@
    "equipo": "Real Madrid CF",
    "ataque": 0.616,
    "defensa": 0.123,
-   "neto": 0.739,
-   "peso": 17.8,
+   "neto": 0.738,
+   "peso": 17.7,
    "fiable": true
   },
   {
    "equipo": "Como 1907",
    "ataque": 0.64,
-   "defensa": 0.09,
+   "defensa": 0.089,
    "neto": 0.73,
    "peso": 4.6,
    "fiable": false
   },
   {
    "equipo": "Liverpool FC",
-   "ataque": 0.424,
+   "ataque": 0.423,
    "defensa": 0.284,
    "neto": 0.707,
-   "peso": 13.6,
+   "peso": 13.5,
    "fiable": true
   },
   {
@@ -68,9 +68,9 @@
   },
   {
    "equipo": "Newcastle United FC",
-   "ataque": 0.32,
+   "ataque": 0.319,
    "defensa": 0.23,
-   "neto": 0.55,
+   "neto": 0.549,
    "peso": 7.0,
    "fiable": false
   },
@@ -79,7 +79,7 @@
    "ataque": 0.303,
    "defensa": 0.244,
    "neto": 0.547,
-   "peso": 17.4,
+   "peso": 17.3,
    "fiable": true
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "equipo": "Borussia Dortmund",
-   "ataque": 0.212,
+   "ataque": 0.211,
    "defensa": 0.183,
    "neto": 0.394,
    "peso": 15.3,
@@ -126,7 +126,7 @@
    "equipo": "AS Roma",
    "ataque": 0.287,
    "defensa": 0.068,
-   "neto": 0.356,
+   "neto": 0.355,
    "peso": 4.6,
    "fiable": false
   },
@@ -173,7 +173,7 @@
   {
    "equipo": "Galatasaray SK",
    "ataque": 0.118,
-   "defensa": 0.041,
+   "defensa": 0.04,
    "neto": 0.159,
    "peso": 11.6,
    "fiable": true
@@ -190,16 +190,8 @@
    "equipo": "Atalanta BC",
    "ataque": 0.066,
    "defensa": 0.067,
-   "neto": 0.134,
+   "neto": 0.133,
    "peso": 8.8,
-   "fiable": true
-  },
-  {
-   "equipo": "Sport Lisboa e Benfica",
-   "ataque": -0.089,
-   "defensa": 0.202,
-   "neto": 0.113,
-   "peso": 8.9,
    "fiable": true
   },
   {
@@ -209,6 +201,14 @@
    "neto": 0.113,
    "peso": 5.6,
    "fiable": false
+  },
+  {
+   "equipo": "Sport Lisboa e Benfica",
+   "ataque": -0.089,
+   "defensa": 0.202,
+   "neto": 0.113,
+   "peso": 8.9,
+   "fiable": true
   },
   {
    "equipo": "Club Brugge KV",
@@ -254,14 +254,14 @@
    "equipo": "AS Monaco FC",
    "ataque": -0.045,
    "defensa": 0.092,
-   "neto": 0.048,
+   "neto": 0.047,
    "peso": 7.6,
    "fiable": false
   },
   {
    "equipo": "SS Lazio",
    "ataque": -0.104,
-   "defensa": 0.146,
+   "defensa": 0.145,
    "neto": 0.042,
    "peso": 1.0,
    "fiable": false
@@ -277,8 +277,8 @@
   {
    "equipo": "PSV",
    "ataque": 0.051,
-   "defensa": -0.044,
-   "neto": 0.007,
+   "defensa": -0.045,
+   "neto": 0.006,
    "peso": 12.6,
    "fiable": true
   },
@@ -390,7 +390,7 @@
    "equipo": "GNK Dinamo Zagreb",
    "ataque": -0.031,
    "defensa": -0.18,
-   "neto": -0.211,
+   "neto": -0.21,
    "peso": 2.0,
    "fiable": false
   },
@@ -430,7 +430,7 @@
    "equipo": "Girona FC",
    "ataque": -0.304,
    "defensa": 0.051,
-   "neto": -0.253,
+   "neto": -0.252,
    "peso": 2.0,
    "fiable": false
   },
@@ -470,7 +470,7 @@
    "equipo": "SK Sturm Graz",
    "ataque": -0.303,
    "defensa": -0.077,
-   "neto": -0.381,
+   "neto": -0.38,
    "peso": 2.0,
    "fiable": false
   },
@@ -484,7 +484,7 @@
   },
   {
    "equipo": "Villarreal CF",
-   "ataque": -0.145,
+   "ataque": -0.144,
    "defensa": -0.308,
    "neto": -0.452,
    "peso": 8.5,
@@ -517,7 +517,7 @@
   {
    "equipo": "Sabah FK",
    "ataque": -0.31,
-   "defensa": -0.32,
+   "defensa": -0.319,
    "neto": -0.629,
    "peso": 4.6,
    "fiable": false
@@ -525,14 +525,14 @@
   {
    "equipo": "AFC Ajax",
    "ataque": -0.251,
-   "defensa": -0.402,
-   "neto": -0.653,
+   "defensa": -0.401,
+   "neto": -0.652,
    "peso": 3.9,
    "fiable": false
   },
   {
    "equipo": "FC Red Bull Salzburg",
-   "ataque": -0.349,
+   "ataque": -0.348,
    "defensa": -0.33,
    "neto": -0.678,
    "peso": 2.7,
@@ -564,9 +564,9 @@
   },
   {
    "equipo": "ŠK Slovan Bratislava",
-   "ataque": -0.702,
+   "ataque": -0.701,
    "defensa": -0.506,
-   "neto": -1.208,
+   "neto": -1.207,
    "peso": 6.6,
    "fiable": false
   }

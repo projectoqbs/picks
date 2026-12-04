@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-07",
- "actualizado": "2026-12-04T06:39:46+00:00",
+ "actualizado": "2026-12-04T21:46:42+00:00",
  "partidos": [
   {
    "id": 558506,
@@ -11,32 +11,32 @@
    "local": "Venezia FC",
    "visitante": "US Sassuolo Calcio",
    "prediccion": {
-    "prob_1": 0.299,
-    "prob_X": 0.273,
+    "prob_1": 0.3,
+    "prob_X": 0.271,
     "prob_2": 0.429,
     "goles_esperados": [
-     1.095,
-     1.367
+     1.098,
+     1.366
     ],
-    "prob_over_2_5": 0.446,
+    "prob_over_2_5": 0.447,
     "prob_btts": 0.497,
     "marcadores": [
      [
       "1-1",
-      0.1293
+      0.1284
      ],
      [
       "0-1",
-      0.1149
+      0.1154
      ],
      [
       "1-0",
-      0.0918
+      0.0926
      ]
     ],
     "cuotas_justas": [
-     3.35,
-     3.67,
+     3.33,
+     3.69,
      2.33
     ],
     "resumen": "Gana US Sassuolo Calcio (ligero favorito, 43%).",
@@ -44,16 +44,16 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.404,
-     "defensa": -0.15,
+     "ataque": -0.403,
+     "defensa": -0.151,
      "neto": -0.554,
      "peso": 22.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.013,
-     "defensa": -0.217,
-     "neto": -0.204,
+     "ataque": 0.014,
+     "defensa": -0.219,
+     "neto": -0.205,
      "peso": 37.5,
      "fiable": true
     },
@@ -88,14 +88,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "US Sassuolo Calcio es más fuerte de fondo (neto -0.20 vs -0.55): es más completo en general. Venezia FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.09 – 1.37; el modelo ve marcando más a US Sassuolo Calcio. Pero ojo: en forma reciente Venezia FC llega mejor que US Sassuolo Calcio, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "US Sassuolo Calcio es más fuerte de fondo (neto -0.20 vs -0.55): es más completo en general. Venezia FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.10 – 1.37; el modelo ve marcando más a US Sassuolo Calcio. Pero ojo: en forma reciente Venezia FC llega mejor que US Sassuolo Calcio, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.701,
+     "prob": 0.7,
      "por_que": "Doble oportunidad: cubre que Venezia FC no gane. El escenario que queda afuera (gane Venezia FC) es el menos probable (30%), así que el mercado se cumple ~70% de las veces.",
      "alternativa": {
       "mercado": "Menos de 2.5 goles",
-      "prob": 0.554
+      "prob": 0.553
      },
      "confianza": "alta"
     }
@@ -110,32 +110,32 @@
    "local": "ACF Fiorentina",
    "visitante": "Cagliari Calcio",
    "prediccion": {
-    "prob_1": 0.473,
-    "prob_X": 0.264,
+    "prob_1": 0.475,
+    "prob_X": 0.262,
     "prob_2": 0.264,
     "goles_esperados": [
-     1.486,
+     1.49,
      1.041
     ],
-    "prob_over_2_5": 0.463,
+    "prob_over_2_5": 0.464,
     "prob_btts": 0.502,
     "marcadores": [
      [
       "1-1",
-      0.1252
+      0.1242
      ],
      [
       "1-0",
-      0.1172
+      0.1178
      ],
      [
       "2-1",
-      0.0918
+      0.092
      ]
     ],
     "cuotas_justas": [
      2.11,
-     3.79,
+     3.82,
      3.79
     ],
     "resumen": "Gana ACF Fiorentina (ligero favorito, 47%).",
@@ -144,16 +144,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.081,
-     "defensa": -0.058,
-     "neto": 0.022,
-     "peso": 47.9,
+     "defensa": -0.06,
+     "neto": 0.021,
+     "peso": 47.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.168,
-     "defensa": -0.038,
+     "ataque": -0.167,
+     "defensa": -0.04,
      "neto": -0.206,
-     "peso": 47.8,
+     "peso": 47.7,
      "fiable": true
     },
     "forma_local": {
@@ -268,7 +268,7 @@
     "cuotas_justas": [
      1.55,
      4.81,
-     6.77
+     6.76
     ],
     "resumen": "Gana Sevilla FC (claro favorito, 64%).",
     "confianza": "alta"
@@ -278,7 +278,7 @@
      "ataque": 0.061,
      "defensa": -0.044,
      "neto": 0.017,
-     "peso": 48.6,
+     "peso": 48.5,
      "fiable": true
     },
     "fuerza_visitante": {

@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-04",
- "actualizado": "2026-12-04T06:39:46+00:00",
+ "actualizado": "2026-12-04T21:46:42+00:00",
  "partidos": [
   {
    "id": 565882,
@@ -11,50 +11,50 @@
    "local": "FC Bayern München",
    "visitante": "SC Paderborn 07",
    "prediccion": {
-    "prob_1": 0.816,
-    "prob_X": 0.116,
-    "prob_2": 0.068,
+    "prob_1": 0.779,
+    "prob_X": 0.139,
+    "prob_2": 0.081,
     "goles_esperados": [
-     3.284,
-     0.946
+     2.88,
+     0.876
     ],
-    "prob_over_2_5": 0.794,
-    "prob_btts": 0.592,
+    "prob_over_2_5": 0.724,
+    "prob_btts": 0.554,
     "marcadores": [
      [
-      "3-0",
-      0.0859
-     ],
-     [
-      "3-1",
-      0.0813
-     ],
-     [
       "2-0",
-      0.0785
+      0.097
+     ],
+     [
+      "3-0",
+      0.0931
+     ],
+     [
+      "2-1",
+      0.085
      ]
     ],
     "cuotas_justas": [
-     1.23,
-     8.62,
-     14.63
+     1.28,
+     7.18,
+     12.3
     ],
-    "resumen": "Gana FC Bayern München (claro favorito, 82%). se esperan goles (+2.5). ambos marcan.",
+    "resumen": "Gana FC Bayern München (claro favorito, 78%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.731,
-     "defensa": 0.375,
-     "neto": 1.105,
-     "peso": 42.2,
+     "ataque": 0.717,
+     "defensa": 0.391,
+     "neto": 1.108,
+     "peso": 43.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.037,
-     "defensa": 0.067,
-     "neto": 0.104,
-     "peso": 10.0,
+     "ataque": -0.018,
+     "defensa": 0.178,
+     "neto": 0.16,
+     "peso": 11.0,
      "fiable": true
     },
     "forma_local": {
@@ -88,147 +88,15 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "FC Bayern München es más fuerte de fondo (neto +1.10 vs +0.10): ataca ~108% más que el promedio, encaja ~31% menos. FC Bayern München juega en casa (~+27% de ventaja, ya contada). Goles esperados: 3.28 – 0.95; el modelo ve marcando más a FC Bayern München. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "FC Bayern München es más fuerte de fondo (neto +1.11 vs +0.16): ataca ~105% más que el promedio, encaja ~32% menos. FC Bayern München juega en casa (~+27% de ventaja, ya contada). Goles esperados: 2.88 – 0.88; el modelo ve marcando más a FC Bayern München. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "1",
-     "prob": 0.816,
-     "por_que": "FC Bayern München es favorito en casa: marca más (3.28 vs 0.95) y es más fuerte de fondo (neto +1.10 vs +0.10). Probabilidad: 82%.",
+     "prob": 0.779,
+     "por_que": "FC Bayern München es favorito en casa: marca más (2.88 vs 0.88) y es más fuerte de fondo (neto +1.11 vs +0.16). Probabilidad: 78%.",
      "alternativa": {
       "mercado": "1X",
-      "prob": 0.932
+      "prob": 0.919
      },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 558502,
-   "competicion": "Serie A",
-   "competicion_codigo": "SA",
-   "fecha_utc": "2026-12-04T19:45:00Z",
-   "jornada": 14,
-   "local": "Bologna FC 1909",
-   "visitante": "AS Roma",
-   "prediccion": {
-    "prob_1": 0.237,
-    "prob_X": 0.251,
-    "prob_2": 0.512,
-    "goles_esperados": [
-     1.017,
-     1.616
-    ],
-    "prob_over_2_5": 0.49,
-    "prob_btts": 0.513,
-    "marcadores": [
-     [
-      "1-1",
-      0.1196
-     ],
-     [
-      "0-1",
-      0.1147
-     ],
-     [
-      "1-2",
-      0.0954
-     ]
-    ],
-    "cuotas_justas": [
-     4.22,
-     3.98,
-     1.95
-    ],
-    "resumen": "Gana AS Roma (ligero favorito, 51%).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": 0.101,
-     "defensa": 0.125,
-     "neto": 0.226,
-     "peso": 47.9,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.456,
-     "defensa": 0.362,
-     "neto": 0.818,
-     "peso": 47.8,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 3,
-     "e": 2,
-     "p": 0,
-     "gf": 9,
-     "gc": 5,
-     "racha": [
-      "G",
-      "G",
-      "G",
-      "E",
-      "E"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 5,
-     "e": 0,
-     "p": 0,
-     "gf": 21,
-     "gc": 5,
-     "racha": [
-      "G",
-      "G",
-      "G",
-      "G",
-      "G"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-04-25",
-      "local": "Bologna FC 1909",
-      "visitante": "AS Roma",
-      "goles_local": 0,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2025-08-23",
-      "local": "AS Roma",
-      "visitante": "Bologna FC 1909",
-      "goles_local": 1,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2025-01-12",
-      "local": "Bologna FC 1909",
-      "visitante": "AS Roma",
-      "goles_local": 2,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2024-11-10",
-      "local": "AS Roma",
-      "visitante": "Bologna FC 1909",
-      "goles_local": 2,
-      "goles_visitante": 3
-     },
-     {
-      "fecha": "2024-04-22",
-      "local": "AS Roma",
-      "visitante": "Bologna FC 1909",
-      "goles_local": 1,
-      "goles_visitante": 3
-     }
-    ],
-    "explicacion": "AS Roma es más fuerte de fondo (neto +0.82 vs +0.23): ataca ~58% más que el promedio, encaja ~30% menos. Bologna FC 1909 juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.02 – 1.62; el modelo ve marcando más a AS Roma. Y la forma reciente lo confirma: AS Roma llega mejor (5G-0E-0P vs 3G-2E-0P).",
-    "recomendacion": {
-     "mercado": "X2",
-     "prob": 0.763,
-     "por_que": "Doble oportunidad: cubre que Bologna FC 1909 no gane. El escenario que queda afuera (gane Bologna FC 1909) es el menos probable (24%), así que el mercado se cumple ~76% de las veces.",
-     "alternativa": null,
      "confianza": "alta"
     }
    }
@@ -242,15 +110,15 @@
    "local": "Toulouse FC",
    "visitante": "Paris Saint-Germain FC",
    "prediccion": {
-    "prob_1": 0.203,
-    "prob_X": 0.227,
-    "prob_2": 0.57,
+    "prob_1": 0.193,
+    "prob_X": 0.226,
+    "prob_2": 0.581,
     "goles_esperados": [
-     1.065,
-     1.923
+     1.023,
+     1.926
     ],
-    "prob_over_2_5": 0.574,
-    "prob_btts": 0.563,
+    "prob_over_2_5": 0.565,
+    "prob_btts": 0.55,
     "marcadores": [
      [
       "1-1",
@@ -258,34 +126,34 @@
      ],
      [
       "1-2",
-      0.0992
+      0.0994
      ],
      [
       "0-1",
-      0.0935
+      0.0975
      ]
     ],
     "cuotas_justas": [
-     4.93,
-     4.4,
-     1.75
+     5.18,
+     4.42,
+     1.72
     ],
-    "resumen": "Gana Paris Saint-Germain FC (claro favorito, 57%).",
+    "resumen": "Gana Paris Saint-Germain FC (claro favorito, 58%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.066,
-     "defensa": 0.086,
-     "neto": 0.152,
-     "peso": 42.1,
+     "ataque": 0.05,
+     "defensa": 0.085,
+     "neto": 0.135,
+     "peso": 43.0,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.531,
-     "defensa": 0.41,
-     "neto": 0.941,
-     "peso": 42.8,
+     "defensa": 0.433,
+     "neto": 0.964,
+     "peso": 43.8,
      "fiable": true
     },
     "forma_local": {
@@ -355,14 +223,14 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "Paris Saint-Germain FC es más fuerte de fondo (neto +0.94 vs +0.15): ataca ~70% más que el promedio, encaja ~34% menos. Toulouse FC juega en casa (~+22% de ventaja, ya contada). Goles esperados: 1.06 – 1.92; el modelo ve marcando más a Paris Saint-Germain FC. Y la forma reciente lo confirma: Paris Saint-Germain FC llega mejor (5G-0E-0P vs 2G-2E-1P).",
+    "explicacion": "Paris Saint-Germain FC es más fuerte de fondo (neto +0.96 vs +0.14): ataca ~70% más que el promedio, encaja ~35% menos. Toulouse FC juega en casa (~+22% de ventaja, ya contada). Goles esperados: 1.02 – 1.93; el modelo ve marcando más a Paris Saint-Germain FC. Y la forma reciente lo confirma: Paris Saint-Germain FC llega mejor (5G-0E-0P vs 2G-2E-1P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.797,
-     "por_que": "Doble oportunidad: cubre que Toulouse FC no gane. El escenario que queda afuera (gane Toulouse FC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
+     "prob": 0.807,
+     "por_que": "Doble oportunidad: cubre que Toulouse FC no gane. El escenario que queda afuera (gane Toulouse FC) es el menos probable (19%), así que el mercado se cumple ~81% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.802
+      "prob": 0.796
      },
      "confianza": "alta"
     }
@@ -384,7 +252,7 @@
      1.258,
      0.92
     ],
-    "prob_over_2_5": 0.372,
+    "prob_over_2_5": 0.371,
     "prob_btts": 0.436,
     "marcadores": [
      [
@@ -413,7 +281,7 @@
      "ataque": -0.031,
      "defensa": 0.071,
      "neto": 0.04,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {

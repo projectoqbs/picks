@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-11",
- "actualizado": "2026-12-04T06:39:46+00:00",
+ "actualizado": "2026-12-04T21:46:42+00:00",
  "partidos": [
   {
    "id": 565888,
@@ -11,49 +11,49 @@
    "local": "Hamburger SV",
    "visitante": "FC Schalke 04",
    "prediccion": {
-    "prob_1": 0.522,
-    "prob_X": 0.295,
-    "prob_2": 0.182,
+    "prob_1": 0.524,
+    "prob_X": 0.292,
+    "prob_2": 0.183,
     "goles_esperados": [
-     1.378,
-     0.704
+     1.387,
+     0.709
     ],
-    "prob_over_2_5": 0.345,
-    "prob_btts": 0.386,
+    "prob_over_2_5": 0.349,
+    "prob_btts": 0.389,
     "marcadores": [
      [
       "1-0",
-      0.1635
+      0.163
      ],
      [
       "0-0",
-      0.133
+      0.1306
      ],
      [
       "1-1",
-      0.1293
+      0.1285
      ]
     ],
     "cuotas_justas": [
      1.91,
-     3.39,
-     5.48
+     3.42,
+     5.45
     ],
     "resumen": "Gana Hamburger SV (ligero favorito, 52%). pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.229,
-     "defensa": -0.019,
-     "neto": -0.248,
-     "peso": 28.5,
+     "ataque": -0.224,
+     "defensa": -0.025,
+     "neto": -0.25,
+     "peso": 28.4,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.653,
-     "defensa": -0.024,
-     "neto": -0.677,
+     "ataque": -0.646,
+     "defensa": -0.033,
+     "neto": -0.679,
      "peso": 10.0,
      "fiable": true
     },
@@ -88,15 +88,140 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Hamburger SV es más fuerte de fondo (neto -0.25 vs -0.68): es más completo en general. Hamburger SV juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.38 – 0.70; el modelo ve marcando más a Hamburger SV. Y la forma reciente lo confirma: Hamburger SV llega mejor (1G-1E-3P vs 0G-2E-3P).",
+    "explicacion": "Hamburger SV es más fuerte de fondo (neto -0.25 vs -0.68): es más completo en general. Hamburger SV juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.39 – 0.71; el modelo ve marcando más a Hamburger SV. Y la forma reciente lo confirma: Hamburger SV llega mejor (1G-1E-3P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.654,
-     "por_que": "Pocos goles esperados en total (1.38 + 0.70 = 2.08). El modelo ve el partido cerrado (65% al under).",
+     "prob": 0.651,
+     "por_que": "Pocos goles esperados en total (1.39 + 0.71 = 2.10). El modelo ve el partido cerrado (65% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.842
+      "prob": 0.84
      },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 559602,
+   "competicion": "Ligue 1",
+   "competicion_codigo": "FL1",
+   "fecha_utc": "2026-12-11T19:45:00Z",
+   "jornada": 14,
+   "local": "AJ Auxerre",
+   "visitante": "Toulouse FC",
+   "prediccion": {
+    "prob_1": 0.333,
+    "prob_X": 0.274,
+    "prob_2": 0.394,
+    "goles_esperados": [
+     1.219,
+     1.348
+    ],
+    "prob_over_2_5": 0.473,
+    "prob_btts": 0.526,
+    "marcadores": [
+     [
+      "1-1",
+      0.1304
+     ],
+     [
+      "0-1",
+      0.0992
+     ],
+     [
+      "1-0",
+      0.0893
+     ]
+    ],
+    "cuotas_justas": [
+     3.01,
+     3.65,
+     2.54
+    ],
+    "resumen": "Partido parejo.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.123,
+     "defensa": -0.04,
+     "neto": -0.162,
+     "peso": 38.2,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.05,
+     "defensa": 0.085,
+     "neto": 0.135,
+     "peso": 43.0,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 0,
+     "e": 2,
+     "p": 3,
+     "gf": 3,
+     "gc": 10,
+     "racha": [
+      "E",
+      "P",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 7,
+     "gc": 8,
+     "racha": [
+      "P",
+      "G",
+      "E",
+      "G",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-02-01",
+      "local": "Toulouse FC",
+      "visitante": "AJ Auxerre",
+      "goles_local": 0,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-09-21",
+      "local": "AJ Auxerre",
+      "visitante": "Toulouse FC",
+      "goles_local": 1,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-02-09",
+      "local": "AJ Auxerre",
+      "visitante": "Toulouse FC",
+      "goles_local": 2,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-12-01",
+      "local": "Toulouse FC",
+      "visitante": "AJ Auxerre",
+      "goles_local": 2,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Toulouse FC es más fuerte de fondo (neto +0.14 vs -0.16): es más completo en general. AJ Auxerre juega en casa (~+22% de ventaja, ya contada). Goles esperados: 1.22 – 1.35; el modelo ve marcando más a Toulouse FC. Y la forma reciente lo confirma: Toulouse FC llega mejor (2G-1E-2P vs 0G-2E-3P).",
+    "recomendacion": {
+     "mercado": "X2",
+     "prob": 0.667,
+     "por_que": "Doble oportunidad: cubre que AJ Auxerre no gane. El escenario que queda afuera (gane AJ Auxerre) es el menos probable (33%), así que el mercado se cumple ~67% de las veces.",
+     "alternativa": null,
      "confianza": "alta"
     }
    }
@@ -110,32 +235,32 @@
    "local": "Udinese Calcio",
    "visitante": "Frosinone Calcio",
    "prediccion": {
-    "prob_1": 0.317,
-    "prob_X": 0.227,
-    "prob_2": 0.457,
+    "prob_1": 0.318,
+    "prob_X": 0.226,
+    "prob_2": 0.456,
     "goles_esperados": [
-     1.515,
-     1.852
+     1.517,
+     1.851
     ],
     "prob_over_2_5": 0.654,
     "prob_btts": 0.659,
     "marcadores": [
      [
       "1-1",
-      0.098
+      0.0974
      ],
      [
       "1-2",
-      0.0896
+      0.0895
      ],
      [
       "2-1",
-      0.0733
+      0.0734
      ]
     ],
     "cuotas_justas": [
-     3.16,
-     4.41,
+     3.15,
+     4.43,
      2.19
     ],
     "resumen": "Gana Frosinone Calcio (ligero favorito, 46%). se esperan goles (+2.5). ambos marcan.",
@@ -143,8 +268,8 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.071,
-     "defensa": -0.085,
+     "ataque": -0.07,
+     "defensa": -0.087,
      "neto": -0.157,
      "peso": 47.8,
      "fiable": true
@@ -202,140 +327,15 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Frosinone Calcio es más fuerte de fondo (neto +0.17 vs -0.16): ataca ~46% más que el promedio. Udinese Calcio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.51 – 1.85; el modelo ve marcando más a Frosinone Calcio. Y la forma reciente lo confirma: Frosinone Calcio llega mejor (3G-0E-2P vs 1G-2E-2P).",
+    "explicacion": "Frosinone Calcio es más fuerte de fondo (neto +0.17 vs -0.16): ataca ~46% más que el promedio. Udinese Calcio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.52 – 1.85; el modelo ve marcando más a Frosinone Calcio. Y la forma reciente lo confirma: Frosinone Calcio llega mejor (3G-0E-2P vs 1G-2E-2P).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
      "prob": 0.659,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.51 y 1.85. Probabilidad: 66%.",
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.52 y 1.85. Probabilidad: 66%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.851
+      "prob": 0.85
      },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 559602,
-   "competicion": "Ligue 1",
-   "competicion_codigo": "FL1",
-   "fecha_utc": "2026-12-11T19:45:00Z",
-   "jornada": 14,
-   "local": "AJ Auxerre",
-   "visitante": "Toulouse FC",
-   "prediccion": {
-    "prob_1": 0.329,
-    "prob_X": 0.272,
-    "prob_2": 0.399,
-    "goles_esperados": [
-     1.219,
-     1.369
-    ],
-    "prob_over_2_5": 0.478,
-    "prob_btts": 0.529,
-    "marcadores": [
-     [
-      "1-1",
-      0.1296
-     ],
-     [
-      "0-1",
-      0.0988
-     ],
-     [
-      "1-0",
-      0.0875
-     ]
-    ],
-    "cuotas_justas": [
-     3.04,
-     3.68,
-     2.51
-    ],
-    "resumen": "Partido parejo.",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.123,
-     "defensa": -0.039,
-     "neto": -0.162,
-     "peso": 38.2,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.066,
-     "defensa": 0.086,
-     "neto": 0.152,
-     "peso": 42.1,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 0,
-     "e": 2,
-     "p": 3,
-     "gf": 3,
-     "gc": 10,
-     "racha": [
-      "E",
-      "P",
-      "P",
-      "E",
-      "P"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 2,
-     "e": 2,
-     "p": 1,
-     "gf": 7,
-     "gc": 6,
-     "racha": [
-      "E",
-      "P",
-      "G",
-      "E",
-      "G"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-02-01",
-      "local": "Toulouse FC",
-      "visitante": "AJ Auxerre",
-      "goles_local": 0,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2025-09-21",
-      "local": "AJ Auxerre",
-      "visitante": "Toulouse FC",
-      "goles_local": 1,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2025-02-09",
-      "local": "AJ Auxerre",
-      "visitante": "Toulouse FC",
-      "goles_local": 2,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2024-12-01",
-      "local": "Toulouse FC",
-      "visitante": "AJ Auxerre",
-      "goles_local": 2,
-      "goles_visitante": 0
-     }
-    ],
-    "explicacion": "Toulouse FC es más fuerte de fondo (neto +0.15 vs -0.16): es más completo en general. AJ Auxerre juega en casa (~+22% de ventaja, ya contada). Goles esperados: 1.22 – 1.37; el modelo ve marcando más a Toulouse FC. Y la forma reciente lo confirma: Toulouse FC llega mejor (2G-2E-1P vs 0G-2E-3P).",
-    "recomendacion": {
-     "mercado": "X2",
-     "prob": 0.671,
-     "por_que": "Doble oportunidad: cubre que AJ Auxerre no gane. El escenario que queda afuera (gane AJ Auxerre) es el menos probable (33%), así que el mercado se cumple ~67% de las veces.",
-     "alternativa": null,
      "confianza": "alta"
     }
    }
@@ -392,7 +392,7 @@
      "ataque": 0.061,
      "defensa": -0.044,
      "neto": 0.017,
-     "peso": 48.6,
+     "peso": 48.5,
      "fiable": true
     },
     "forma_local": {

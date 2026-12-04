@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-14",
- "actualizado": "2026-12-04T06:39:46+00:00",
+ "actualizado": "2026-12-04T21:46:42+00:00",
  "partidos": [
   {
    "id": 558497,
@@ -11,32 +11,32 @@
    "local": "Atalanta BC",
    "visitante": "Genoa CFC",
    "prediccion": {
-    "prob_1": 0.557,
-    "prob_X": 0.24,
+    "prob_1": 0.559,
+    "prob_X": 0.238,
     "prob_2": 0.203,
     "goles_esperados": [
-     1.725,
-     0.941
+     1.729,
+     0.94
     ],
-    "prob_over_2_5": 0.498,
+    "prob_over_2_5": 0.499,
     "prob_btts": 0.502,
     "marcadores": [
      [
       "1-0",
-      0.1186
+      0.1191
      ],
      [
       "1-1",
-      0.1143
+      0.1134
      ],
      [
       "2-0",
-      0.1035
+      0.1036
      ]
     ],
     "cuotas_justas": [
-     1.8,
-     4.16,
+     1.79,
+     4.19,
      4.93
     ],
     "resumen": "Gana Atalanta BC (claro favorito, 56%).",
@@ -45,16 +45,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.299,
-     "defensa": 0.099,
-     "neto": 0.397,
-     "peso": 47.9,
+     "defensa": 0.097,
+     "neto": 0.396,
+     "peso": 47.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.112,
-     "defensa": 0.031,
-     "neto": -0.081,
-     "peso": 47.8,
+     "defensa": 0.03,
+     "neto": -0.082,
+     "peso": 47.7,
      "fiable": true
     },
     "forma_local": {
@@ -131,7 +131,7 @@
      "por_que": "Doble oportunidad: cubre que Atalanta BC no pierda. El escenario que queda afuera (gane Genoa CFC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": {
       "mercado": "1",
-      "prob": 0.557
+      "prob": 0.559
      },
      "confianza": "alta"
     }
@@ -146,50 +146,50 @@
    "local": "Juventus FC",
    "visitante": "AC Monza",
    "prediccion": {
-    "prob_1": 0.697,
-    "prob_X": 0.182,
+    "prob_1": 0.698,
+    "prob_X": 0.181,
     "prob_2": 0.121,
     "goles_esperados": [
-     2.257,
+     2.262,
      0.825
     ],
-    "prob_over_2_5": 0.595,
+    "prob_over_2_5": 0.596,
     "prob_btts": 0.504,
     "marcadores": [
      [
       "2-0",
-      0.1169
+      0.1168
      ],
      [
       "1-0",
-      0.1025
+      0.1027
      ],
      [
       "2-1",
-      0.0964
+      0.0963
      ]
     ],
     "cuotas_justas": [
-     1.44,
-     5.48,
-     8.28
+     1.43,
+     5.53,
+     8.27
     ],
     "resumen": "Gana Juventus FC (claro favorito, 70%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.218,
-     "defensa": 0.298,
-     "neto": 0.516,
+     "ataque": 0.219,
+     "defensa": 0.297,
+     "neto": 0.515,
      "peso": 47.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.044,
-     "defensa": -0.319,
+     "ataque": -0.043,
+     "defensa": -0.32,
      "neto": -0.363,
-     "peso": 27.2,
+     "peso": 27.1,
      "fiable": true
     },
     "forma_local": {
@@ -255,7 +255,7 @@
     "explicacion": "Juventus FC es más fuerte de fondo (neto +0.52 vs -0.36): ataca ~24% más que el promedio, encaja ~26% menos. Juventus FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 2.26 – 0.82; el modelo ve marcando más a Juventus FC. Y la forma reciente lo confirma: Juventus FC llega mejor (2G-1E-2P vs 1G-0E-4P).",
     "recomendacion": {
      "mercado": "1",
-     "prob": 0.697,
+     "prob": 0.698,
      "por_que": "Juventus FC es favorito en casa: marca más (2.26 vs 0.82) y es más fuerte de fondo (neto +0.52 vs -0.36). Probabilidad: 70%.",
      "alternativa": {
       "mercado": "1X",
@@ -317,7 +317,7 @@
      "ataque": 0.033,
      "defensa": 0.113,
      "neto": 0.146,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "forma_local": {

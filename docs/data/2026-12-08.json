@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-08",
- "actualizado": "2026-12-04T06:39:46+00:00",
+ "actualizado": "2026-12-04T21:46:42+00:00",
  "partidos": [
   {
    "id": 575413,
@@ -45,7 +45,7 @@
    "nota": "pocos datos: 'Sabah FK' solo tiene 4.6 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.145,
+     "ataque": -0.144,
      "defensa": -0.308,
      "neto": -0.452,
      "peso": 8.5,
@@ -53,7 +53,7 @@
     },
     "fuerza_visitante": {
      "ataque": -0.31,
-     "defensa": -0.32,
+     "defensa": -0.319,
      "neto": -0.629,
      "peso": 4.6,
      "fiable": false
@@ -113,7 +113,7 @@
    "prediccion": {
     "prob_1": 0.613,
     "prob_X": 0.168,
-    "prob_2": 0.218,
+    "prob_2": 0.219,
     "goles_esperados": [
      2.437,
      1.397
@@ -211,11 +211,11 @@
    "local": "FC Barcelona",
    "visitante": "Manchester City FC",
    "prediccion": {
-    "prob_1": 0.698,
+    "prob_1": 0.697,
     "prob_X": 0.136,
     "prob_2": 0.167,
     "goles_esperados": [
-     3.22,
+     3.219,
      1.607
     ],
     "prob_over_2_5": 0.86,
@@ -246,7 +246,7 @@
     "fuerza_local": {
      "ataque": 0.678,
      "defensa": 0.134,
-     "neto": 0.812,
+     "neto": 0.811,
      "peso": 16.2,
      "fiable": true
     },
@@ -315,7 +315,7 @@
     "prob_2": 0.454,
     "goles_esperados": [
      1.681,
-     1.935
+     1.936
     ],
     "prob_over_2_5": 0.7,
     "prob_btts": 0.685,
@@ -334,7 +334,7 @@
      ]
     ],
     "cuotas_justas": [
-     2.84,
+     2.85,
      5.15,
      2.2
     ],
@@ -410,7 +410,7 @@
      "por_que": "Bastantes goles esperados (1.68 + 1.94 = 3.62). Probabilidad al over: 70%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.864
+      "prob": 0.865
      },
      "confianza": "baja"
     }
@@ -441,7 +441,7 @@
      ],
      [
       "3-0",
-      0.1057
+      0.1056
      ],
      [
       "5-0",
@@ -451,7 +451,7 @@
     "cuotas_justas": [
      1.06,
      25.71,
-     52.45
+     52.43
     ],
     "resumen": "Gana FC Bayern München (claro favorito, 94%). se esperan goles (+2.5).",
     "confianza": "alta"
@@ -460,8 +460,8 @@
     "fuerza_local": {
      "ataque": 0.62,
      "defensa": 0.34,
-     "neto": 0.959,
-     "peso": 17.8,
+     "neto": 0.96,
+     "peso": 17.7,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -524,11 +524,11 @@
    "local": "SSC Napoli",
    "visitante": "Club Brugge KV",
    "prediccion": {
-    "prob_1": 0.374,
+    "prob_1": 0.375,
     "prob_X": 0.191,
     "prob_2": 0.434,
     "goles_esperados": [
-     1.823,
+     1.824,
      1.975
     ],
     "prob_over_2_5": 0.731,
@@ -635,7 +635,7 @@
     "marcadores": [
      [
       "2-1",
-      0.0925
+      0.0924
      ],
      [
       "1-1",
@@ -659,7 +659,7 @@
     "fuerza_local": {
      "ataque": 0.287,
      "defensa": 0.068,
-     "neto": 0.356,
+     "neto": 0.355,
      "peso": 4.6,
      "fiable": false
     },
@@ -701,7 +701,7 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.36 vs +0.38). AS Roma juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.80 – 1.40; el modelo ve marcando más a AS Roma. En forma reciente pinta algo mejor Sporting Clube de Portugal (1G-2E-2P vs 3G-1E-1P en 5). El modelo tiene pocos datos de AS Roma: tomalo con pinzas.",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.35 vs +0.38). AS Roma juega en casa (~+32% de ventaja, ya contada). Goles esperados: 1.80 – 1.40; el modelo ve marcando más a AS Roma. En forma reciente pinta algo mejor Sporting Clube de Portugal (1G-2E-2P vs 3G-1E-1P en 5). El modelo tiene pocos datos de AS Roma: tomalo con pinzas.",
     "recomendacion": {
      "mercado": "Más de 2.5 goles",
      "prob": 0.62,
@@ -728,7 +728,7 @@
     "prob_2": 0.193,
     "goles_esperados": [
      2.354,
-     1.206
+     1.207
     ],
     "prob_over_2_5": 0.69,
     "prob_btts": 0.624,
@@ -865,7 +865,7 @@
     },
     "fuerza_visitante": {
      "ataque": 0.118,
-     "defensa": 0.041,
+     "defensa": 0.04,
      "neto": 0.159,
      "peso": 11.6,
      "fiable": true
