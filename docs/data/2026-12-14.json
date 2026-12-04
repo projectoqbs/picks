@@ -1,0 +1,496 @@
+{
+ "fecha": "2026-12-14",
+ "actualizado": "2026-12-04T06:39:46+00:00",
+ "partidos": [
+  {
+   "id": 558497,
+   "competicion": "Serie A",
+   "competicion_codigo": "SA",
+   "fecha_utc": "2026-12-14T17:30:00Z",
+   "jornada": 15,
+   "local": "Atalanta BC",
+   "visitante": "Genoa CFC",
+   "prediccion": {
+    "prob_1": 0.557,
+    "prob_X": 0.24,
+    "prob_2": 0.203,
+    "goles_esperados": [
+     1.725,
+     0.941
+    ],
+    "prob_over_2_5": 0.498,
+    "prob_btts": 0.502,
+    "marcadores": [
+     [
+      "1-0",
+      0.1186
+     ],
+     [
+      "1-1",
+      0.1143
+     ],
+     [
+      "2-0",
+      0.1035
+     ]
+    ],
+    "cuotas_justas": [
+     1.8,
+     4.16,
+     4.93
+    ],
+    "resumen": "Gana Atalanta BC (claro favorito, 56%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.299,
+     "defensa": 0.099,
+     "neto": 0.397,
+     "peso": 47.9,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.112,
+     "defensa": 0.031,
+     "neto": -0.081,
+     "peso": 47.8,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 2,
+     "e": 2,
+     "p": 1,
+     "gf": 9,
+     "gc": 10,
+     "racha": [
+      "E",
+      "P",
+      "G",
+      "E",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 3,
+     "e": 0,
+     "p": 2,
+     "gf": 7,
+     "gc": 7,
+     "racha": [
+      "G",
+      "G",
+      "P",
+      "G",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-05-02",
+      "local": "Atalanta BC",
+      "visitante": "Genoa CFC",
+      "goles_local": 0,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-12-21",
+      "local": "Genoa CFC",
+      "visitante": "Atalanta BC",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-05-17",
+      "local": "Genoa CFC",
+      "visitante": "Atalanta BC",
+      "goles_local": 2,
+      "goles_visitante": 3
+     },
+     {
+      "fecha": "2024-10-05",
+      "local": "Atalanta BC",
+      "visitante": "Genoa CFC",
+      "goles_local": 5,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-02-11",
+      "local": "Genoa CFC",
+      "visitante": "Atalanta BC",
+      "goles_local": 1,
+      "goles_visitante": 4
+     }
+    ],
+    "explicacion": "Atalanta BC es más fuerte de fondo (neto +0.40 vs -0.08): ataca ~35% más que el promedio. Atalanta BC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.73 – 0.94; el modelo ve marcando más a Atalanta BC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "recomendacion": {
+     "mercado": "1X",
+     "prob": 0.797,
+     "por_que": "Doble oportunidad: cubre que Atalanta BC no pierda. El escenario que queda afuera (gane Genoa CFC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
+     "alternativa": {
+      "mercado": "1",
+      "prob": 0.557
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 558496,
+   "competicion": "Serie A",
+   "competicion_codigo": "SA",
+   "fecha_utc": "2026-12-14T19:45:00Z",
+   "jornada": 15,
+   "local": "Juventus FC",
+   "visitante": "AC Monza",
+   "prediccion": {
+    "prob_1": 0.697,
+    "prob_X": 0.182,
+    "prob_2": 0.121,
+    "goles_esperados": [
+     2.257,
+     0.825
+    ],
+    "prob_over_2_5": 0.595,
+    "prob_btts": 0.504,
+    "marcadores": [
+     [
+      "2-0",
+      0.1169
+     ],
+     [
+      "1-0",
+      0.1025
+     ],
+     [
+      "2-1",
+      0.0964
+     ]
+    ],
+    "cuotas_justas": [
+     1.44,
+     5.48,
+     8.28
+    ],
+    "resumen": "Gana Juventus FC (claro favorito, 70%). se esperan goles (+2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.218,
+     "defensa": 0.298,
+     "neto": 0.516,
+     "peso": 47.8,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.044,
+     "defensa": -0.319,
+     "neto": -0.363,
+     "peso": 27.2,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 8,
+     "gc": 7,
+     "racha": [
+      "P",
+      "G",
+      "E",
+      "G",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 1,
+     "e": 0,
+     "p": 4,
+     "gf": 5,
+     "gc": 11,
+     "racha": [
+      "P",
+      "P",
+      "P",
+      "G",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2025-04-27",
+      "local": "Juventus FC",
+      "visitante": "AC Monza",
+      "goles_local": 2,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2024-12-22",
+      "local": "AC Monza",
+      "visitante": "Juventus FC",
+      "goles_local": 1,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-05-25",
+      "local": "Juventus FC",
+      "visitante": "AC Monza",
+      "goles_local": 2,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2023-12-01",
+      "local": "AC Monza",
+      "visitante": "Juventus FC",
+      "goles_local": 1,
+      "goles_visitante": 2
+     }
+    ],
+    "explicacion": "Juventus FC es más fuerte de fondo (neto +0.52 vs -0.36): ataca ~24% más que el promedio, encaja ~26% menos. Juventus FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 2.26 – 0.82; el modelo ve marcando más a Juventus FC. Y la forma reciente lo confirma: Juventus FC llega mejor (2G-1E-2P vs 1G-0E-4P).",
+    "recomendacion": {
+     "mercado": "1",
+     "prob": 0.697,
+     "por_que": "Juventus FC es favorito en casa: marca más (2.26 vs 0.82) y es más fuerte de fondo (neto +0.52 vs -0.36). Probabilidad: 70%.",
+     "alternativa": {
+      "mercado": "1X",
+      "prob": 0.879
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 564778,
+   "competicion": "La Liga",
+   "competicion_codigo": "PD",
+   "fecha_utc": "2026-12-14T20:00:00Z",
+   "jornada": 16,
+   "local": "RCD Espanyol de Barcelona",
+   "visitante": "RC Celta de Vigo",
+   "prediccion": {
+    "prob_1": 0.37,
+    "prob_X": 0.303,
+    "prob_2": 0.327,
+    "goles_esperados": [
+     1.132,
+     1.046
+    ],
+    "prob_over_2_5": 0.371,
+    "prob_btts": 0.445,
+    "marcadores": [
+     [
+      "1-1",
+      0.1391
+     ],
+     [
+      "1-0",
+      0.1232
+     ],
+     [
+      "0-0",
+      0.1183
+     ]
+    ],
+    "cuotas_justas": [
+     2.7,
+     3.3,
+     3.06
+    ],
+    "resumen": "Partido parejo. pocos goles (-2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.142,
+     "defensa": 0.118,
+     "neto": -0.024,
+     "peso": 43.4,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.033,
+     "defensa": 0.113,
+     "neto": 0.146,
+     "peso": 48.5,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 2,
+     "e": 2,
+     "p": 1,
+     "gf": 3,
+     "gc": 2,
+     "racha": [
+      "P",
+      "G",
+      "E",
+      "G",
+      "E"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 0,
+     "e": 2,
+     "p": 3,
+     "gf": 2,
+     "gc": 7,
+     "racha": [
+      "E",
+      "P",
+      "E",
+      "P",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-02-14",
+      "local": "RCD Espanyol de Barcelona",
+      "visitante": "RC Celta de Vigo",
+      "goles_local": 2,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2025-11-30",
+      "local": "RC Celta de Vigo",
+      "visitante": "RCD Espanyol de Barcelona",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-04-12",
+      "local": "RC Celta de Vigo",
+      "visitante": "RCD Espanyol de Barcelona",
+      "goles_local": 0,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-11-30",
+      "local": "RCD Espanyol de Barcelona",
+      "visitante": "RC Celta de Vigo",
+      "goles_local": 3,
+      "goles_visitante": 1
+     }
+    ],
+    "explicacion": "RC Celta de Vigo es más fuerte de fondo (neto +0.15 vs -0.02): encaja ~11% menos. RCD Espanyol de Barcelona juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.13 – 1.05; el modelo ve marcando más a RCD Espanyol de Barcelona. Pero ojo: en forma reciente RCD Espanyol de Barcelona llega mejor que RC Celta de Vigo, así que puede estar más cerca de lo que dice el neto.",
+    "recomendacion": {
+     "mercado": "Menos de 2.5 goles",
+     "prob": 0.629,
+     "por_que": "Pocos goles esperados en total (1.13 + 1.05 = 2.18). El modelo ve el partido cerrado (63% al under).",
+     "alternativa": {
+      "mercado": "Menos de 3.5 goles",
+      "prob": 0.824
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 560684,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-14T20:00:00Z",
+   "jornada": 15,
+   "local": "Hull City AFC",
+   "visitante": "Tottenham Hotspur FC",
+   "prediccion": {
+    "prob_1": 0.466,
+    "prob_X": 0.287,
+    "prob_2": 0.247,
+    "goles_esperados": [
+     1.448,
+     0.989
+    ],
+    "prob_over_2_5": 0.44,
+    "prob_btts": 0.491,
+    "marcadores": [
+     [
+      "1-1",
+      0.1361
+     ],
+     [
+      "1-0",
+      0.1157
+     ],
+     [
+      "0-0",
+      0.0983
+     ]
+    ],
+    "cuotas_justas": [
+     2.14,
+     3.48,
+     4.05
+    ],
+    "resumen": "Gana Hull City AFC (ligero favorito, 47%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.018,
+     "defensa": 0.257,
+     "neto": 0.239,
+     "peso": 11.8,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.021,
+     "defensa": 0.026,
+     "neto": 0.047,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 2,
+     "e": 2,
+     "p": 1,
+     "gf": 8,
+     "gc": 6,
+     "racha": [
+      "E",
+      "P",
+      "G",
+      "G",
+      "E"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 3,
+     "e": 1,
+     "p": 1,
+     "gf": 7,
+     "gc": 2,
+     "racha": [
+      "G",
+      "P",
+      "G",
+      "G",
+      "E"
+     ]
+    },
+    "cara_a_cara": [],
+    "explicacion": "Hull City AFC es más fuerte de fondo (neto +0.24 vs +0.05): encaja ~23% menos. Hull City AFC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.45 – 0.99; el modelo ve marcando más a Hull City AFC. Pero ojo: en forma reciente Tottenham Hotspur FC llega mejor que Hull City AFC, así que puede estar más cerca de lo que dice el neto.",
+    "recomendacion": {
+     "mercado": "Menos de 2.5 goles",
+     "prob": 0.56,
+     "por_que": "Pocos goles esperados en total (1.45 + 0.99 = 2.44); la defensa de Hull City AFC aprieta. El modelo ve el partido cerrado (56% al under).",
+     "alternativa": {
+      "mercado": "1X",
+      "prob": 0.753
+     },
+     "confianza": "alta"
+    }
+   }
+  }
+ ]
+}

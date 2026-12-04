@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-13",
- "actualizado": "2026-12-03T05:59:06+00:00",
+ "actualizado": "2026-12-04T06:39:46+00:00",
  "partidos": [
   {
    "id": 558498,
@@ -47,14 +47,14 @@
      "ataque": 0.205,
      "defensa": 0.213,
      "neto": 0.418,
-     "peso": 47.9,
+     "peso": 47.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.456,
      "defensa": 0.362,
      "neto": 0.818,
-     "peso": 47.9,
+     "peso": 47.8,
      "fiable": true
     },
     "forma_local": {
@@ -179,14 +179,14 @@
      "ataque": 0.365,
      "defensa": 0.33,
      "neto": 0.695,
-     "peso": 49.6,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.121,
      "defensa": 0.05,
      "neto": -0.071,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "forma_local": {
@@ -270,390 +270,6 @@
    }
   },
   {
-   "id": 560682,
-   "competicion": "Premier League",
-   "competicion_codigo": "PL",
-   "fecha_utc": "2026-12-13T14:00:00Z",
-   "jornada": 15,
-   "local": "Sunderland AFC",
-   "visitante": "Nottingham Forest FC",
-   "prediccion": {
-    "prob_1": 0.326,
-    "prob_X": 0.316,
-    "prob_2": 0.358,
-    "goles_esperados": [
-     1.052,
-     1.115
-    ],
-    "prob_over_2_5": 0.368,
-    "prob_btts": 0.449,
-    "marcadores": [
-     [
-      "1-1",
-      0.1455
-     ],
-     [
-      "0-0",
-      0.1257
-     ],
-     [
-      "0-1",
-      0.1165
-     ]
-    ],
-    "cuotas_justas": [
-     3.07,
-     3.16,
-     2.8
-    ],
-    "resumen": "Partido parejo. pocos goles (-2.5).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.257,
-     "defensa": 0.096,
-     "neto": -0.162,
-     "peso": 32.3,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": -0.02,
-     "defensa": 0.106,
-     "neto": 0.086,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 1,
-     "e": 1,
-     "p": 3,
-     "gf": 3,
-     "gc": 7,
-     "racha": [
-      "P",
-      "G",
-      "E",
-      "P",
-      "P"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 2,
-     "e": 1,
-     "p": 2,
-     "gf": 7,
-     "gc": 8,
-     "racha": [
-      "P",
-      "G",
-      "P",
-      "G",
-      "E"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-04-24",
-      "local": "Sunderland AFC",
-      "visitante": "Nottingham Forest FC",
-      "goles_local": 0,
-      "goles_visitante": 5
-     },
-     {
-      "fecha": "2025-09-27",
-      "local": "Nottingham Forest FC",
-      "visitante": "Sunderland AFC",
-      "goles_local": 0,
-      "goles_visitante": 1
-     }
-    ],
-    "explicacion": "Nottingham Forest FC es más fuerte de fondo (neto +0.09 vs -0.16): encaja ~10% menos. Sunderland AFC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.05 – 1.11; el modelo ve marcando más a Nottingham Forest FC. Y la forma reciente lo confirma: Nottingham Forest FC llega mejor (2G-1E-2P vs 1G-1E-3P).",
-    "recomendacion": {
-     "mercado": "Menos de 2.5 goles",
-     "prob": 0.632,
-     "por_que": "Pocos goles esperados en total (1.05 + 1.11 = 2.17). El modelo ve el partido cerrado (63% al under).",
-     "alternativa": {
-      "mercado": "Menos de 3.5 goles",
-      "prob": 0.826
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 560685,
-   "competicion": "Premier League",
-   "competicion_codigo": "PL",
-   "fecha_utc": "2026-12-13T14:00:00Z",
-   "jornada": 15,
-   "local": "Brighton & Hove Albion FC",
-   "visitante": "Everton FC",
-   "prediccion": {
-    "prob_1": 0.517,
-    "prob_X": 0.276,
-    "prob_2": 0.207,
-    "goles_esperados": [
-     1.547,
-     0.891
-    ],
-    "prob_over_2_5": 0.44,
-    "prob_btts": 0.474,
-    "marcadores": [
-     [
-      "1-1",
-      0.1304
-     ],
-     [
-      "1-0",
-      0.125
-     ],
-     [
-      "2-0",
-      0.1045
-     ]
-    ],
-    "cuotas_justas": [
-     1.93,
-     3.62,
-     4.83
-    ],
-    "resumen": "Gana Brighton & Hove Albion FC (ligero favorito, 52%).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": 0.185,
-     "defensa": 0.208,
-     "neto": 0.393,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": -0.131,
-     "defensa": 0.163,
-     "neto": 0.032,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 2,
-     "e": 1,
-     "p": 2,
-     "gf": 3,
-     "gc": 3,
-     "racha": [
-      "G",
-      "G",
-      "P",
-      "P",
-      "E"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 2,
-     "e": 1,
-     "p": 2,
-     "gf": 6,
-     "gc": 8,
-     "racha": [
-      "G",
-      "G",
-      "P",
-      "E",
-      "P"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-01-31",
-      "local": "Brighton & Hove Albion FC",
-      "visitante": "Everton FC",
-      "goles_local": 1,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2025-08-24",
-      "local": "Everton FC",
-      "visitante": "Brighton & Hove Albion FC",
-      "goles_local": 2,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2025-01-25",
-      "local": "Brighton & Hove Albion FC",
-      "visitante": "Everton FC",
-      "goles_local": 0,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2024-08-17",
-      "local": "Everton FC",
-      "visitante": "Brighton & Hove Albion FC",
-      "goles_local": 0,
-      "goles_visitante": 3
-     },
-     {
-      "fecha": "2024-02-24",
-      "local": "Brighton & Hove Albion FC",
-      "visitante": "Everton FC",
-      "goles_local": 1,
-      "goles_visitante": 1
-     }
-    ],
-    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.39 vs +0.03): ataca ~20% más que el promedio, encaja ~19% menos. Brighton & Hove Albion FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.55 – 0.89; el modelo ve marcando más a Brighton & Hove Albion FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
-    "recomendacion": {
-     "mercado": "1X",
-     "prob": 0.793,
-     "por_que": "Doble oportunidad: cubre que Brighton & Hove Albion FC no pierda. El escenario que queda afuera (gane Everton FC) es el menos probable (21%), así que el mercado se cumple ~79% de las veces.",
-     "alternativa": {
-      "mercado": "Menos de 2.5 goles",
-      "prob": 0.56
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 560688,
-   "competicion": "Premier League",
-   "competicion_codigo": "PL",
-   "fecha_utc": "2026-12-13T14:00:00Z",
-   "jornada": 15,
-   "local": "Arsenal FC",
-   "visitante": "AFC Bournemouth",
-   "prediccion": {
-    "prob_1": 0.617,
-    "prob_X": 0.239,
-    "prob_2": 0.144,
-    "goles_esperados": [
-     1.831,
-     0.771
-    ],
-    "prob_over_2_5": 0.482,
-    "prob_btts": 0.46,
-    "marcadores": [
-     [
-      "1-0",
-      0.127
-     ],
-     [
-      "2-0",
-      0.1242
-     ],
-     [
-      "1-1",
-      0.1134
-     ]
-    ],
-    "cuotas_justas": [
-     1.62,
-     4.18,
-     6.96
-    ],
-    "resumen": "Gana Arsenal FC (claro favorito, 62%).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": 0.311,
-     "defensa": 0.624,
-     "neto": 0.934,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.14,
-     "defensa": 0.12,
-     "neto": 0.26,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 2,
-     "e": 3,
-     "p": 0,
-     "gf": 7,
-     "gc": 5,
-     "racha": [
-      "G",
-      "G",
-      "E",
-      "E",
-      "E"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 4,
-     "e": 1,
-     "p": 0,
-     "gf": 8,
-     "gc": 2,
-     "racha": [
-      "G",
-      "G",
-      "G",
-      "G",
-      "E"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-04-11",
-      "local": "Arsenal FC",
-      "visitante": "AFC Bournemouth",
-      "goles_local": 1,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2026-01-03",
-      "local": "AFC Bournemouth",
-      "visitante": "Arsenal FC",
-      "goles_local": 2,
-      "goles_visitante": 3
-     },
-     {
-      "fecha": "2025-05-03",
-      "local": "Arsenal FC",
-      "visitante": "AFC Bournemouth",
-      "goles_local": 1,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2024-10-19",
-      "local": "AFC Bournemouth",
-      "visitante": "Arsenal FC",
-      "goles_local": 2,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2024-05-04",
-      "local": "Arsenal FC",
-      "visitante": "AFC Bournemouth",
-      "goles_local": 3,
-      "goles_visitante": 0
-     }
-    ],
-    "explicacion": "Arsenal FC es más fuerte de fondo (neto +0.93 vs +0.26): ataca ~36% más que el promedio, encaja ~46% menos. Arsenal FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.83 – 0.77; el modelo ve marcando más a Arsenal FC. Pero ojo: en forma reciente AFC Bournemouth llega mejor que Arsenal FC, así que puede estar más cerca de lo que dice el neto.",
-    "recomendacion": {
-     "mercado": "1X",
-     "prob": 0.856,
-     "por_que": "Doble oportunidad: cubre que Arsenal FC no pierda. El escenario que queda afuera (gane AFC Bournemouth) es el menos probable (14%), así que el mercado se cumple ~86% de las veces.",
-     "alternativa": {
-      "mercado": "1",
-      "prob": 0.617
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
    "id": 558495,
    "competicion": "Serie A",
    "competicion_codigo": "SA",
@@ -698,14 +314,14 @@
      "ataque": 0.662,
      "defensa": 0.266,
      "neto": 0.928,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.06,
      "defensa": -0.059,
      "neto": -0.119,
-     "peso": 47.9,
+     "peso": 47.8,
      "fiable": true
     },
     "forma_local": {
@@ -833,14 +449,14 @@
      "ataque": -0.084,
      "defensa": 0.111,
      "neto": 0.026,
-     "peso": 33.7,
+     "peso": 33.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.053,
      "defensa": 0.387,
      "neto": 0.441,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "forma_local": {
@@ -917,6 +533,390 @@
    }
   },
   {
+   "id": 560682,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-13T14:00:00Z",
+   "jornada": 15,
+   "local": "Sunderland AFC",
+   "visitante": "Nottingham Forest FC",
+   "prediccion": {
+    "prob_1": 0.326,
+    "prob_X": 0.317,
+    "prob_2": 0.357,
+    "goles_esperados": [
+     1.053,
+     1.115
+    ],
+    "prob_over_2_5": 0.369,
+    "prob_btts": 0.449,
+    "marcadores": [
+     [
+      "1-1",
+      0.146
+     ],
+     [
+      "0-0",
+      0.1261
+     ],
+     [
+      "0-1",
+      0.1159
+     ]
+    ],
+    "cuotas_justas": [
+     3.07,
+     3.15,
+     2.8
+    ],
+    "resumen": "Partido parejo. pocos goles (-2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.256,
+     "defensa": 0.095,
+     "neto": -0.161,
+     "peso": 32.2,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.02,
+     "defensa": 0.106,
+     "neto": 0.086,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 1,
+     "p": 3,
+     "gf": 3,
+     "gc": 7,
+     "racha": [
+      "P",
+      "G",
+      "E",
+      "P",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 7,
+     "gc": 8,
+     "racha": [
+      "P",
+      "G",
+      "P",
+      "G",
+      "E"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-04-24",
+      "local": "Sunderland AFC",
+      "visitante": "Nottingham Forest FC",
+      "goles_local": 0,
+      "goles_visitante": 5
+     },
+     {
+      "fecha": "2025-09-27",
+      "local": "Nottingham Forest FC",
+      "visitante": "Sunderland AFC",
+      "goles_local": 0,
+      "goles_visitante": 1
+     }
+    ],
+    "explicacion": "Nottingham Forest FC es más fuerte de fondo (neto +0.09 vs -0.16): encaja ~10% menos. Sunderland AFC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.05 – 1.11; el modelo ve marcando más a Nottingham Forest FC. Y la forma reciente lo confirma: Nottingham Forest FC llega mejor (2G-1E-2P vs 1G-1E-3P).",
+    "recomendacion": {
+     "mercado": "Menos de 2.5 goles",
+     "prob": 0.631,
+     "por_que": "Pocos goles esperados en total (1.05 + 1.11 = 2.17). El modelo ve el partido cerrado (63% al under).",
+     "alternativa": {
+      "mercado": "Menos de 3.5 goles",
+      "prob": 0.826
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 560685,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-13T14:00:00Z",
+   "jornada": 15,
+   "local": "Brighton & Hove Albion FC",
+   "visitante": "Everton FC",
+   "prediccion": {
+    "prob_1": 0.516,
+    "prob_X": 0.277,
+    "prob_2": 0.207,
+    "goles_esperados": [
+     1.547,
+     0.892
+    ],
+    "prob_over_2_5": 0.44,
+    "prob_btts": 0.475,
+    "marcadores": [
+     [
+      "1-1",
+      0.1309
+     ],
+     [
+      "1-0",
+      0.1246
+     ],
+     [
+      "2-0",
+      0.1044
+     ]
+    ],
+    "cuotas_justas": [
+     1.94,
+     3.61,
+     4.84
+    ],
+    "resumen": "Gana Brighton & Hove Albion FC (ligero favorito, 52%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.185,
+     "defensa": 0.208,
+     "neto": 0.393,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.131,
+     "defensa": 0.163,
+     "neto": 0.032,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 3,
+     "gc": 3,
+     "racha": [
+      "G",
+      "G",
+      "P",
+      "P",
+      "E"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 6,
+     "gc": 8,
+     "racha": [
+      "G",
+      "G",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-01-31",
+      "local": "Brighton & Hove Albion FC",
+      "visitante": "Everton FC",
+      "goles_local": 1,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-08-24",
+      "local": "Everton FC",
+      "visitante": "Brighton & Hove Albion FC",
+      "goles_local": 2,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-01-25",
+      "local": "Brighton & Hove Albion FC",
+      "visitante": "Everton FC",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-08-17",
+      "local": "Everton FC",
+      "visitante": "Brighton & Hove Albion FC",
+      "goles_local": 0,
+      "goles_visitante": 3
+     },
+     {
+      "fecha": "2024-02-24",
+      "local": "Brighton & Hove Albion FC",
+      "visitante": "Everton FC",
+      "goles_local": 1,
+      "goles_visitante": 1
+     }
+    ],
+    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.39 vs +0.03): ataca ~20% más que el promedio, encaja ~19% menos. Brighton & Hove Albion FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.55 – 0.89; el modelo ve marcando más a Brighton & Hove Albion FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "recomendacion": {
+     "mercado": "1X",
+     "prob": 0.793,
+     "por_que": "Doble oportunidad: cubre que Brighton & Hove Albion FC no pierda. El escenario que queda afuera (gane Everton FC) es el menos probable (21%), así que el mercado se cumple ~79% de las veces.",
+     "alternativa": {
+      "mercado": "Menos de 2.5 goles",
+      "prob": 0.56
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 560688,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-13T14:00:00Z",
+   "jornada": 15,
+   "local": "Arsenal FC",
+   "visitante": "AFC Bournemouth",
+   "prediccion": {
+    "prob_1": 0.617,
+    "prob_X": 0.24,
+    "prob_2": 0.143,
+    "goles_esperados": [
+     1.832,
+     0.772
+    ],
+    "prob_over_2_5": 0.482,
+    "prob_btts": 0.461,
+    "marcadores": [
+     [
+      "1-0",
+      0.1265
+     ],
+     [
+      "2-0",
+      0.1242
+     ],
+     [
+      "1-1",
+      0.1137
+     ]
+    ],
+    "cuotas_justas": [
+     1.62,
+     4.16,
+     6.98
+    ],
+    "resumen": "Gana Arsenal FC (claro favorito, 62%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.311,
+     "defensa": 0.624,
+     "neto": 0.935,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.14,
+     "defensa": 0.12,
+     "neto": 0.26,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 2,
+     "e": 3,
+     "p": 0,
+     "gf": 7,
+     "gc": 5,
+     "racha": [
+      "G",
+      "G",
+      "E",
+      "E",
+      "E"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 4,
+     "e": 1,
+     "p": 0,
+     "gf": 8,
+     "gc": 2,
+     "racha": [
+      "G",
+      "G",
+      "G",
+      "G",
+      "E"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-04-11",
+      "local": "Arsenal FC",
+      "visitante": "AFC Bournemouth",
+      "goles_local": 1,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2026-01-03",
+      "local": "AFC Bournemouth",
+      "visitante": "Arsenal FC",
+      "goles_local": 2,
+      "goles_visitante": 3
+     },
+     {
+      "fecha": "2025-05-03",
+      "local": "Arsenal FC",
+      "visitante": "AFC Bournemouth",
+      "goles_local": 1,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-10-19",
+      "local": "AFC Bournemouth",
+      "visitante": "Arsenal FC",
+      "goles_local": 2,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2024-05-04",
+      "local": "Arsenal FC",
+      "visitante": "AFC Bournemouth",
+      "goles_local": 3,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Arsenal FC es más fuerte de fondo (neto +0.94 vs +0.26): ataca ~36% más que el promedio, encaja ~46% menos. Arsenal FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.83 – 0.77; el modelo ve marcando más a Arsenal FC. Pero ojo: en forma reciente AFC Bournemouth llega mejor que Arsenal FC, así que puede estar más cerca de lo que dice el neto.",
+    "recomendacion": {
+     "mercado": "1X",
+     "prob": 0.857,
+     "por_que": "Doble oportunidad: cubre que Arsenal FC no pierda. El escenario que queda afuera (gane AFC Bournemouth) es el menos probable (14%), así que el mercado se cumple ~86% de las veces.",
+     "alternativa": {
+      "mercado": "1",
+      "prob": 0.617
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
    "id": 565889,
    "competicion": "Bundesliga",
    "competicion_codigo": "BL1",
@@ -961,14 +961,14 @@
      "ataque": 0.021,
      "defensa": 0.032,
      "neto": 0.052,
-     "peso": 42.3,
+     "peso": 42.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.08,
      "defensa": 0.103,
      "neto": 0.183,
-     "peso": 42.3,
+     "peso": 42.2,
      "fiable": true
     },
     "forma_local": {
@@ -1103,7 +1103,7 @@
      "ataque": 0.076,
      "defensa": 0.15,
      "neto": 0.226,
-     "peso": 47.7,
+     "peso": 47.6,
      "fiable": true
     },
     "forma_local": {
@@ -1190,15 +1190,15 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.286,
-     "defensa": -0.087,
+     "defensa": -0.088,
      "neto": 0.198,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.269,
      "defensa": 0.102,
-     "neto": 0.372,
+     "neto": 0.371,
      "peso": 42.8,
      "fiable": true
     },
@@ -1283,105 +1283,6 @@
    }
   },
   {
-   "id": 560687,
-   "competicion": "Premier League",
-   "competicion_codigo": "PL",
-   "fecha_utc": "2026-12-13T16:30:00Z",
-   "jornada": 15,
-   "local": "Coventry City FC",
-   "visitante": "Aston Villa FC",
-   "prediccion": {
-    "prob_1": 0.275,
-    "prob_X": 0.247,
-    "prob_2": 0.478,
-    "goles_esperados": [
-     1.337,
-     1.813
-    ],
-    "prob_over_2_5": 0.609,
-    "prob_btts": 0.626,
-    "marcadores": [
-     [
-      "1-1",
-      0.1125
-     ],
-     [
-      "1-2",
-      0.0942
-     ],
-     [
-      "0-2",
-      0.0704
-     ]
-    ],
-    "cuotas_justas": [
-     3.64,
-     4.05,
-     2.09
-    ],
-    "resumen": "Gana Aston Villa FC (ligero favorito, 48%). se esperan goles (+2.5). ambos marcan.",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.068,
-     "defensa": -0.21,
-     "neto": -0.278,
-     "peso": 11.8,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.161,
-     "defensa": 0.056,
-     "neto": 0.217,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 3,
-     "e": 0,
-     "p": 2,
-     "gf": 9,
-     "gc": 9,
-     "racha": [
-      "G",
-      "P",
-      "G",
-      "P",
-      "G"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 1,
-     "e": 4,
-     "p": 0,
-     "gf": 9,
-     "gc": 8,
-     "racha": [
-      "E",
-      "E",
-      "E",
-      "E",
-      "G"
-     ]
-    },
-    "cara_a_cara": [],
-    "explicacion": "Aston Villa FC es más fuerte de fondo (neto +0.22 vs -0.28): ataca ~17% más que el promedio. Coventry City FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.34 – 1.81; el modelo ve marcando más a Aston Villa FC. Pero ojo: en forma reciente Coventry City FC llega mejor que Aston Villa FC, así que puede estar más cerca de lo que dice el neto.",
-    "recomendacion": {
-     "mercado": "X2",
-     "prob": 0.725,
-     "por_que": "Doble oportunidad: cubre que Coventry City FC no gane. El escenario que queda afuera (gane Coventry City FC) es el menos probable (28%), así que el mercado se cumple ~72% de las veces.",
-     "alternativa": {
-      "mercado": "Más de 1.5 goles",
-      "prob": 0.831
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
    "id": 565891,
    "competicion": "Bundesliga",
    "competicion_codigo": "BL1",
@@ -1406,7 +1307,7 @@
      ],
      [
       "1-2",
-      0.0789
+      0.0788
      ],
      [
       "0-3",
@@ -1426,14 +1327,14 @@
      "ataque": 0.131,
      "defensa": -0.086,
      "neto": 0.045,
-     "peso": 42.3,
+     "peso": 42.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.731,
      "defensa": 0.375,
      "neto": 1.105,
-     "peso": 42.3,
+     "peso": 42.2,
      "fiable": true
     },
     "forma_local": {
@@ -1517,6 +1418,105 @@
    }
   },
   {
+   "id": 560687,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-13T16:30:00Z",
+   "jornada": 15,
+   "local": "Coventry City FC",
+   "visitante": "Aston Villa FC",
+   "prediccion": {
+    "prob_1": 0.275,
+    "prob_X": 0.247,
+    "prob_2": 0.478,
+    "goles_esperados": [
+     1.337,
+     1.814
+    ],
+    "prob_over_2_5": 0.61,
+    "prob_btts": 0.626,
+    "marcadores": [
+     [
+      "1-1",
+      0.1129
+     ],
+     [
+      "1-2",
+      0.0942
+     ],
+     [
+      "0-2",
+      0.0705
+     ]
+    ],
+    "cuotas_justas": [
+     3.64,
+     4.04,
+     2.09
+    ],
+    "resumen": "Gana Aston Villa FC (ligero favorito, 48%). se esperan goles (+2.5). ambos marcan.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.068,
+     "defensa": -0.21,
+     "neto": -0.278,
+     "peso": 11.8,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.161,
+     "defensa": 0.056,
+     "neto": 0.217,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 3,
+     "e": 0,
+     "p": 2,
+     "gf": 9,
+     "gc": 9,
+     "racha": [
+      "G",
+      "P",
+      "G",
+      "P",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 1,
+     "e": 4,
+     "p": 0,
+     "gf": 9,
+     "gc": 8,
+     "racha": [
+      "E",
+      "E",
+      "E",
+      "E",
+      "G"
+     ]
+    },
+    "cara_a_cara": [],
+    "explicacion": "Aston Villa FC es más fuerte de fondo (neto +0.22 vs -0.28): ataca ~17% más que el promedio. Coventry City FC juega en casa (~+21% de ventaja, ya contada). Goles esperados: 1.34 – 1.81; el modelo ve marcando más a Aston Villa FC. Pero ojo: en forma reciente Coventry City FC llega mejor que Aston Villa FC, así que puede estar más cerca de lo que dice el neto.",
+    "recomendacion": {
+     "mercado": "X2",
+     "prob": 0.726,
+     "por_que": "Doble oportunidad: cubre que Coventry City FC no gane. El escenario que queda afuera (gane Coventry City FC) es el menos probable (27%), así que el mercado se cumple ~73% de las veces.",
+     "alternativa": {
+      "mercado": "Más de 1.5 goles",
+      "prob": 0.831
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
    "id": 558493,
    "competicion": "Serie A",
    "competicion_codigo": "SA",
@@ -1530,7 +1530,7 @@
     "prob_2": 0.431,
     "goles_esperados": [
      1.027,
-     1.319
+     1.318
     ],
     "prob_over_2_5": 0.416,
     "prob_btts": 0.472,
@@ -1561,14 +1561,14 @@
      "ataque": -0.309,
      "defensa": -0.046,
      "neto": -0.355,
-     "peso": 42.8,
+     "peso": 42.7,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.081,
      "defensa": -0.058,
      "neto": 0.022,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -1653,7 +1653,7 @@
    "local": "Real Sociedad de Fútbol",
    "visitante": "Getafe CF",
    "prediccion": {
-    "prob_1": 0.487,
+    "prob_1": 0.488,
     "prob_X": 0.285,
     "prob_2": 0.227,
     "goles_esperados": [
@@ -1665,7 +1665,7 @@
     "marcadores": [
      [
       "1-0",
-      0.1431
+      0.143
      ],
      [
       "1-1",
@@ -1688,15 +1688,15 @@
     "fuerza_local": {
      "ataque": 0.163,
      "defensa": -0.112,
-     "neto": 0.051,
-     "peso": 49.6,
+     "neto": 0.052,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.4,
      "defensa": 0.219,
      "neto": -0.18,
-     "peso": 48.6,
+     "peso": 48.5,
      "fiable": true
     },
     "forma_local": {
@@ -1824,7 +1824,7 @@
      "ataque": 0.01,
      "defensa": 0.003,
      "neto": 0.013,
-     "peso": 42.3,
+     "peso": 42.2,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -1927,15 +1927,15 @@
     "prob_X": 0.259,
     "prob_2": 0.384,
     "goles_esperados": [
-     1.498,
-     1.561
+     1.499,
+     1.562
     ],
     "prob_over_2_5": 0.59,
     "prob_btts": 0.623,
     "marcadores": [
      [
       "1-1",
-      0.1189
+      0.1192
      ],
      [
       "1-2",
@@ -1948,7 +1948,7 @@
     ],
     "cuotas_justas": [
      2.8,
-     3.87,
+     3.86,
      2.6
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
@@ -1956,17 +1956,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.057,
+     "ataque": -0.056,
      "defensa": -0.099,
      "neto": -0.155,
-     "peso": 47.8,
+     "peso": 47.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.122,
-     "defensa": -0.046,
+     "ataque": 0.123,
+     "defensa": -0.047,
      "neto": 0.076,
-     "peso": 47.7,
+     "peso": 47.6,
      "fiable": true
     },
     "forma_local": {
@@ -2094,14 +2094,14 @@
      "ataque": 0.2,
      "defensa": 0.33,
      "neto": 0.53,
-     "peso": 47.9,
+     "peso": 47.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.323,
      "defensa": 0.214,
      "neto": 0.537,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -2229,14 +2229,14 @@
      "ataque": 0.182,
      "defensa": 0.177,
      "neto": 0.359,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.358,
      "defensa": 0.067,
      "neto": 0.425,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "forma_local": {
@@ -2329,7 +2329,7 @@
    "visitante": "CA Osasuna",
    "prediccion": {
     "prob_1": 0.778,
-    "prob_X": 0.147,
+    "prob_X": 0.148,
     "prob_2": 0.074,
     "goles_esperados": [
      2.575,
@@ -2354,7 +2354,7 @@
     "cuotas_justas": [
      1.28,
      6.78,
-     13.49
+     13.48
     ],
     "resumen": "Gana Real Madrid CF (claro favorito, 78%). se esperan goles (+2.5).",
     "confianza": "alta"
@@ -2363,15 +2363,15 @@
     "fuerza_local": {
      "ataque": 0.547,
      "defensa": 0.445,
-     "neto": 0.993,
-     "peso": 49.6,
+     "neto": 0.992,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.064,
      "defensa": -0.02,
      "neto": -0.083,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "forma_local": {
