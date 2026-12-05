@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-14",
- "actualizado": "2026-12-04T21:46:42+00:00",
+ "actualizado": "2026-12-05T14:58:24+00:00",
  "partidos": [
   {
    "id": 558497,
@@ -16,7 +16,7 @@
     "prob_2": 0.203,
     "goles_esperados": [
      1.729,
-     0.94
+     0.941
     ],
     "prob_over_2_5": 0.499,
     "prob_btts": 0.502,
@@ -47,7 +47,7 @@
      "ataque": 0.299,
      "defensa": 0.097,
      "neto": 0.396,
-     "peso": 47.8,
+     "peso": 47.7,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -182,7 +182,7 @@
      "ataque": 0.219,
      "defensa": 0.297,
      "neto": 0.515,
-     "peso": 47.8,
+     "peso": 47.7,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -274,64 +274,64 @@
    "local": "RCD Espanyol de Barcelona",
    "visitante": "RC Celta de Vigo",
    "prediccion": {
-    "prob_1": 0.37,
-    "prob_X": 0.303,
-    "prob_2": 0.327,
+    "prob_1": 0.374,
+    "prob_X": 0.3,
+    "prob_2": 0.326,
     "goles_esperados": [
-     1.132,
-     1.046
+     1.155,
+     1.059
     ],
-    "prob_over_2_5": 0.371,
-    "prob_btts": 0.445,
+    "prob_over_2_5": 0.381,
+    "prob_btts": 0.452,
     "marcadores": [
      [
       "1-1",
-      0.1391
+      0.1386
      ],
      [
       "1-0",
-      0.1232
+      0.1213
      ],
      [
       "0-0",
-      0.1183
+      0.1142
      ]
     ],
     "cuotas_justas": [
-     2.7,
-     3.3,
-     3.06
+     2.67,
+     3.34,
+     3.07
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.142,
-     "defensa": 0.118,
-     "neto": -0.024,
-     "peso": 43.4,
+     "ataque": -0.122,
+     "defensa": 0.106,
+     "neto": -0.016,
+     "peso": 44.3,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.033,
-     "defensa": 0.113,
-     "neto": 0.146,
+     "ataque": 0.032,
+     "defensa": 0.114,
+     "neto": 0.145,
      "peso": 48.4,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
      "g": 2,
-     "e": 2,
-     "p": 1,
-     "gf": 3,
+     "e": 3,
+     "p": 0,
+     "gf": 4,
      "gc": 2,
      "racha": [
-      "P",
       "G",
       "E",
       "G",
+      "E",
       "E"
      ]
     },
@@ -380,14 +380,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "RC Celta de Vigo es más fuerte de fondo (neto +0.15 vs -0.02): encaja ~11% menos. RCD Espanyol de Barcelona juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.13 – 1.05; el modelo ve marcando más a RCD Espanyol de Barcelona. Pero ojo: en forma reciente RCD Espanyol de Barcelona llega mejor que RC Celta de Vigo, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "RC Celta de Vigo es más fuerte de fondo (neto +0.14 vs -0.02): encaja ~11% menos. RCD Espanyol de Barcelona juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.16 – 1.06; el modelo ve marcando más a RCD Espanyol de Barcelona. Pero ojo: en forma reciente RCD Espanyol de Barcelona llega mejor que RC Celta de Vigo, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.629,
-     "por_que": "Pocos goles esperados en total (1.13 + 1.05 = 2.18). El modelo ve el partido cerrado (63% al under).",
+     "prob": 0.619,
+     "por_que": "Pocos goles esperados en total (1.16 + 1.06 = 2.21). El modelo ve el partido cerrado (62% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.824
+      "prob": 0.817
      },
      "confianza": "alta"
     }
@@ -402,50 +402,50 @@
    "local": "Hull City AFC",
    "visitante": "Tottenham Hotspur FC",
    "prediccion": {
-    "prob_1": 0.466,
-    "prob_X": 0.287,
-    "prob_2": 0.247,
+    "prob_1": 0.468,
+    "prob_X": 0.286,
+    "prob_2": 0.245,
     "goles_esperados": [
-     1.448,
-     0.989
+     1.452,
+     0.986
     ],
     "prob_over_2_5": 0.44,
     "prob_btts": 0.491,
     "marcadores": [
      [
       "1-1",
-      0.1361
+      0.1358
      ],
      [
       "1-0",
-      0.1157
+      0.116
      ],
      [
       "0-0",
-      0.0983
+      0.0981
      ]
     ],
     "cuotas_justas": [
      2.14,
-     3.48,
-     4.05
+     3.49,
+     4.08
     ],
     "resumen": "Gana Hull City AFC (ligero favorito, 47%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.018,
-     "defensa": 0.257,
-     "neto": 0.239,
+     "ataque": -0.017,
+     "defensa": 0.258,
+     "neto": 0.241,
      "peso": 11.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.021,
+     "ataque": 0.022,
      "defensa": 0.026,
-     "neto": 0.047,
-     "peso": 47.6,
+     "neto": 0.048,
+     "peso": 47.5,
      "fiable": true
     },
     "forma_local": {
@@ -486,7 +486,7 @@
      "por_que": "Pocos goles esperados en total (1.45 + 0.99 = 2.44); la defensa de Hull City AFC aprieta. El modelo ve el partido cerrado (56% al under).",
      "alternativa": {
       "mercado": "1X",
-      "prob": 0.753
+      "prob": 0.755
      },
      "confianza": "alta"
     }

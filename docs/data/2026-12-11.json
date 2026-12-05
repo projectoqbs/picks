@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-11",
- "actualizado": "2026-12-04T21:46:42+00:00",
+ "actualizado": "2026-12-05T14:58:24+00:00",
  "partidos": [
   {
    "id": 565888,
@@ -13,7 +13,7 @@
    "prediccion": {
     "prob_1": 0.524,
     "prob_X": 0.292,
-    "prob_2": 0.183,
+    "prob_2": 0.184,
     "goles_esperados": [
      1.387,
      0.709
@@ -23,7 +23,7 @@
     "marcadores": [
      [
       "1-0",
-      0.163
+      0.1629
      ],
      [
       "0-0",
@@ -95,7 +95,121 @@
      "por_que": "Pocos goles esperados en total (1.39 + 0.71 = 2.10). El modelo ve el partido cerrado (65% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.84
+      "prob": 0.839
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 558491,
+   "competicion": "Serie A",
+   "competicion_codigo": "SA",
+   "fecha_utc": "2026-12-11T19:45:00Z",
+   "jornada": 15,
+   "local": "Udinese Calcio",
+   "visitante": "Frosinone Calcio",
+   "prediccion": {
+    "prob_1": 0.318,
+    "prob_X": 0.226,
+    "prob_2": 0.457,
+    "goles_esperados": [
+     1.517,
+     1.851
+    ],
+    "prob_over_2_5": 0.654,
+    "prob_btts": 0.659,
+    "marcadores": [
+     [
+      "1-1",
+      0.0974
+     ],
+     [
+      "1-2",
+      0.0895
+     ],
+     [
+      "2-1",
+      0.0734
+     ]
+    ],
+    "cuotas_justas": [
+     3.15,
+     4.43,
+     2.19
+    ],
+    "resumen": "Gana Frosinone Calcio (ligero favorito, 46%). se esperan goles (+2.5). ambos marcan.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.07,
+     "defensa": -0.087,
+     "neto": -0.157,
+     "peso": 47.7,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.381,
+     "defensa": -0.209,
+     "neto": 0.172,
+     "peso": 16.9,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 2,
+     "p": 2,
+     "gf": 5,
+     "gc": 8,
+     "racha": [
+      "E",
+      "P",
+      "P",
+      "E",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 3,
+     "e": 0,
+     "p": 2,
+     "gf": 11,
+     "gc": 7,
+     "racha": [
+      "G",
+      "G",
+      "P",
+      "P",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2024-05-26",
+      "local": "Frosinone Calcio",
+      "visitante": "Udinese Calcio",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2023-09-02",
+      "local": "Udinese Calcio",
+      "visitante": "Frosinone Calcio",
+      "goles_local": 0,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Frosinone Calcio es más fuerte de fondo (neto +0.17 vs -0.16): ataca ~46% más que el promedio. Udinese Calcio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.52 – 1.85; el modelo ve marcando más a Frosinone Calcio. Y la forma reciente lo confirma: Frosinone Calcio llega mejor (3G-0E-2P vs 1G-2E-2P).",
+    "recomendacion": {
+     "mercado": "Ambos marcan: Sí",
+     "prob": 0.659,
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.52 y 1.85. Probabilidad: 66%.",
+     "alternativa": {
+      "mercado": "Más de 1.5 goles",
+      "prob": 0.85
      },
      "confianza": "alta"
     }
@@ -146,7 +260,7 @@
      "ataque": -0.123,
      "defensa": -0.04,
      "neto": -0.162,
-     "peso": 38.2,
+     "peso": 38.1,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -227,120 +341,6 @@
    }
   },
   {
-   "id": 558491,
-   "competicion": "Serie A",
-   "competicion_codigo": "SA",
-   "fecha_utc": "2026-12-11T19:45:00Z",
-   "jornada": 15,
-   "local": "Udinese Calcio",
-   "visitante": "Frosinone Calcio",
-   "prediccion": {
-    "prob_1": 0.318,
-    "prob_X": 0.226,
-    "prob_2": 0.456,
-    "goles_esperados": [
-     1.517,
-     1.851
-    ],
-    "prob_over_2_5": 0.654,
-    "prob_btts": 0.659,
-    "marcadores": [
-     [
-      "1-1",
-      0.0974
-     ],
-     [
-      "1-2",
-      0.0895
-     ],
-     [
-      "2-1",
-      0.0734
-     ]
-    ],
-    "cuotas_justas": [
-     3.15,
-     4.43,
-     2.19
-    ],
-    "resumen": "Gana Frosinone Calcio (ligero favorito, 46%). se esperan goles (+2.5). ambos marcan.",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.07,
-     "defensa": -0.087,
-     "neto": -0.157,
-     "peso": 47.8,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.381,
-     "defensa": -0.209,
-     "neto": 0.172,
-     "peso": 16.9,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 1,
-     "e": 2,
-     "p": 2,
-     "gf": 5,
-     "gc": 8,
-     "racha": [
-      "E",
-      "P",
-      "P",
-      "E",
-      "G"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 3,
-     "e": 0,
-     "p": 2,
-     "gf": 11,
-     "gc": 7,
-     "racha": [
-      "G",
-      "G",
-      "P",
-      "P",
-      "G"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2024-05-26",
-      "local": "Frosinone Calcio",
-      "visitante": "Udinese Calcio",
-      "goles_local": 0,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2023-09-02",
-      "local": "Udinese Calcio",
-      "visitante": "Frosinone Calcio",
-      "goles_local": 0,
-      "goles_visitante": 0
-     }
-    ],
-    "explicacion": "Frosinone Calcio es más fuerte de fondo (neto +0.17 vs -0.16): ataca ~46% más que el promedio. Udinese Calcio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.52 – 1.85; el modelo ve marcando más a Frosinone Calcio. Y la forma reciente lo confirma: Frosinone Calcio llega mejor (3G-0E-2P vs 1G-2E-2P).",
-    "recomendacion": {
-     "mercado": "Ambos marcan: Sí",
-     "prob": 0.659,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.52 y 1.85. Probabilidad: 66%.",
-     "alternativa": {
-      "mercado": "Más de 1.5 goles",
-      "prob": 0.85
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
    "id": 564783,
    "competicion": "La Liga",
    "competicion_codigo": "PD",
@@ -349,19 +349,19 @@
    "local": "Elche CF",
    "visitante": "Sevilla FC",
    "prediccion": {
-    "prob_1": 0.446,
-    "prob_X": 0.253,
+    "prob_1": 0.445,
+    "prob_X": 0.254,
     "prob_2": 0.301,
     "goles_esperados": [
-     1.605,
-     1.28
+     1.603,
+     1.279
     ],
-    "prob_over_2_5": 0.551,
+    "prob_over_2_5": 0.55,
     "prob_btts": 0.581,
     "marcadores": [
      [
       "1-1",
-      0.119
+      0.1192
      ],
      [
       "2-1",
@@ -369,12 +369,12 @@
      ],
      [
       "1-0",
-      0.0853
+      0.0856
      ]
     ],
     "cuotas_justas": [
-     2.24,
-     3.95,
+     2.25,
+     3.94,
      3.32
     ],
     "resumen": "Gana Elche CF (ligero favorito, 45%). ambos marcan.",
@@ -382,17 +382,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.05,
-     "defensa": -0.056,
+     "ataque": 0.049,
+     "defensa": -0.055,
      "neto": -0.006,
-     "peso": 33.1,
+     "peso": 33.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.061,
-     "defensa": -0.044,
-     "neto": 0.017,
-     "peso": 48.5,
+     "ataque": 0.06,
+     "defensa": -0.043,
+     "neto": 0.016,
+     "peso": 48.4,
      "fiable": true
     },
     "forma_local": {
