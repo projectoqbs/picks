@@ -1,262 +1,12 @@
 {
- "actualizado": "2026-12-05T14:58:20+00:00",
+ "actualizado": "2026-12-06T14:57:29+00:00",
  "fixtures": [
-  {
-   "id": 564772,
-   "competicion_codigo": "PD",
-   "competicion": "La Liga",
-   "fecha_utc": "2026-12-05T13:00:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 15,
-   "local": "Real Racing Club de Santander",
-   "visitante": "RC Deportivo La Coruña"
-  },
-  {
-   "id": 558507,
-   "competicion_codigo": "SA",
-   "competicion": "Serie A",
-   "fecha_utc": "2026-12-05T14:00:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 14,
-   "local": "AC Monza",
-   "visitante": "Como 1907"
-  },
-  {
-   "id": 565875,
-   "competicion_codigo": "BL1",
-   "competicion": "Bundesliga",
-   "fecha_utc": "2026-12-05T14:30:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 12,
-   "local": "1. FC Union Berlin",
-   "visitante": "Hamburger SV"
-  },
-  {
-   "id": 565877,
-   "competicion_codigo": "BL1",
-   "competicion": "Bundesliga",
-   "fecha_utc": "2026-12-05T14:30:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 12,
-   "local": "Bayer 04 Leverkusen",
-   "visitante": "Borussia Mönchengladbach"
-  },
-  {
-   "id": 565879,
-   "competicion_codigo": "BL1",
-   "competicion": "Bundesliga",
-   "fecha_utc": "2026-12-05T14:30:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 12,
-   "local": "RB Leipzig",
-   "visitante": "1. FSV Mainz 05"
-  },
-  {
-   "id": 565881,
-   "competicion_codigo": "BL1",
-   "competicion": "Bundesliga",
-   "fecha_utc": "2026-12-05T14:30:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 12,
-   "local": "SC Freiburg",
-   "visitante": "TSG 1899 Hoffenheim"
-  },
-  {
-   "id": 565883,
-   "competicion_codigo": "BL1",
-   "competicion": "Bundesliga",
-   "fecha_utc": "2026-12-05T14:30:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 12,
-   "local": "FC Augsburg",
-   "visitante": "1. FC Köln"
-  },
-  {
-   "id": 560673,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-05T15:00:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "Manchester United FC",
-   "visitante": "Coventry City FC"
-  },
-  {
-   "id": 560674,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-05T15:00:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "Leeds United FC",
-   "visitante": "Ipswich Town FC"
-  },
-  {
-   "id": 560678,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-05T15:00:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "AFC Bournemouth",
-   "visitante": "Hull City AFC"
-  },
-  {
-   "id": 560679,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-05T15:00:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "Aston Villa FC",
-   "visitante": "Crystal Palace FC"
-  },
-  {
-   "id": 564777,
-   "competicion_codigo": "PD",
-   "competicion": "La Liga",
-   "fecha_utc": "2026-12-05T15:15:00Z",
-   "estado": "TIMED",
-   "jornada": 15,
-   "local": "Rayo Vallecano de Madrid",
-   "visitante": "Levante UD"
-  },
-  {
-   "id": 559606,
-   "competicion_codigo": "FL1",
-   "competicion": "Ligue 1",
-   "fecha_utc": "2026-12-05T16:15:00Z",
-   "estado": "TIMED",
-   "jornada": 13,
-   "local": "Lille OSC",
-   "visitante": "AJ Auxerre"
-  },
-  {
-   "id": 558501,
-   "competicion_codigo": "SA",
-   "competicion": "Serie A",
-   "fecha_utc": "2026-12-05T17:00:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "Frosinone Calcio",
-   "visitante": "FC Internazionale Milano"
-  },
-  {
-   "id": 560680,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-05T17:30:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "Nottingham Forest FC",
-   "visitante": "Brighton & Hove Albion FC"
-  },
-  {
-   "id": 564776,
-   "competicion_codigo": "PD",
-   "competicion": "La Liga",
-   "fecha_utc": "2026-12-05T17:30:00Z",
-   "estado": "TIMED",
-   "jornada": 15,
-   "local": "Villarreal CF",
-   "visitante": "Real Sociedad de Fútbol"
-  },
-  {
-   "id": 565878,
-   "competicion_codigo": "BL1",
-   "competicion": "Bundesliga",
-   "fecha_utc": "2026-12-05T17:30:00Z",
-   "estado": "TIMED",
-   "jornada": 12,
-   "local": "Eintracht Frankfurt",
-   "visitante": "SV Werder Bremen"
-  },
-  {
-   "id": 558508,
-   "competicion_codigo": "SA",
-   "competicion": "Serie A",
-   "fecha_utc": "2026-12-05T19:45:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "SSC Napoli",
-   "visitante": "US Lecce"
-  },
-  {
-   "id": 559604,
-   "competicion_codigo": "FL1",
-   "competicion": "Ligue 1",
-   "fecha_utc": "2026-12-05T19:45:00Z",
-   "estado": "TIMED",
-   "jornada": 13,
-   "local": "AS Monaco FC",
-   "visitante": "Angers SCO"
-  },
-  {
-   "id": 559605,
-   "competicion_codigo": "FL1",
-   "competicion": "Ligue 1",
-   "fecha_utc": "2026-12-05T19:45:00Z",
-   "estado": "TIMED",
-   "jornada": 13,
-   "local": "Racing Club de Lens",
-   "visitante": "Le Havre AC"
-  },
-  {
-   "id": 559610,
-   "competicion_codigo": "FL1",
-   "competicion": "Ligue 1",
-   "fecha_utc": "2026-12-05T19:45:00Z",
-   "estado": "TIMED",
-   "jornada": 13,
-   "local": "RC Strasbourg Alsace",
-   "visitante": "FC Lorient"
-  },
-  {
-   "id": 559611,
-   "competicion_codigo": "FL1",
-   "competicion": "Ligue 1",
-   "fecha_utc": "2026-12-05T19:45:00Z",
-   "estado": "TIMED",
-   "jornada": 13,
-   "local": "Paris FC",
-   "visitante": "Le Mans FC"
-  },
-  {
-   "id": 560677,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-05T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "Brentford FC",
-   "visitante": "Manchester City FC"
-  },
-  {
-   "id": 564773,
-   "competicion_codigo": "PD",
-   "competicion": "La Liga",
-   "fecha_utc": "2026-12-05T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 15,
-   "local": "FC Barcelona",
-   "visitante": "RC Celta de Vigo"
-  },
-  {
-   "id": 558499,
-   "competicion_codigo": "SA",
-   "competicion": "Serie A",
-   "fecha_utc": "2026-12-06T11:30:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "Genoa CFC",
-   "visitante": "Torino FC"
-  },
   {
    "id": 564768,
    "competicion_codigo": "PD",
    "competicion": "La Liga",
    "fecha_utc": "2026-12-06T13:00:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 15,
    "local": "CA Osasuna",
    "visitante": "Elche CF"
@@ -286,7 +36,7 @@
    "competicion_codigo": "SA",
    "competicion": "Serie A",
    "fecha_utc": "2026-12-06T14:00:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 14,
    "local": "SS Lazio",
    "visitante": "Atalanta BC"
@@ -296,7 +46,7 @@
    "competicion_codigo": "FL1",
    "competicion": "Ligue 1",
    "fecha_utc": "2026-12-06T14:00:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 13,
    "local": "ES Troyes AC",
    "visitante": "Olympique Lyonnais"

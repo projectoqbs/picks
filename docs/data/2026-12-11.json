@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-11",
- "actualizado": "2026-12-05T14:58:24+00:00",
+ "actualizado": "2026-12-06T14:57:31+00:00",
  "partidos": [
   {
    "id": 565888,
@@ -11,65 +11,65 @@
    "local": "Hamburger SV",
    "visitante": "FC Schalke 04",
    "prediccion": {
-    "prob_1": 0.524,
-    "prob_X": 0.292,
-    "prob_2": 0.184,
+    "prob_1": 0.534,
+    "prob_X": 0.288,
+    "prob_2": 0.178,
     "goles_esperados": [
-     1.387,
+     1.423,
      0.709
     ],
-    "prob_over_2_5": 0.349,
-    "prob_btts": 0.389,
+    "prob_over_2_5": 0.359,
+    "prob_btts": 0.394,
     "marcadores": [
      [
       "1-0",
-      0.1629
-     ],
-     [
-      "0-0",
-      0.1306
+      0.1607
      ],
      [
       "1-1",
-      0.1285
+      0.1277
+     ],
+     [
+      "0-0",
+      0.1266
      ]
     ],
     "cuotas_justas": [
-     1.91,
-     3.42,
-     5.45
+     1.87,
+     3.47,
+     5.61
     ],
-    "resumen": "Gana Hamburger SV (ligero favorito, 52%). pocos goles (-2.5).",
+    "resumen": "Gana Hamburger SV (ligero favorito, 53%). pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.224,
-     "defensa": -0.025,
-     "neto": -0.25,
-     "peso": 28.4,
+     "ataque": -0.2,
+     "defensa": -0.021,
+     "neto": -0.221,
+     "peso": 29.3,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.646,
-     "defensa": -0.033,
-     "neto": -0.679,
+     "ataque": -0.644,
+     "defensa": -0.036,
+     "neto": -0.68,
      "peso": 10.0,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 1,
+     "g": 2,
      "e": 1,
-     "p": 3,
-     "gf": 4,
+     "p": 2,
+     "gf": 6,
      "gc": 9,
      "racha": [
       "P",
-      "P",
       "G",
       "P",
-      "E"
+      "E",
+      "G"
      ]
     },
     "forma_visitante": {
@@ -88,14 +88,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Hamburger SV es más fuerte de fondo (neto -0.25 vs -0.68): es más completo en general. Hamburger SV juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.39 – 0.71; el modelo ve marcando más a Hamburger SV. Y la forma reciente lo confirma: Hamburger SV llega mejor (1G-1E-3P vs 0G-2E-3P).",
+    "explicacion": "Hamburger SV es más fuerte de fondo (neto -0.22 vs -0.68): es más completo en general. Hamburger SV juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.42 – 0.71; el modelo ve marcando más a Hamburger SV. Y la forma reciente lo confirma: Hamburger SV llega mejor (2G-1E-2P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.651,
-     "por_que": "Pocos goles esperados en total (1.39 + 0.71 = 2.10). El modelo ve el partido cerrado (65% al under).",
+     "prob": 0.641,
+     "por_que": "Pocos goles esperados en total (1.42 + 0.71 = 2.13). El modelo ve el partido cerrado (64% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.839
+      "prob": 0.833
      },
      "confianza": "alta"
     }
@@ -110,50 +110,50 @@
    "local": "Udinese Calcio",
    "visitante": "Frosinone Calcio",
    "prediccion": {
-    "prob_1": 0.318,
-    "prob_X": 0.226,
-    "prob_2": 0.457,
+    "prob_1": 0.31,
+    "prob_X": 0.216,
+    "prob_2": 0.474,
     "goles_esperados": [
-     1.517,
-     1.851
+     1.577,
+     1.982
     ],
-    "prob_over_2_5": 0.654,
-    "prob_btts": 0.659,
+    "prob_over_2_5": 0.69,
+    "prob_btts": 0.684,
     "marcadores": [
      [
       "1-1",
-      0.0974
+      0.0887
      ],
      [
       "1-2",
-      0.0895
+      0.0882
      ],
      [
       "2-1",
-      0.0734
+      0.0702
      ]
     ],
     "cuotas_justas": [
-     3.15,
-     4.43,
-     2.19
+     3.22,
+     4.63,
+     2.11
     ],
-    "resumen": "Gana Frosinone Calcio (ligero favorito, 46%). se esperan goles (+2.5). ambos marcan.",
+    "resumen": "Gana Frosinone Calcio (ligero favorito, 47%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.07,
-     "defensa": -0.087,
-     "neto": -0.157,
-     "peso": 47.7,
+     "ataque": -0.073,
+     "defensa": -0.085,
+     "neto": -0.158,
+     "peso": 47.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.381,
-     "defensa": -0.209,
-     "neto": 0.172,
-     "peso": 16.9,
+     "ataque": 0.448,
+     "defensa": -0.245,
+     "neto": 0.204,
+     "peso": 17.8,
      "fiable": true
     },
     "forma_local": {
@@ -173,17 +173,17 @@
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 3,
-     "e": 0,
+     "g": 2,
+     "e": 1,
      "p": 2,
-     "gf": 11,
-     "gc": 7,
+     "gf": 10,
+     "gc": 10,
      "racha": [
       "G",
+      "P",
+      "P",
       "G",
-      "P",
-      "P",
-      "G"
+      "E"
      ]
     },
     "cara_a_cara": [
@@ -202,14 +202,14 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Frosinone Calcio es más fuerte de fondo (neto +0.17 vs -0.16): ataca ~46% más que el promedio. Udinese Calcio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.52 – 1.85; el modelo ve marcando más a Frosinone Calcio. Y la forma reciente lo confirma: Frosinone Calcio llega mejor (3G-0E-2P vs 1G-2E-2P).",
+    "explicacion": "Frosinone Calcio es más fuerte de fondo (neto +0.20 vs -0.16): ataca ~57% más que el promedio. Udinese Calcio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.58 – 1.98; el modelo ve marcando más a Frosinone Calcio. Y la forma reciente lo confirma: Frosinone Calcio llega mejor (2G-1E-2P vs 1G-2E-2P).",
     "recomendacion": {
-     "mercado": "Ambos marcan: Sí",
-     "prob": 0.659,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.52 y 1.85. Probabilidad: 66%.",
+     "mercado": "Más de 2.5 goles",
+     "prob": 0.69,
+     "por_que": "Bastantes goles esperados (1.58 + 1.98 = 3.56); al menos una defensa floja. Probabilidad al over: 69%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.85
+      "prob": 0.87
      },
      "confianza": "alta"
     }
@@ -224,32 +224,32 @@
    "local": "AJ Auxerre",
    "visitante": "Toulouse FC",
    "prediccion": {
-    "prob_1": 0.333,
-    "prob_X": 0.274,
-    "prob_2": 0.394,
+    "prob_1": 0.334,
+    "prob_X": 0.273,
+    "prob_2": 0.393,
     "goles_esperados": [
-     1.219,
-     1.348
+     1.226,
+     1.353
     ],
-    "prob_over_2_5": 0.473,
-    "prob_btts": 0.526,
+    "prob_over_2_5": 0.476,
+    "prob_btts": 0.528,
     "marcadores": [
      [
       "1-1",
-      0.1304
+      0.1302
      ],
      [
       "0-1",
-      0.0992
+      0.0982
      ],
      [
       "1-0",
-      0.0893
+      0.0886
      ]
     ],
     "cuotas_justas": [
-     3.01,
-     3.65,
+     3.0,
+     3.66,
      2.54
     ],
     "resumen": "Partido parejo.",
@@ -257,17 +257,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.123,
-     "defensa": -0.04,
-     "neto": -0.162,
-     "peso": 38.1,
+     "ataque": -0.111,
+     "defensa": -0.039,
+     "neto": -0.15,
+     "peso": 39.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.05,
-     "defensa": 0.085,
-     "neto": 0.135,
-     "peso": 43.0,
+     "ataque": 0.056,
+     "defensa": 0.078,
+     "neto": 0.133,
+     "peso": 42.9,
      "fiable": true
     },
     "forma_local": {
@@ -278,11 +278,11 @@
      "gf": 3,
      "gc": 10,
      "racha": [
-      "E",
       "P",
       "P",
       "E",
-      "P"
+      "P",
+      "E"
      ]
     },
     "forma_visitante": {
@@ -330,10 +330,10 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Toulouse FC es más fuerte de fondo (neto +0.14 vs -0.16): es más completo en general. AJ Auxerre juega en casa (~+22% de ventaja, ya contada). Goles esperados: 1.22 – 1.35; el modelo ve marcando más a Toulouse FC. Y la forma reciente lo confirma: Toulouse FC llega mejor (2G-1E-2P vs 0G-2E-3P).",
+    "explicacion": "Toulouse FC es más fuerte de fondo (neto +0.13 vs -0.15): es más completo en general. AJ Auxerre juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.23 – 1.35; el modelo ve marcando más a Toulouse FC. Y la forma reciente lo confirma: Toulouse FC llega mejor (2G-1E-2P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.667,
+     "prob": 0.666,
      "por_que": "Doble oportunidad: cubre que AJ Auxerre no gane. El escenario que queda afuera (gane AJ Auxerre) es el menos probable (33%), así que el mercado se cumple ~67% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -353,7 +353,7 @@
     "prob_X": 0.254,
     "prob_2": 0.301,
     "goles_esperados": [
-     1.603,
+     1.602,
      1.279
     ],
     "prob_over_2_5": 0.55,
@@ -392,7 +392,7 @@
      "ataque": 0.06,
      "defensa": -0.043,
      "neto": 0.016,
-     "peso": 48.4,
+     "peso": 48.3,
      "fiable": true
     },
     "forma_local": {

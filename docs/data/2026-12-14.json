@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-14",
- "actualizado": "2026-12-05T14:58:24+00:00",
+ "actualizado": "2026-12-06T14:57:31+00:00",
  "partidos": [
   {
    "id": 558497,
@@ -11,32 +11,32 @@
    "local": "Atalanta BC",
    "visitante": "Genoa CFC",
    "prediccion": {
-    "prob_1": 0.559,
-    "prob_X": 0.238,
+    "prob_1": 0.563,
+    "prob_X": 0.234,
     "prob_2": 0.203,
     "goles_esperados": [
-     1.729,
-     0.941
+     1.751,
+     0.948
     ],
-    "prob_over_2_5": 0.499,
-    "prob_btts": 0.502,
+    "prob_over_2_5": 0.506,
+    "prob_btts": 0.506,
     "marcadores": [
      [
       "1-0",
-      0.1191
+      0.1181
      ],
      [
       "1-1",
-      0.1134
+      0.1114
      ],
      [
       "2-0",
-      0.1036
+      0.1031
      ]
     ],
     "cuotas_justas": [
-     1.79,
-     4.19,
+     1.78,
+     4.27,
      4.93
     ],
     "resumen": "Gana Atalanta BC (claro favorito, 56%).",
@@ -44,17 +44,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.299,
-     "defensa": 0.097,
-     "neto": 0.396,
-     "peso": 47.7,
+     "ataque": 0.296,
+     "defensa": 0.102,
+     "neto": 0.397,
+     "peso": 47.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.112,
-     "defensa": 0.03,
-     "neto": -0.082,
-     "peso": 47.7,
+     "ataque": -0.103,
+     "defensa": 0.019,
+     "neto": -0.084,
+     "peso": 48.6,
      "fiable": true
     },
     "forma_local": {
@@ -74,17 +74,17 @@
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 3,
-     "e": 0,
+     "g": 2,
+     "e": 1,
      "p": 2,
      "gf": 7,
-     "gc": 7,
+     "gc": 9,
      "racha": [
-      "G",
       "G",
       "P",
       "G",
-      "P"
+      "P",
+      "E"
      ]
     },
     "cara_a_cara": [
@@ -124,14 +124,14 @@
       "goles_visitante": 4
      }
     ],
-    "explicacion": "Atalanta BC es más fuerte de fondo (neto +0.40 vs -0.08): ataca ~35% más que el promedio. Atalanta BC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.73 – 0.94; el modelo ve marcando más a Atalanta BC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Atalanta BC es más fuerte de fondo (neto +0.40 vs -0.08): ataca ~34% más que el promedio, encaja ~10% menos. Atalanta BC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.75 – 0.95; el modelo ve marcando más a Atalanta BC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "1X",
      "prob": 0.797,
      "por_que": "Doble oportunidad: cubre que Atalanta BC no pierda. El escenario que queda afuera (gane Genoa CFC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": {
       "mercado": "1",
-      "prob": 0.559
+      "prob": 0.563
      },
      "confianza": "alta"
     }
@@ -146,50 +146,50 @@
    "local": "Juventus FC",
    "visitante": "AC Monza",
    "prediccion": {
-    "prob_1": 0.698,
-    "prob_X": 0.181,
-    "prob_2": 0.121,
+    "prob_1": 0.677,
+    "prob_X": 0.189,
+    "prob_2": 0.134,
     "goles_esperados": [
-     2.262,
-     0.825
+     2.177,
+     0.849
     ],
-    "prob_over_2_5": 0.596,
-    "prob_btts": 0.504,
+    "prob_over_2_5": 0.583,
+    "prob_btts": 0.507,
     "marcadores": [
      [
       "2-0",
-      0.1168
+      0.1149
      ],
      [
       "1-0",
-      0.1027
+      0.1058
      ],
      [
       "2-1",
-      0.0963
+      0.0976
      ]
     ],
     "cuotas_justas": [
-     1.43,
-     5.53,
-     8.27
+     1.48,
+     5.3,
+     7.47
     ],
-    "resumen": "Gana Juventus FC (claro favorito, 70%). se esperan goles (+2.5).",
+    "resumen": "Gana Juventus FC (claro favorito, 68%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.219,
-     "defensa": 0.297,
-     "neto": 0.515,
-     "peso": 47.7,
+     "ataque": 0.214,
+     "defensa": 0.299,
+     "neto": 0.513,
+     "peso": 47.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.043,
-     "defensa": -0.32,
-     "neto": -0.363,
-     "peso": 27.1,
+     "ataque": -0.015,
+     "defensa": -0.28,
+     "neto": -0.295,
+     "peso": 28.1,
      "fiable": true
     },
     "forma_local": {
@@ -209,17 +209,17 @@
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 1,
+     "g": 2,
      "e": 0,
-     "p": 4,
-     "gf": 5,
-     "gc": 11,
+     "p": 3,
+     "gf": 6,
+     "gc": 7,
      "racha": [
       "P",
       "P",
-      "P",
       "G",
-      "P"
+      "P",
+      "G"
      ]
     },
     "cara_a_cara": [
@@ -252,14 +252,14 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "Juventus FC es más fuerte de fondo (neto +0.52 vs -0.36): ataca ~24% más que el promedio, encaja ~26% menos. Juventus FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 2.26 – 0.82; el modelo ve marcando más a Juventus FC. Y la forma reciente lo confirma: Juventus FC llega mejor (2G-1E-2P vs 1G-0E-4P).",
+    "explicacion": "Juventus FC es más fuerte de fondo (neto +0.51 vs -0.29): ataca ~24% más que el promedio, encaja ~26% menos. Juventus FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 2.18 – 0.85; el modelo ve marcando más a Juventus FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "1",
-     "prob": 0.698,
-     "por_que": "Juventus FC es favorito en casa: marca más (2.26 vs 0.82) y es más fuerte de fondo (neto +0.52 vs -0.36). Probabilidad: 70%.",
+     "prob": 0.677,
+     "por_que": "Juventus FC es favorito en casa: marca más (2.18 vs 0.85) y es más fuerte de fondo (neto +0.51 vs -0.29). Probabilidad: 68%.",
      "alternativa": {
       "mercado": "1X",
-      "prob": 0.879
+      "prob": 0.866
      },
      "confianza": "alta"
     }
@@ -310,14 +310,14 @@
      "ataque": -0.122,
      "defensa": 0.106,
      "neto": -0.016,
-     "peso": 44.3,
+     "peso": 44.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.032,
      "defensa": 0.114,
      "neto": 0.145,
-     "peso": 48.4,
+     "peso": 48.3,
      "fiable": true
     },
     "forma_local": {
@@ -428,7 +428,7 @@
     "cuotas_justas": [
      2.14,
      3.49,
-     4.08
+     4.07
     ],
     "resumen": "Gana Hull City AFC (ligero favorito, 47%).",
     "confianza": "alta"
@@ -445,7 +445,7 @@
      "ataque": 0.022,
      "defensa": 0.026,
      "neto": 0.048,
-     "peso": 47.5,
+     "peso": 47.4,
      "fiable": true
     },
     "forma_local": {

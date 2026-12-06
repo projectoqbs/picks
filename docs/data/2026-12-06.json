@@ -1,142 +1,7 @@
 {
  "fecha": "2026-12-06",
- "actualizado": "2026-12-05T14:58:24+00:00",
+ "actualizado": "2026-12-06T14:57:31+00:00",
  "partidos": [
-  {
-   "id": 558499,
-   "competicion": "Serie A",
-   "competicion_codigo": "SA",
-   "fecha_utc": "2026-12-06T11:30:00Z",
-   "jornada": 14,
-   "local": "Genoa CFC",
-   "visitante": "Torino FC",
-   "prediccion": {
-    "prob_1": 0.406,
-    "prob_X": 0.283,
-    "prob_2": 0.311,
-    "goles_esperados": [
-     1.254,
-     1.06
-    ],
-    "prob_over_2_5": 0.408,
-    "prob_btts": 0.468,
-    "marcadores": [
-     [
-      "1-1",
-      0.1322
-     ],
-     [
-      "1-0",
-      0.1231
-     ],
-     [
-      "0-1",
-      0.1039
-     ]
-    ],
-    "cuotas_justas": [
-     2.46,
-     3.54,
-     3.22
-    ],
-    "resumen": "Partido parejo. pocos goles (-2.5).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.112,
-     "defensa": 0.03,
-     "neto": -0.082,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": -0.059,
-     "defensa": -0.06,
-     "neto": -0.12,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 3,
-     "e": 0,
-     "p": 2,
-     "gf": 7,
-     "gc": 7,
-     "racha": [
-      "G",
-      "G",
-      "P",
-      "G",
-      "P"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 0,
-     "e": 1,
-     "p": 4,
-     "gf": 3,
-     "gc": 9,
-     "racha": [
-      "P",
-      "P",
-      "E",
-      "P",
-      "P"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-02-22",
-      "local": "Genoa CFC",
-      "visitante": "Torino FC",
-      "goles_local": 3,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2025-10-26",
-      "local": "Torino FC",
-      "visitante": "Genoa CFC",
-      "goles_local": 2,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2025-02-08",
-      "local": "Torino FC",
-      "visitante": "Genoa CFC",
-      "goles_local": 1,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2024-12-07",
-      "local": "Genoa CFC",
-      "visitante": "Torino FC",
-      "goles_local": 0,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2024-01-13",
-      "local": "Genoa CFC",
-      "visitante": "Torino FC",
-      "goles_local": 0,
-      "goles_visitante": 0
-     }
-    ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.08 vs -0.12). Genoa CFC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.25 – 1.06; el modelo ve marcando más a Genoa CFC. En forma reciente pinta algo mejor Genoa CFC (3G-0E-2P vs 0G-1E-4P en 5).",
-    "recomendacion": {
-     "mercado": "Menos de 2.5 goles",
-     "prob": 0.592,
-     "por_que": "Pocos goles esperados en total (1.25 + 1.06 = 2.31). El modelo ve el partido cerrado (59% al under).",
-     "alternativa": {
-      "mercado": "X2",
-      "prob": 0.594
-     },
-     "confianza": "alta"
-    }
-   }
-  },
   {
    "id": 564768,
    "competicion": "La Liga",
@@ -150,8 +15,8 @@
     "prob_X": 0.267,
     "prob_2": 0.314,
     "goles_esperados": [
-     1.447,
-     1.22
+     1.446,
+     1.219
     ],
     "prob_over_2_5": 0.498,
     "prob_btts": 0.543,
@@ -182,7 +47,7 @@
      "ataque": -0.065,
      "defensa": -0.018,
      "neto": -0.084,
-     "peso": 48.4,
+     "peso": 48.3,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -243,138 +108,6 @@
    }
   },
   {
-   "id": 558504,
-   "competicion": "Serie A",
-   "competicion_codigo": "SA",
-   "fecha_utc": "2026-12-06T14:00:00Z",
-   "jornada": 14,
-   "local": "SS Lazio",
-   "visitante": "Atalanta BC",
-   "prediccion": {
-    "prob_1": 0.419,
-    "prob_X": 0.256,
-    "prob_2": 0.325,
-    "goles_esperados": [
-     1.472,
-     1.265
-    ],
-    "prob_over_2_5": 0.515,
-    "prob_btts": 0.554,
-    "marcadores": [
-     [
-      "1-1",
-      0.1214
-     ],
-     [
-      "1-0",
-      0.0946
-     ],
-     [
-      "2-1",
-      0.0888
-     ]
-    ],
-    "cuotas_justas": [
-     2.39,
-     3.9,
-     3.08
-    ],
-    "resumen": "Partido parejo.",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": 0.206,
-     "defensa": 0.212,
-     "neto": 0.418,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.299,
-     "defensa": 0.097,
-     "neto": 0.396,
-     "peso": 47.7,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 4,
-     "e": 1,
-     "p": 0,
-     "gf": 14,
-     "gc": 5,
-     "racha": [
-      "G",
-      "G",
-      "E",
-      "G",
-      "G"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 2,
-     "e": 2,
-     "p": 1,
-     "gf": 9,
-     "gc": 10,
-     "racha": [
-      "E",
-      "P",
-      "G",
-      "E",
-      "G"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-02-14",
-      "local": "SS Lazio",
-      "visitante": "Atalanta BC",
-      "goles_local": 0,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2025-10-19",
-      "local": "Atalanta BC",
-      "visitante": "SS Lazio",
-      "goles_local": 0,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2025-04-06",
-      "local": "Atalanta BC",
-      "visitante": "SS Lazio",
-      "goles_local": 0,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2024-12-28",
-      "local": "SS Lazio",
-      "visitante": "Atalanta BC",
-      "goles_local": 1,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2024-02-04",
-      "local": "Atalanta BC",
-      "visitante": "SS Lazio",
-      "goles_local": 3,
-      "goles_visitante": 1
-     }
-    ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.42 vs +0.40). SS Lazio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.47 – 1.26; el modelo ve marcando más a SS Lazio. En forma reciente pinta algo mejor SS Lazio (4G-1E-0P vs 2G-2E-1P en 5).",
-    "recomendacion": {
-     "mercado": "Ambos marcan: Sí",
-     "prob": 0.554,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.47 y 1.26. Probabilidad: 55%.",
-     "alternativa": null,
-     "confianza": "alta"
-    }
-   }
-  },
-  {
    "id": 560675,
    "competicion": "Premier League",
    "competicion_codigo": "PL",
@@ -419,7 +152,7 @@
      "ataque": 0.181,
      "defensa": 0.037,
      "neto": 0.217,
-     "peso": 47.5,
+     "peso": 47.4,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -530,14 +263,14 @@
      "ataque": -0.131,
      "defensa": 0.163,
      "neto": 0.032,
-     "peso": 47.5,
+     "peso": 47.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.076,
      "defensa": 0.114,
      "neto": 0.038,
-     "peso": 47.5,
+     "peso": 47.4,
      "fiable": true
     },
     "forma_local": {
@@ -621,6 +354,138 @@
    }
   },
   {
+   "id": 558504,
+   "competicion": "Serie A",
+   "competicion_codigo": "SA",
+   "fecha_utc": "2026-12-06T14:00:00Z",
+   "jornada": 14,
+   "local": "SS Lazio",
+   "visitante": "Atalanta BC",
+   "prediccion": {
+    "prob_1": 0.421,
+    "prob_X": 0.254,
+    "prob_2": 0.325,
+    "goles_esperados": [
+     1.47,
+     1.262
+    ],
+    "prob_over_2_5": 0.514,
+    "prob_btts": 0.552,
+    "marcadores": [
+     [
+      "1-1",
+      0.1205
+     ],
+     [
+      "1-0",
+      0.096
+     ],
+     [
+      "2-1",
+      0.0888
+     ]
+    ],
+    "cuotas_justas": [
+     2.38,
+     3.93,
+     3.08
+    ],
+    "resumen": "Gana SS Lazio (ligero favorito, 42%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.203,
+     "defensa": 0.214,
+     "neto": 0.417,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.296,
+     "defensa": 0.102,
+     "neto": 0.397,
+     "peso": 47.6,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 4,
+     "e": 1,
+     "p": 0,
+     "gf": 14,
+     "gc": 5,
+     "racha": [
+      "G",
+      "G",
+      "E",
+      "G",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 2,
+     "p": 1,
+     "gf": 9,
+     "gc": 10,
+     "racha": [
+      "E",
+      "P",
+      "G",
+      "E",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-02-14",
+      "local": "SS Lazio",
+      "visitante": "Atalanta BC",
+      "goles_local": 0,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2025-10-19",
+      "local": "Atalanta BC",
+      "visitante": "SS Lazio",
+      "goles_local": 0,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-04-06",
+      "local": "Atalanta BC",
+      "visitante": "SS Lazio",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-12-28",
+      "local": "SS Lazio",
+      "visitante": "Atalanta BC",
+      "goles_local": 1,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-02-04",
+      "local": "Atalanta BC",
+      "visitante": "SS Lazio",
+      "goles_local": 3,
+      "goles_visitante": 1
+     }
+    ],
+    "explicacion": "En fuerza de temporada están parejos (neto +0.42 vs +0.40). SS Lazio juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.47 – 1.26; el modelo ve marcando más a SS Lazio. En forma reciente pinta algo mejor SS Lazio (4G-1E-0P vs 2G-2E-1P en 5).",
+    "recomendacion": {
+     "mercado": "Ambos marcan: Sí",
+     "prob": 0.552,
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.47 y 1.26. Probabilidad: 55%.",
+     "alternativa": null,
+     "confianza": "alta"
+    }
+   }
+  },
+  {
    "id": 559603,
    "competicion": "Ligue 1",
    "competicion_codigo": "FL1",
@@ -629,50 +494,50 @@
    "local": "ES Troyes AC",
    "visitante": "Olympique Lyonnais",
    "prediccion": {
-    "prob_1": 0.21,
-    "prob_X": 0.245,
-    "prob_2": 0.545,
+    "prob_1": 0.208,
+    "prob_X": 0.243,
+    "prob_2": 0.55,
     "goles_esperados": [
-     0.982,
-     1.729
+     0.989,
+     1.755
     ],
-    "prob_over_2_5": 0.509,
-    "prob_btts": 0.518,
+    "prob_over_2_5": 0.517,
+    "prob_btts": 0.523,
     "marcadores": [
      [
       "1-1",
-      0.1167
+      0.1156
      ],
      [
       "0-1",
-      0.1111
+      0.1089
      ],
      [
       "0-2",
-      0.0994
+      0.099
      ]
     ],
     "cuotas_justas": [
-     4.77,
-     4.08,
-     1.83
+     4.81,
+     4.12,
+     1.82
     ],
     "resumen": "Gana Olympique Lyonnais (ligero favorito, 55%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.248,
-     "defensa": -0.155,
-     "neto": -0.404,
+     "ataque": -0.235,
+     "defensa": -0.166,
+     "neto": -0.401,
      "peso": 10.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.183,
-     "defensa": 0.176,
-     "neto": 0.359,
-     "peso": 42.7,
+     "ataque": 0.188,
+     "defensa": 0.169,
+     "neto": 0.357,
+     "peso": 42.6,
      "fiable": true
     },
     "forma_local": {
@@ -706,10 +571,10 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Olympique Lyonnais es más fuerte de fondo (neto +0.36 vs -0.40): ataca ~20% más que el promedio, encaja ~16% menos. ES Troyes AC juega en casa (~+22% de ventaja, ya contada). Goles esperados: 0.98 – 1.73; el modelo ve marcando más a Olympique Lyonnais. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Olympique Lyonnais es más fuerte de fondo (neto +0.36 vs -0.40): ataca ~21% más que el promedio, encaja ~16% menos. ES Troyes AC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 0.99 – 1.75; el modelo ve marcando más a Olympique Lyonnais. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.79,
+     "prob": 0.792,
      "por_que": "Doble oportunidad: cubre que ES Troyes AC no gane. El escenario que queda afuera (gane ES Troyes AC) es el menos probable (21%), así que el mercado se cumple ~79% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -725,32 +590,32 @@
    "local": "FC Schalke 04",
    "visitante": "Borussia Dortmund",
    "prediccion": {
-    "prob_1": 0.11,
-    "prob_X": 0.233,
-    "prob_2": 0.657,
+    "prob_1": 0.109,
+    "prob_X": 0.232,
+    "prob_2": 0.66,
     "goles_esperados": [
      0.586,
-     1.782
+     1.793
     ],
-    "prob_over_2_5": 0.422,
-    "prob_btts": 0.375,
+    "prob_over_2_5": 0.425,
+    "prob_btts": 0.376,
     "marcadores": [
      [
       "0-1",
-      0.1608
+      0.1595
      ],
      [
       "0-2",
-      0.1487
+      0.1489
      ],
      [
       "1-1",
-      0.104
+      0.1039
      ]
     ],
     "cuotas_justas": [
-     9.09,
-     4.3,
+     9.21,
+     4.31,
      1.52
     ],
     "resumen": "Gana Borussia Dortmund (claro favorito, 66%).",
@@ -758,17 +623,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.646,
-     "defensa": -0.033,
-     "neto": -0.679,
+     "ataque": -0.644,
+     "defensa": -0.036,
+     "neto": -0.68,
      "peso": 10.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.268,
+     "ataque": 0.269,
      "defensa": 0.407,
      "neto": 0.675,
-     "peso": 42.1,
+     "peso": 42.0,
      "fiable": true
     },
     "forma_local": {
@@ -802,14 +667,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Borussia Dortmund es más fuerte de fondo (neto +0.68 vs -0.68): ataca ~31% más que el promedio, encaja ~33% menos. FC Schalke 04 juega en casa (~+27% de ventaja, ya contada). Goles esperados: 0.59 – 1.78; el modelo ve marcando más a Borussia Dortmund. Y la forma reciente lo confirma: Borussia Dortmund llega mejor (3G-1E-1P vs 0G-2E-3P).",
+    "explicacion": "Borussia Dortmund es más fuerte de fondo (neto +0.68 vs -0.68): ataca ~31% más que el promedio, encaja ~33% menos. FC Schalke 04 juega en casa (~+27% de ventaja, ya contada). Goles esperados: 0.59 – 1.79; el modelo ve marcando más a Borussia Dortmund. Y la forma reciente lo confirma: Borussia Dortmund llega mejor (3G-1E-1P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.89,
+     "prob": 0.891,
      "por_que": "Doble oportunidad: cubre que FC Schalke 04 no gane. El escenario que queda afuera (gane FC Schalke 04) es el menos probable (11%), así que el mercado se cumple ~89% de las veces.",
      "alternativa": {
       "mercado": "2",
-      "prob": 0.657
+      "prob": 0.66
      },
      "confianza": "alta"
     }
@@ -858,16 +723,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.074,
-     "defensa": 0.151,
+     "defensa": 0.152,
      "neto": 0.226,
-     "peso": 47.5,
+     "peso": 47.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.546,
      "defensa": 0.446,
      "neto": 0.992,
-     "peso": 49.4,
+     "peso": 49.3,
      "fiable": true
     },
     "forma_local": {
@@ -956,50 +821,50 @@
    "local": "Stade Rennais FC 1901",
    "visitante": "Stade Brestois 29",
    "prediccion": {
-    "prob_1": 0.478,
-    "prob_X": 0.228,
-    "prob_2": 0.294,
+    "prob_1": 0.475,
+    "prob_X": 0.227,
+    "prob_2": 0.298,
     "goles_esperados": [
-     1.922,
-     1.475
+     1.923,
+     1.493
     ],
-    "prob_over_2_5": 0.66,
-    "prob_btts": 0.661,
+    "prob_over_2_5": 0.663,
+    "prob_btts": 0.665,
     "marcadores": [
      [
       "1-1",
-      0.0981
+      0.0976
      ],
      [
       "2-1",
-      0.0912
+      0.0907
      ],
      [
       "1-2",
-      0.07
+      0.0704
      ]
     ],
     "cuotas_justas": [
-     2.09,
+     2.11,
      4.4,
-     3.4
+     3.36
     ],
-    "resumen": "Gana Stade Rennais FC 1901 (ligero favorito, 48%). se esperan goles (+2.5). ambos marcan.",
+    "resumen": "Gana Stade Rennais FC 1901 (ligero favorito, 47%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.286,
-     "defensa": -0.089,
-     "neto": 0.198,
-     "peso": 42.7,
+     "ataque": 0.293,
+     "defensa": -0.096,
+     "neto": 0.197,
+     "peso": 42.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.091,
-     "defensa": 0.039,
+     "ataque": 0.097,
+     "defensa": 0.031,
      "neto": 0.129,
-     "peso": 42.7,
+     "peso": 42.6,
      "fiable": true
     },
     "forma_local": {
@@ -1069,113 +934,14 @@
       "goles_visitante": 5
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.20 vs +0.13). Stade Rennais FC 1901 juega en casa (~+22% de ventaja, ya contada). Goles esperados: 1.92 – 1.48; el modelo ve marcando más a Stade Rennais FC 1901. En forma reciente pinta algo mejor Stade Brestois 29 (1G-1E-3P vs 4G-0E-1P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.20 vs +0.13). Stade Rennais FC 1901 juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.92 – 1.49; el modelo ve marcando más a Stade Rennais FC 1901. En forma reciente pinta algo mejor Stade Brestois 29 (1G-1E-3P vs 4G-0E-1P en 5).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
-     "prob": 0.661,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.92 y 1.48. Probabilidad: 66%.",
+     "prob": 0.665,
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.92 y 1.49. Probabilidad: 67%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.856
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 565880,
-   "competicion": "Bundesliga",
-   "competicion_codigo": "BL1",
-   "fecha_utc": "2026-12-06T16:30:00Z",
-   "jornada": 12,
-   "local": "SV 07 Elversberg",
-   "visitante": "VfB Stuttgart",
-   "prediccion": {
-    "prob_1": 0.273,
-    "prob_X": 0.214,
-    "prob_2": 0.513,
-    "goles_esperados": [
-     1.59,
-     2.205
-    ],
-    "prob_over_2_5": 0.73,
-    "prob_btts": 0.713,
-    "marcadores": [
-     [
-      "1-2",
-      0.0869
-     ],
-     [
-      "1-1",
-      0.0838
-     ],
-     [
-      "2-2",
-      0.0691
-     ]
-    ],
-    "cuotas_justas": [
-     3.66,
-     4.67,
-     1.95
-    ],
-    "resumen": "Gana VfB Stuttgart (ligero favorito, 51%). se esperan goles (+2.5). ambos marcan.",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": 0.078,
-     "defensa": -0.229,
-     "neto": -0.151,
-     "peso": 10.0,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.285,
-     "defensa": 0.133,
-     "neto": 0.417,
-     "peso": 42.1,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 1,
-     "e": 0,
-     "p": 4,
-     "gf": 5,
-     "gc": 13,
-     "racha": [
-      "P",
-      "G",
-      "P",
-      "P",
-      "P"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 2,
-     "e": 2,
-     "p": 1,
-     "gf": 9,
-     "gc": 7,
-     "racha": [
-      "P",
-      "G",
-      "G",
-      "E",
-      "E"
-     ]
-    },
-    "cara_a_cara": [],
-    "explicacion": "VfB Stuttgart es más fuerte de fondo (neto +0.42 vs -0.15): ataca ~33% más que el promedio, encaja ~12% menos. SV 07 Elversberg juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.59 – 2.21; el modelo ve marcando más a VfB Stuttgart. Y la forma reciente lo confirma: VfB Stuttgart llega mejor (2G-2E-1P vs 1G-0E-4P).",
-    "recomendacion": {
-     "mercado": "Más de 2.5 goles",
-     "prob": 0.73,
-     "por_que": "Bastantes goles esperados (1.59 + 2.21 = 3.79); al menos una defensa floja. Probabilidad al over: 73%.",
-     "alternativa": {
-      "mercado": "Más de 1.5 goles",
-      "prob": 0.897
+      "prob": 0.858
      },
      "confianza": "alta"
     }
@@ -1226,14 +992,14 @@
      "ataque": 0.022,
      "defensa": 0.026,
      "neto": 0.048,
-     "peso": 47.5,
+     "peso": 47.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.311,
      "defensa": 0.624,
      "neto": 0.935,
-     "peso": 47.5,
+     "peso": 47.4,
      "fiable": true
     },
     "forma_local": {
@@ -1317,6 +1083,105 @@
    }
   },
   {
+   "id": 565880,
+   "competicion": "Bundesliga",
+   "competicion_codigo": "BL1",
+   "fecha_utc": "2026-12-06T16:30:00Z",
+   "jornada": 12,
+   "local": "SV 07 Elversberg",
+   "visitante": "VfB Stuttgart",
+   "prediccion": {
+    "prob_1": 0.27,
+    "prob_X": 0.214,
+    "prob_2": 0.516,
+    "goles_esperados": [
+     1.586,
+     2.216
+    ],
+    "prob_over_2_5": 0.731,
+    "prob_btts": 0.714,
+    "marcadores": [
+     [
+      "1-2",
+      0.087
+     ],
+     [
+      "1-1",
+      0.0837
+     ],
+     [
+      "2-2",
+      0.0689
+     ]
+    ],
+    "cuotas_justas": [
+     3.7,
+     4.67,
+     1.94
+    ],
+    "resumen": "Gana VfB Stuttgart (ligero favorito, 52%). se esperan goles (+2.5). ambos marcan.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.077,
+     "defensa": -0.232,
+     "neto": -0.155,
+     "peso": 9.9,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.285,
+     "defensa": 0.132,
+     "neto": 0.418,
+     "peso": 42.0,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 0,
+     "p": 4,
+     "gf": 5,
+     "gc": 13,
+     "racha": [
+      "P",
+      "G",
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 2,
+     "p": 1,
+     "gf": 9,
+     "gc": 7,
+     "racha": [
+      "P",
+      "G",
+      "G",
+      "E",
+      "E"
+     ]
+    },
+    "cara_a_cara": [],
+    "explicacion": "VfB Stuttgart es más fuerte de fondo (neto +0.42 vs -0.15): ataca ~33% más que el promedio, encaja ~12% menos. SV 07 Elversberg juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.59 – 2.22; el modelo ve marcando más a VfB Stuttgart. Y la forma reciente lo confirma: VfB Stuttgart llega mejor (2G-2E-1P vs 1G-0E-4P).",
+    "recomendacion": {
+     "mercado": "Más de 2.5 goles",
+     "prob": 0.731,
+     "por_que": "Bastantes goles esperados (1.59 + 2.22 = 3.80); al menos una defensa floja. Probabilidad al over: 73%.",
+     "alternativa": {
+      "mercado": "Más de 1.5 goles",
+      "prob": 0.898
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
    "id": 558500,
    "competicion": "Serie A",
    "competicion_codigo": "SA",
@@ -1325,50 +1190,50 @@
    "local": "Juventus FC",
    "visitante": "Udinese Calcio",
    "prediccion": {
-    "prob_1": 0.608,
-    "prob_X": 0.229,
-    "prob_2": 0.163,
+    "prob_1": 0.609,
+    "prob_X": 0.227,
+    "prob_2": 0.164,
     "goles_esperados": [
-     1.792,
-     0.803
+     1.791,
+     0.802
     ],
     "prob_over_2_5": 0.48,
-    "prob_btts": 0.461,
+    "prob_btts": 0.459,
     "marcadores": [
      [
       "1-0",
-      0.1331
+      0.1342
      ],
      [
       "2-0",
-      0.1199
+      0.12
      ],
      [
       "1-1",
-      0.1081
+      0.1072
      ]
     ],
     "cuotas_justas": [
      1.64,
-     4.37,
-     6.13
+     4.41,
+     6.1
     ],
     "resumen": "Gana Juventus FC (claro favorito, 61%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.219,
-     "defensa": 0.297,
-     "neto": 0.515,
-     "peso": 47.7,
+     "ataque": 0.214,
+     "defensa": 0.299,
+     "neto": 0.513,
+     "peso": 47.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.07,
-     "defensa": -0.087,
-     "neto": -0.157,
-     "peso": 47.7,
+     "ataque": -0.073,
+     "defensa": -0.085,
+     "neto": -0.158,
+     "peso": 47.6,
      "fiable": true
     },
     "forma_local": {
@@ -1438,14 +1303,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Juventus FC es más fuerte de fondo (neto +0.52 vs -0.16): ataca ~24% más que el promedio, encaja ~26% menos. Juventus FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.79 – 0.80; el modelo ve marcando más a Juventus FC. Y la forma reciente lo confirma: Juventus FC llega mejor (2G-1E-2P vs 1G-2E-2P).",
+    "explicacion": "Juventus FC es más fuerte de fondo (neto +0.51 vs -0.16): ataca ~24% más que el promedio, encaja ~26% menos. Juventus FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.79 – 0.80; el modelo ve marcando más a Juventus FC. Y la forma reciente lo confirma: Juventus FC llega mejor (2G-1E-2P vs 1G-2E-2P).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.837,
+     "prob": 0.836,
      "por_que": "Doble oportunidad: cubre que Juventus FC no pierda. El escenario que queda afuera (gane Udinese Calcio) es el menos probable (16%), así que el mercado se cumple ~84% de las veces.",
      "alternativa": {
       "mercado": "12",
-      "prob": 0.771
+      "prob": 0.773
      },
      "confianza": "alta"
     }
@@ -1461,7 +1326,7 @@
    "visitante": "Valencia CF",
    "prediccion": {
     "prob_1": 0.361,
-    "prob_X": 0.345,
+    "prob_X": 0.344,
     "prob_2": 0.294,
     "goles_esperados": [
      0.931,
@@ -1476,7 +1341,7 @@
      ],
      [
       "1-0",
-      0.1583
+      0.1584
      ],
      [
       "0-1",
@@ -1496,14 +1361,14 @@
      "ataque": -0.401,
      "defensa": 0.221,
      "neto": -0.18,
-     "peso": 48.4,
+     "peso": 48.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.122,
      "defensa": 0.05,
      "neto": -0.071,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "forma_local": {
@@ -1595,50 +1460,50 @@
    "local": "AC Milan",
    "visitante": "Parma Calcio 1913",
    "prediccion": {
-    "prob_1": 0.664,
-    "prob_X": 0.21,
-    "prob_2": 0.125,
+    "prob_1": 0.665,
+    "prob_X": 0.209,
+    "prob_2": 0.126,
     "goles_esperados": [
-     1.915,
-     0.689
+     1.909,
+     0.684
     ],
-    "prob_over_2_5": 0.482,
-    "prob_btts": 0.425,
+    "prob_over_2_5": 0.48,
+    "prob_btts": 0.422,
     "marcadores": [
      [
       "1-0",
-      0.1411
+      0.143
      ],
      [
       "2-0",
-      0.1357
+      0.1362
      ],
      [
       "1-1",
-      0.0982
+      0.0975
      ]
     ],
     "cuotas_justas": [
-     1.51,
-     4.76,
-     7.97
+     1.5,
+     4.79,
+     7.94
     ],
-    "resumen": "Gana AC Milan (claro favorito, 66%).",
+    "resumen": "Gana AC Milan (claro favorito, 67%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.324,
-     "defensa": 0.212,
-     "neto": 0.536,
-     "peso": 47.8,
+     "ataque": 0.319,
+     "defensa": 0.216,
+     "neto": 0.535,
+     "peso": 47.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.308,
-     "defensa": -0.048,
-     "neto": -0.356,
-     "peso": 42.6,
+     "ataque": -0.314,
+     "defensa": -0.044,
+     "neto": -0.358,
+     "peso": 42.5,
      "fiable": true
     },
     "forma_local": {
@@ -1701,14 +1566,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "AC Milan es más fuerte de fondo (neto +0.54 vs -0.36): ataca ~38% más que el promedio, encaja ~19% menos. AC Milan juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.92 – 0.69; el modelo ve marcando más a AC Milan. Y la forma reciente lo confirma: AC Milan llega mejor (4G-0E-1P vs 1G-1E-3P).",
+    "explicacion": "AC Milan es más fuerte de fondo (neto +0.54 vs -0.36): ataca ~38% más que el promedio, encaja ~19% menos. AC Milan juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.91 – 0.68; el modelo ve marcando más a AC Milan. Y la forma reciente lo confirma: AC Milan llega mejor (4G-0E-1P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.875,
+     "prob": 0.874,
      "por_que": "Doble oportunidad: cubre que AC Milan no pierda. El escenario que queda afuera (gane Parma Calcio 1913) es el menos probable (13%), así que el mercado se cumple ~87% de las veces.",
      "alternativa": {
       "mercado": "12",
-      "prob": 0.79
+      "prob": 0.791
      },
      "confianza": "alta"
     }
@@ -1723,50 +1588,50 @@
    "local": "Olympique de Marseille",
    "visitante": "OGC Nice",
    "prediccion": {
-    "prob_1": 0.563,
+    "prob_1": 0.56,
     "prob_X": 0.215,
-    "prob_2": 0.222,
+    "prob_2": 0.225,
     "goles_esperados": [
-     2.094,
-     1.257
+     2.096,
+     1.273
     ],
-    "prob_over_2_5": 0.651,
-    "prob_btts": 0.63,
+    "prob_over_2_5": 0.654,
+    "prob_btts": 0.635,
     "marcadores": [
      [
       "2-1",
-      0.0966
+      0.0963
      ],
      [
       "1-1",
-      0.0954
+      0.0951
      ],
      [
       "2-0",
-      0.0768
+      0.0756
      ]
     ],
     "cuotas_justas": [
-     1.78,
-     4.65,
-     4.51
+     1.79,
+     4.64,
+     4.45
     ],
     "resumen": "Gana Olympique de Marseille (claro favorito, 56%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.359,
-     "defensa": 0.066,
-     "neto": 0.425,
-     "peso": 42.7,
+     "ataque": 0.366,
+     "defensa": 0.058,
+     "neto": 0.424,
+     "peso": 42.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.085,
-     "defensa": 0.026,
-     "neto": 0.111,
-     "peso": 42.7,
+     "ataque": 0.092,
+     "defensa": 0.018,
+     "neto": 0.11,
+     "peso": 42.6,
      "fiable": true
     },
     "forma_local": {
@@ -1836,14 +1701,14 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "Olympique de Marseille es más fuerte de fondo (neto +0.42 vs +0.11): ataca ~43% más que el promedio. Olympique de Marseille juega en casa (~+22% de ventaja, ya contada). Goles esperados: 2.09 – 1.26; el modelo ve marcando más a Olympique de Marseille. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Olympique de Marseille es más fuerte de fondo (neto +0.42 vs +0.11): ataca ~44% más que el promedio. Olympique de Marseille juega en casa (~+20% de ventaja, ya contada). Goles esperados: 2.10 – 1.27; el modelo ve marcando más a Olympique de Marseille. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
-     "mercado": "Más de 1.5 goles",
-     "prob": 0.851,
-     "por_que": "Bastantes goles esperados (2.09 + 1.26 = 3.35). Probabilidad al over: 85%.",
+     "mercado": "Más de 2.5 goles",
+     "prob": 0.654,
+     "por_que": "Bastantes goles esperados (2.10 + 1.27 = 3.37). Probabilidad al over: 65%.",
      "alternativa": {
-      "mercado": "12",
-      "prob": 0.785
+      "mercado": "Más de 1.5 goles",
+      "prob": 0.853
      },
      "confianza": "alta"
     }
@@ -1858,7 +1723,7 @@
    "local": "Club Atlético de Madrid",
    "visitante": "Real Betis Balompié",
    "prediccion": {
-    "prob_1": 0.568,
+    "prob_1": 0.569,
     "prob_X": 0.234,
     "prob_2": 0.198,
     "goles_esperados": [
@@ -1894,14 +1759,14 @@
      "ataque": 0.363,
      "defensa": 0.331,
      "neto": 0.695,
-     "peso": 49.4,
+     "peso": 49.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.2,
      "defensa": 0.129,
-     "neto": 0.329,
-     "peso": 48.4,
+     "neto": 0.328,
+     "peso": 48.3,
      "fiable": true
     },
     "forma_local": {
