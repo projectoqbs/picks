@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-08",
- "actualizado": "2026-12-06T14:57:31+00:00",
+ "actualizado": "2026-12-07T17:59:37+00:00",
  "partidos": [
   {
    "id": 575413,
@@ -13,7 +13,7 @@
    "prediccion": {
     "prob_1": 0.562,
     "prob_X": 0.186,
-    "prob_2": 0.252,
+    "prob_2": 0.253,
     "goles_esperados": [
      2.1,
      1.337
@@ -27,7 +27,7 @@
      ],
      [
       "1-0",
-      0.0794
+      0.0793
      ],
      [
       "1-1",
@@ -45,14 +45,14 @@
    "nota": "pocos datos: 'Sabah FK' solo tiene 4.6 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.145,
+     "ataque": -0.144,
      "defensa": -0.307,
      "neto": -0.452,
      "peso": 8.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.31,
+     "ataque": -0.309,
      "defensa": -0.319,
      "neto": -0.629,
      "peso": 4.6,
@@ -115,10 +115,10 @@
     "prob_X": 0.168,
     "prob_2": 0.219,
     "goles_esperados": [
-     2.437,
+     2.436,
      1.397
     ],
-    "prob_over_2_5": 0.737,
+    "prob_over_2_5": 0.736,
     "prob_btts": 0.677,
     "marcadores": [
      [
@@ -127,7 +127,7 @@
      ],
      [
       "3-1",
-      0.0729
+      0.0728
      ],
      [
       "2-0",
@@ -147,7 +147,7 @@
     "fuerza_local": {
      "ataque": 0.197,
      "defensa": -0.148,
-     "neto": 0.05,
+     "neto": 0.049,
      "peso": 4.6,
      "fiable": false
     },
@@ -192,7 +192,7 @@
     "explicacion": "Viking FK es más fuerte de fondo (neto +0.05 vs -0.23): ataca ~22% más que el promedio. Viking FK juega en casa (~+32% de ventaja, ya contada). Goles esperados: 2.44 – 1.40; el modelo ve marcando más a Viking FK. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento. El modelo tiene pocos datos de Viking FK: tomalo con pinzas.",
     "recomendacion": {
      "mercado": "Más de 2.5 goles",
-     "prob": 0.737,
+     "prob": 0.736,
      "por_que": "Bastantes goles esperados (2.44 + 1.40 = 3.83); al menos una defensa floja. Probabilidad al over: 74%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
@@ -237,7 +237,7 @@
     "cuotas_justas": [
      1.43,
      7.38,
-     5.99
+     5.98
     ],
     "resumen": "Gana FC Barcelona (claro favorito, 70%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
@@ -252,7 +252,7 @@
     },
     "fuerza_visitante": {
      "ataque": 0.316,
-     "defensa": 0.076,
+     "defensa": 0.075,
      "neto": 0.391,
      "peso": 13.5,
      "fiable": true
@@ -341,13 +341,13 @@
     "resumen": "Gana Paris Saint-Germain FC (ligero favorito, 45%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "baja"
    },
-   "nota": "pocos datos: 'Aston Villa FC' solo tiene 7.8 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
+   "nota": "pocos datos: 'Aston Villa FC' solo tiene 7.7 partidos recientes equivalentes; la estimacion esta muy tirada al promedio de la liga",
    "analisis": {
     "fuerza_local": {
      "ataque": 0.298,
      "defensa": 0.387,
      "neto": 0.685,
-     "peso": 7.8,
+     "peso": 7.7,
      "fiable": false
     },
     "fuerza_visitante": {
@@ -437,31 +437,31 @@
     "marcadores": [
      [
       "4-0",
-      0.1112
+      0.1111
      ],
      [
       "3-0",
-      0.1057
+      0.1056
      ],
      [
       "5-0",
-      0.0936
+      0.0935
      ]
     ],
     "cuotas_justas": [
      1.06,
-     25.67,
-     52.33
+     25.65,
+     52.27
     ],
     "resumen": "Gana FC Bayern München (claro favorito, 94%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.62,
-     "defensa": 0.34,
+     "ataque": 0.619,
+     "defensa": 0.339,
      "neto": 0.959,
-     "peso": 17.7,
+     "peso": 17.6,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -567,7 +567,7 @@
      "ataque": 0.203,
      "defensa": -0.101,
      "neto": 0.102,
-     "peso": 12.8,
+     "peso": 12.7,
      "fiable": true
     },
     "forma_local": {
@@ -649,7 +649,7 @@
     "cuotas_justas": [
      2.07,
      4.93,
-     3.19
+     3.18
     ],
     "resumen": "Gana AS Roma (ligero favorito, 48%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "baja"
@@ -664,10 +664,10 @@
      "fiable": false
     },
     "fuerza_visitante": {
-     "ataque": 0.112,
+     "ataque": 0.111,
      "defensa": 0.268,
      "neto": 0.379,
-     "peso": 13.5,
+     "peso": 13.4,
      "fiable": true
     },
     "forma_local": {
@@ -739,7 +739,7 @@
      ],
      [
       "2-0",
-      0.0788
+      0.0787
      ],
      [
       "1-0",
@@ -835,7 +835,7 @@
     "marcadores": [
      [
       "0-1",
-      0.0981
+      0.098
      ],
      [
       "1-1",
