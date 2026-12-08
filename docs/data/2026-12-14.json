@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-14",
- "actualizado": "2026-12-07T17:59:37+00:00",
+ "actualizado": "2026-12-08T17:30:31+00:00",
  "partidos": [
   {
    "id": 558497,
@@ -11,19 +11,19 @@
    "local": "Atalanta BC",
    "visitante": "Genoa CFC",
    "prediccion": {
-    "prob_1": 0.566,
+    "prob_1": 0.567,
     "prob_X": 0.232,
-    "prob_2": 0.202,
+    "prob_2": 0.201,
     "goles_esperados": [
      1.77,
-     0.954
+     0.95
     ],
-    "prob_over_2_5": 0.512,
-    "prob_btts": 0.51,
+    "prob_over_2_5": 0.511,
+    "prob_btts": 0.508,
     "marcadores": [
      [
       "1-0",
-      0.1167
+      0.1171
      ],
      [
       "1-1",
@@ -31,30 +31,30 @@
      ],
      [
       "2-0",
-      0.1028
+      0.1031
      ]
     ],
     "cuotas_justas": [
-     1.77,
+     1.76,
      4.31,
-     4.96
+     4.98
     ],
     "resumen": "Gana Atalanta BC (claro favorito, 57%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.305,
-     "defensa": 0.093,
-     "neto": 0.398,
-     "peso": 48.5,
+     "ataque": 0.303,
+     "defensa": 0.094,
+     "neto": 0.397,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.103,
-     "defensa": 0.02,
-     "neto": -0.083,
-     "peso": 48.5,
+     "ataque": -0.105,
+     "defensa": 0.021,
+     "neto": -0.084,
+     "peso": 48.4,
      "fiable": true
     },
     "forma_local": {
@@ -124,14 +124,14 @@
       "goles_visitante": 4
      }
     ],
-    "explicacion": "Atalanta BC es más fuerte de fondo (neto +0.40 vs -0.08): ataca ~36% más que el promedio. Atalanta BC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.77 – 0.95; el modelo ve marcando más a Atalanta BC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Atalanta BC es más fuerte de fondo (neto +0.40 vs -0.08): ataca ~35% más que el promedio. Atalanta BC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.77 – 0.95; el modelo ve marcando más a Atalanta BC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.798,
+     "prob": 0.799,
      "por_que": "Doble oportunidad: cubre que Atalanta BC no pierda. El escenario que queda afuera (gane Genoa CFC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": {
       "mercado": "1",
-      "prob": 0.566
+      "prob": 0.567
      },
      "confianza": "alta"
     }
@@ -146,23 +146,23 @@
    "local": "Juventus FC",
    "visitante": "AC Monza",
    "prediccion": {
-    "prob_1": 0.693,
+    "prob_1": 0.694,
     "prob_X": 0.181,
     "prob_2": 0.125,
     "goles_esperados": [
      2.241,
-     0.834
+     0.831
     ],
     "prob_over_2_5": 0.593,
-    "prob_btts": 0.505,
+    "prob_btts": 0.504,
     "marcadores": [
      [
       "2-0",
-      0.116
+      0.1164
      ],
      [
       "1-0",
-      0.1039
+      0.1043
      ],
      [
       "2-1",
@@ -171,25 +171,25 @@
     ],
     "cuotas_justas": [
      1.44,
-     5.51,
-     7.97
+     5.52,
+     8.01
     ],
     "resumen": "Gana Juventus FC (claro favorito, 69%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.242,
-     "defensa": 0.314,
-     "neto": 0.556,
-     "peso": 48.5,
+     "ataque": 0.239,
+     "defensa": 0.315,
+     "neto": 0.554,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.016,
-     "defensa": -0.279,
-     "neto": -0.296,
-     "peso": 28.0,
+     "ataque": -0.019,
+     "defensa": -0.278,
+     "neto": -0.297,
+     "peso": 27.9,
      "fiable": true
     },
     "forma_local": {
@@ -252,11 +252,11 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "Juventus FC es más fuerte de fondo (neto +0.56 vs -0.30): ataca ~27% más que el promedio, encaja ~27% menos. Juventus FC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 2.24 – 0.83; el modelo ve marcando más a Juventus FC. Y la forma reciente lo confirma: Juventus FC llega mejor (3G-1E-1P vs 2G-0E-3P).",
+    "explicacion": "Juventus FC es más fuerte de fondo (neto +0.55 vs -0.30): ataca ~27% más que el promedio, encaja ~27% menos. Juventus FC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 2.24 – 0.83; el modelo ve marcando más a Juventus FC. Y la forma reciente lo confirma: Juventus FC llega mejor (3G-1E-1P vs 2G-0E-3P).",
     "recomendacion": {
      "mercado": "1",
-     "prob": 0.693,
-     "por_que": "Juventus FC es favorito en casa: marca más (2.24 vs 0.83) y es más fuerte de fondo (neto +0.56 vs -0.30). Probabilidad: 69%.",
+     "prob": 0.694,
+     "por_que": "Juventus FC es favorito en casa: marca más (2.24 vs 0.83) y es más fuerte de fondo (neto +0.55 vs -0.30). Probabilidad: 69%.",
      "alternativa": {
       "mercado": "1X",
       "prob": 0.875
@@ -274,50 +274,50 @@
    "local": "RCD Espanyol de Barcelona",
    "visitante": "RC Celta de Vigo",
    "prediccion": {
-    "prob_1": 0.377,
-    "prob_X": 0.299,
-    "prob_2": 0.324,
+    "prob_1": 0.378,
+    "prob_X": 0.3,
+    "prob_2": 0.322,
     "goles_esperados": [
-     1.164,
-     1.059
+     1.163,
+     1.052
     ],
-    "prob_over_2_5": 0.384,
-    "prob_btts": 0.455,
+    "prob_over_2_5": 0.381,
+    "prob_btts": 0.453,
     "marcadores": [
      [
       "1-1",
-      0.1387
+      0.1388
      ],
      [
       "1-0",
-      0.1208
+      0.1217
      ],
      [
       "0-0",
-      0.1134
+      0.1144
      ]
     ],
     "cuotas_justas": [
      2.65,
-     3.34,
-     3.09
+     3.33,
+     3.1
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.125,
-     "defensa": 0.109,
-     "neto": -0.016,
+     "ataque": -0.128,
+     "defensa": 0.114,
+     "neto": -0.015,
      "peso": 44.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.031,
-     "defensa": 0.102,
+     "ataque": 0.028,
+     "defensa": 0.107,
      "neto": 0.134,
-     "peso": 49.2,
+     "peso": 49.1,
      "fiable": true
     },
     "forma_local": {
@@ -380,14 +380,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "RC Celta de Vigo es más fuerte de fondo (neto +0.13 vs -0.02): encaja ~10% menos. RCD Espanyol de Barcelona juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.16 – 1.06; el modelo ve marcando más a RCD Espanyol de Barcelona. Pero ojo: en forma reciente RCD Espanyol de Barcelona llega mejor que RC Celta de Vigo, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "RC Celta de Vigo es más fuerte de fondo (neto +0.13 vs -0.01): encaja ~10% menos. RCD Espanyol de Barcelona juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.16 – 1.05; el modelo ve marcando más a RCD Espanyol de Barcelona. Pero ojo: en forma reciente RCD Espanyol de Barcelona llega mejor que RC Celta de Vigo, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.616,
-     "por_que": "Pocos goles esperados en total (1.16 + 1.06 = 2.22). El modelo ve el partido cerrado (62% al under).",
+     "prob": 0.619,
+     "por_que": "Pocos goles esperados en total (1.16 + 1.05 = 2.21). El modelo ve el partido cerrado (62% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.815
+      "prob": 0.816
      },
      "confianza": "alta"
     }
@@ -445,7 +445,7 @@
      "ataque": 0.021,
      "defensa": 0.033,
      "neto": 0.054,
-     "peso": 48.3,
+     "peso": 48.2,
      "fiable": true
     },
     "forma_local": {

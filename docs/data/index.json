@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-07T17:59:37+00:00",
+ "actualizado": "2026-12-08T17:30:31+00:00",
  "dias": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-18"
  ],
  "competiciones": [
   {
@@ -37,9 +37,9 @@
  ],
  "tablas": [
   {
-   "codigo": "SA",
-   "nombre": "Serie A",
-   "archivo": "tabla_SA.json"
+   "codigo": "CL",
+   "nombre": "Champions League",
+   "archivo": "tabla_CL.json"
   },
   {
    "codigo": "PD",
@@ -47,14 +47,14 @@
    "archivo": "tabla_PD.json"
   },
   {
-   "codigo": "CL",
-   "nombre": "Champions League",
-   "archivo": "tabla_CL.json"
-  },
-  {
    "codigo": "BL1",
    "nombre": "Bundesliga",
    "archivo": "tabla_BL1.json"
+  },
+  {
+   "codigo": "SA",
+   "nombre": "Serie A",
+   "archivo": "tabla_SA.json"
   },
   {
    "codigo": "FL1",
