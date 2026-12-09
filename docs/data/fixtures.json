@@ -1,115 +1,15 @@
 {
- "actualizado": "2026-12-08T17:30:27+00:00",
+ "actualizado": "2026-12-09T19:46:45+00:00",
  "fixtures": [
-  {
-   "id": 575413,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T17:45:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "Villarreal CF",
-   "visitante": "Sabah FK"
-  },
-  {
-   "id": 575414,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T17:45:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "Viking FK",
-   "visitante": "Feyenoord Rotterdam"
-  },
-  {
-   "id": 575415,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "FC Barcelona",
-   "visitante": "Manchester City FC"
-  },
-  {
-   "id": 575416,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "Aston Villa FC",
-   "visitante": "Paris Saint-Germain FC"
-  },
-  {
-   "id": 575417,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "FC Bayern München",
-   "visitante": "SK Slavia Praha"
-  },
-  {
-   "id": 575418,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "SSC Napoli",
-   "visitante": "Club Brugge KV"
-  },
-  {
-   "id": 575419,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "AS Roma",
-   "visitante": "Sporting Clube de Portugal"
-  },
-  {
-   "id": 575420,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "Manchester United FC",
-   "visitante": "RB Leipzig"
-  },
-  {
-   "id": 575421,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-08T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "PAE AEK",
-   "visitante": "Galatasaray SK"
-  },
   {
    "id": 575422,
    "competicion_codigo": "CL",
    "competicion": "Champions League",
    "fecha_utc": "2026-12-09T17:45:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 6,
    "local": "Real Betis Balompié",
    "visitante": "Como 1907"
-  },
-  {
-   "id": 575423,
-   "competicion_codigo": "CL",
-   "competicion": "Champions League",
-   "fecha_utc": "2026-12-09T17:45:00Z",
-   "estado": "TIMED",
-   "jornada": 6,
-   "local": "ŠK Slovan Bratislava",
-   "visitante": "FK Shakhtar Donetsk"
   },
   {
    "id": 564698,
@@ -700,6 +600,176 @@
    "jornada": 16,
    "local": "US Lecce",
    "visitante": "FC Internazionale Milano"
+  },
+  {
+   "id": 560695,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2026-12-19T12:30:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "Brentford FC",
+   "visitante": "Newcastle United FC"
+  },
+  {
+   "id": 564797,
+   "competicion_codigo": "PD",
+   "competicion": "La Liga",
+   "fecha_utc": "2026-12-19T13:00:00Z",
+   "estado": "TIMED",
+   "jornada": 17,
+   "local": "Sevilla FC",
+   "visitante": "Real Racing Club de Santander"
+  },
+  {
+   "id": 558480,
+   "competicion_codigo": "SA",
+   "competicion": "Serie A",
+   "fecha_utc": "2026-12-19T14:00:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "US Sassuolo Calcio",
+   "visitante": "Parma Calcio 1913"
+  },
+  {
+   "id": 565895,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2026-12-19T14:30:00Z",
+   "estado": "TIMED",
+   "jornada": 14,
+   "local": "SV 07 Elversberg",
+   "visitante": "Hamburger SV"
+  },
+  {
+   "id": 565896,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2026-12-19T14:30:00Z",
+   "estado": "TIMED",
+   "jornada": 14,
+   "local": "Bayer 04 Leverkusen",
+   "visitante": "Eintracht Frankfurt"
+  },
+  {
+   "id": 565899,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2026-12-19T14:30:00Z",
+   "estado": "TIMED",
+   "jornada": 14,
+   "local": "1. FSV Mainz 05",
+   "visitante": "1. FC Köln"
+  },
+  {
+   "id": 565901,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2026-12-19T14:30:00Z",
+   "estado": "TIMED",
+   "jornada": 14,
+   "local": "FC Augsburg",
+   "visitante": "SC Paderborn 07"
+  },
+  {
+   "id": 560692,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2026-12-19T15:00:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "Leeds United FC",
+   "visitante": "Fulham FC"
+  },
+  {
+   "id": 560696,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2026-12-19T15:00:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "Manchester City FC",
+   "visitante": "Hull City AFC"
+  },
+  {
+   "id": 560698,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2026-12-19T15:00:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "AFC Bournemouth",
+   "visitante": "Coventry City FC"
+  },
+  {
+   "id": 564791,
+   "competicion_codigo": "PD",
+   "competicion": "La Liga",
+   "fecha_utc": "2026-12-19T15:15:00Z",
+   "estado": "TIMED",
+   "jornada": 17,
+   "local": "Valencia CF",
+   "visitante": "RCD Espanyol de Barcelona"
+  },
+  {
+   "id": 558479,
+   "competicion_codigo": "SA",
+   "competicion": "Serie A",
+   "fecha_utc": "2026-12-19T17:00:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "AC Milan",
+   "visitante": "Como 1907"
+  },
+  {
+   "id": 560700,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2026-12-19T17:30:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "Liverpool FC",
+   "visitante": "Tottenham Hotspur FC"
+  },
+  {
+   "id": 564792,
+   "competicion_codigo": "PD",
+   "competicion": "La Liga",
+   "fecha_utc": "2026-12-19T17:30:00Z",
+   "estado": "TIMED",
+   "jornada": 17,
+   "local": "CA Osasuna",
+   "visitante": "Villarreal CF"
+  },
+  {
+   "id": 565898,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2026-12-19T17:30:00Z",
+   "estado": "TIMED",
+   "jornada": 14,
+   "local": "RB Leipzig",
+   "visitante": "Borussia Dortmund"
+  },
+  {
+   "id": 558481,
+   "competicion_codigo": "SA",
+   "competicion": "Serie A",
+   "fecha_utc": "2026-12-19T19:45:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "AS Roma",
+   "visitante": "Juventus FC"
+  },
+  {
+   "id": 564793,
+   "competicion_codigo": "PD",
+   "competicion": "La Liga",
+   "fecha_utc": "2026-12-19T20:00:00Z",
+   "estado": "TIMED",
+   "jornada": 17,
+   "local": "FC Barcelona",
+   "visitante": "Real Sociedad de Fútbol"
   }
  ]
 }
