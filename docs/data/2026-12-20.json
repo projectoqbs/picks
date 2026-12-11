@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "actualizado": "2026-12-10T21:42:11+00:00",
+ "actualizado": "2026-12-11T22:43:37+00:00",
  "partidos": [
   {
    "id": 558484,
@@ -11,32 +11,32 @@
    "local": "ACF Fiorentina",
    "visitante": "Bologna FC 1909",
    "prediccion": {
-    "prob_1": 0.349,
+    "prob_1": 0.348,
     "prob_X": 0.262,
     "prob_2": 0.389,
     "goles_esperados": [
-     1.26,
-     1.346
+     1.258,
+     1.345
     ],
-    "prob_over_2_5": 0.483,
+    "prob_over_2_5": 0.482,
     "prob_btts": 0.529,
     "marcadores": [
      [
       "1-1",
-      0.1246
+      0.1247
      ],
      [
       "0-1",
-      0.1
+      0.1002
      ],
      [
       "1-0",
-      0.0937
+      0.0938
      ]
     ],
     "cuotas_justas": [
      2.87,
-     3.82,
+     3.81,
      2.57
     ],
     "resumen": "Partido parejo.",
@@ -44,17 +44,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.095,
-     "defensa": -0.054,
+     "ataque": 0.094,
+     "defensa": -0.053,
      "neto": 0.041,
-     "peso": 48.3,
+     "peso": 48.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.094,
-     "defensa": 0.154,
-     "neto": 0.248,
-     "peso": 48.3,
+     "ataque": 0.093,
+     "defensa": 0.155,
+     "neto": 0.247,
+     "peso": 48.2,
      "fiable": true
     },
     "forma_local": {
@@ -124,7 +124,7 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Bologna FC 1909 es más fuerte de fondo (neto +0.25 vs +0.04): encaja ~14% menos. ACF Fiorentina juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.26 – 1.35; el modelo ve marcando más a Bologna FC 1909. Y la forma reciente lo confirma: Bologna FC 1909 llega mejor (3G-2E-0P vs 2G-1E-2P).",
+    "explicacion": "Bologna FC 1909 es más fuerte de fondo (neto +0.25 vs +0.04): encaja ~14% menos. ACF Fiorentina juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.26 – 1.34; el modelo ve marcando más a Bologna FC 1909. Y la forma reciente lo confirma: Bologna FC 1909 llega mejor (3G-2E-0P vs 2G-1E-2P).",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.651,
@@ -143,65 +143,65 @@
    "local": "Rayo Vallecano de Madrid",
    "visitante": "Málaga CF",
    "prediccion": {
-    "prob_1": 0.658,
-    "prob_X": 0.213,
-    "prob_2": 0.129,
+    "prob_1": 0.637,
+    "prob_X": 0.221,
+    "prob_2": 0.143,
     "goles_esperados": [
-     1.973,
-     0.748
+     1.932,
+     0.797
     ],
-    "prob_over_2_5": 0.512,
-    "prob_btts": 0.457,
+    "prob_over_2_5": 0.513,
+    "prob_btts": 0.474,
     "marcadores": [
      [
       "2-0",
-      0.1281
+      0.1219
      ],
      [
       "1-0",
-      0.126
+      0.1216
      ],
      [
       "1-1",
-      0.1009
+      0.1051
      ]
     ],
     "cuotas_justas": [
-     1.52,
-     4.7,
-     7.75
+     1.57,
+     4.53,
+     7.01
     ],
-    "resumen": "Gana Rayo Vallecano de Madrid (claro favorito, 66%).",
+    "resumen": "Gana Rayo Vallecano de Madrid (claro favorito, 64%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.113,
-     "defensa": 0.139,
-     "neto": 0.027,
-     "peso": 48.1,
+     "ataque": -0.128,
+     "defensa": 0.082,
+     "neto": -0.046,
+     "peso": 49.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.288,
-     "defensa": -0.407,
-     "neto": -0.695,
+     "ataque": -0.286,
+     "defensa": -0.406,
+     "neto": -0.691,
      "peso": 13.3,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 3,
+     "g": 2,
      "e": 0,
-     "p": 2,
-     "gf": 6,
-     "gc": 3,
+     "p": 3,
+     "gf": 3,
+     "gc": 8,
      "racha": [
-      "G",
       "P",
       "P",
       "G",
-      "G"
+      "G",
+      "P"
      ]
     },
     "forma_visitante": {
@@ -220,14 +220,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Rayo Vallecano de Madrid es más fuerte de fondo (neto +0.03 vs -0.69): encaja ~13% menos. Rayo Vallecano de Madrid juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.97 – 0.75; el modelo ve marcando más a Rayo Vallecano de Madrid. Y la forma reciente lo confirma: Rayo Vallecano de Madrid llega mejor (3G-0E-2P vs 0G-0E-5P).",
+    "explicacion": "Rayo Vallecano de Madrid es más fuerte de fondo (neto -0.05 vs -0.69): es más completo en general. Rayo Vallecano de Madrid juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.93 – 0.80; el modelo ve marcando más a Rayo Vallecano de Madrid. Y la forma reciente lo confirma: Rayo Vallecano de Madrid llega mejor (2G-0E-3P vs 0G-0E-5P).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.871,
-     "por_que": "Doble oportunidad: cubre que Rayo Vallecano de Madrid no pierda. El escenario que queda afuera (gane Málaga CF) es el menos probable (13%), así que el mercado se cumple ~87% de las veces.",
+     "prob": 0.858,
+     "por_que": "Doble oportunidad: cubre que Rayo Vallecano de Madrid no pierda. El escenario que queda afuera (gane Málaga CF) es el menos probable (14%), así que el mercado se cumple ~86% de las veces.",
      "alternativa": {
       "mercado": "12",
-      "prob": 0.787
+      "prob": 0.779
      },
      "confianza": "alta"
     }
@@ -243,26 +243,26 @@
    "visitante": "Cagliari Calcio",
    "prediccion": {
     "prob_1": 0.436,
-    "prob_X": 0.272,
-    "prob_2": 0.291,
+    "prob_X": 0.273,
+    "prob_2": 0.292,
     "goles_esperados": [
-     1.343,
-     1.044
+     1.341,
+     1.043
     ],
-    "prob_over_2_5": 0.427,
-    "prob_btts": 0.478,
+    "prob_over_2_5": 0.426,
+    "prob_btts": 0.477,
     "marcadores": [
      [
       "1-1",
-      0.1282
+      0.1283
      ],
      [
       "1-0",
-      0.124
+      0.1243
      ],
      [
       "0-1",
-      0.0965
+      0.0968
      ]
     ],
     "cuotas_justas": [
@@ -275,17 +275,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.05,
-     "defensa": -0.067,
+     "ataque": -0.051,
+     "defensa": -0.066,
      "neto": -0.117,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.173,
-     "defensa": -0.055,
+     "ataque": -0.174,
+     "defensa": -0.054,
      "neto": -0.228,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
@@ -358,8 +358,8 @@
     "explicacion": "En fuerza de temporada están parejos (neto -0.12 vs -0.23). Torino FC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.34 – 1.04; el modelo ve marcando más a Torino FC. También parejos en forma (0G-2E-3P vs 1G-0E-4P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.573,
-     "por_que": "Pocos goles esperados en total (1.34 + 1.04 = 2.39). El modelo ve el partido cerrado (57% al under).",
+     "prob": 0.574,
+     "por_que": "Pocos goles esperados en total (1.34 + 1.04 = 2.38). El modelo ve el partido cerrado (57% al under).",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -376,12 +376,12 @@
    "prediccion": {
     "prob_1": 0.347,
     "prob_X": 0.267,
-    "prob_2": 0.386,
+    "prob_2": 0.387,
     "goles_esperados": [
-     1.221,
-     1.305
+     1.22,
+     1.304
     ],
-    "prob_over_2_5": 0.463,
+    "prob_over_2_5": 0.462,
     "prob_btts": 0.513,
     "marcadores": [
      [
@@ -390,15 +390,15 @@
      ],
      [
       "0-1",
-      0.105
+      0.1051
      ],
      [
       "1-0",
-      0.0983
+      0.0984
      ]
     ],
     "cuotas_justas": [
-     2.88,
+     2.89,
      3.75,
      2.59
     ],
@@ -407,16 +407,16 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.368,
-     "defensa": -0.136,
+     "ataque": -0.369,
+     "defensa": -0.135,
      "neto": -0.504,
      "peso": 22.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.019,
-     "defensa": -0.278,
-     "neto": -0.297,
+     "ataque": -0.02,
+     "defensa": -0.277,
+     "neto": -0.298,
      "peso": 27.8,
      "fiable": true
     },
@@ -497,7 +497,7 @@
     "marcadores": [
      [
       "2-0",
-      0.1076
+      0.1077
      ],
      [
       "2-1",
@@ -521,14 +521,14 @@
      "ataque": 0.168,
      "defensa": 0.223,
      "neto": 0.39,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.133,
      "defensa": -0.32,
-     "neto": -0.454,
-     "peso": 22.8,
+     "neto": -0.453,
+     "peso": 22.7,
      "fiable": true
     },
     "forma_local": {
@@ -635,14 +635,14 @@
      "ataque": -0.039,
      "defensa": 0.122,
      "neto": 0.083,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.119,
      "defensa": 0.146,
      "neto": 0.027,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -750,7 +750,7 @@
      ],
      [
       "1-0",
-      0.1089
+      0.109
      ],
      [
       "0-0",
@@ -777,7 +777,7 @@
      "ataque": -0.026,
      "defensa": -0.116,
      "neto": -0.141,
-     "peso": 48.1,
+     "peso": 48.0,
      "fiable": true
     },
     "forma_local": {
@@ -884,14 +884,14 @@
      "ataque": 0.066,
      "defensa": 0.103,
      "neto": 0.169,
-     "peso": 42.7,
+     "peso": 42.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.281,
      "defensa": 0.083,
      "neto": 0.365,
-     "peso": 42.7,
+     "peso": 42.6,
      "fiable": true
     },
     "forma_local": {
@@ -983,50 +983,50 @@
    "local": "RC Celta de Vigo",
    "visitante": "Club Atlético de Madrid",
    "prediccion": {
-    "prob_1": 0.287,
-    "prob_X": 0.263,
-    "prob_2": 0.45,
+    "prob_1": 0.284,
+    "prob_X": 0.264,
+    "prob_2": 0.452,
     "goles_esperados": [
-     1.173,
-     1.528
+     1.169,
+     1.536
     ],
-    "prob_over_2_5": 0.507,
-    "prob_btts": 0.545,
+    "prob_over_2_5": 0.508,
+    "prob_btts": 0.546,
     "marcadores": [
      [
       "1-1",
-      0.125
+      0.1255
      ],
      [
       "0-1",
-      0.0978
+      0.0973
      ],
      [
       "1-2",
-      0.0919
+      0.0922
      ]
     ],
     "cuotas_justas": [
-     3.48,
-     3.8,
-     2.22
+     3.52,
+     3.79,
+     2.21
     ],
     "resumen": "Gana Club Atlético de Madrid (ligero favorito, 45%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.027,
-     "defensa": 0.107,
-     "neto": 0.134,
-     "peso": 48.9,
+     "ataque": 0.028,
+     "defensa": 0.106,
+     "neto": 0.135,
+     "peso": 48.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.394,
+     "ataque": 0.395,
      "defensa": 0.254,
-     "neto": 0.648,
-     "peso": 49.9,
+     "neto": 0.649,
+     "peso": 49.8,
      "fiable": true
     },
     "forma_local": {
@@ -1096,11 +1096,11 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Club Atlético de Madrid es más fuerte de fondo (neto +0.65 vs +0.13): ataca ~48% más que el promedio, encaja ~22% menos. RC Celta de Vigo juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.17 – 1.53; el modelo ve marcando más a Club Atlético de Madrid. Y la forma reciente lo confirma: Club Atlético de Madrid llega mejor (2G-0E-3P vs 0G-1E-4P).",
+    "explicacion": "Club Atlético de Madrid es más fuerte de fondo (neto +0.65 vs +0.14): ataca ~48% más que el promedio, encaja ~22% menos. RC Celta de Vigo juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.17 – 1.54; el modelo ve marcando más a Club Atlético de Madrid. Y la forma reciente lo confirma: Club Atlético de Madrid llega mejor (2G-0E-3P vs 0G-1E-4P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.713,
-     "por_que": "Doble oportunidad: cubre que RC Celta de Vigo no gane. El escenario que queda afuera (gane RC Celta de Vigo) es el menos probable (29%), así que el mercado se cumple ~71% de las veces.",
+     "prob": 0.716,
+     "por_que": "Doble oportunidad: cubre que RC Celta de Vigo no gane. El escenario que queda afuera (gane RC Celta de Vigo) es el menos probable (28%), así que el mercado se cumple ~72% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -1120,7 +1120,7 @@
     "prob_2": 0.421,
     "goles_esperados": [
      1.414,
-     1.631
+     1.63
     ],
     "prob_over_2_5": 0.587,
     "prob_btts": 0.615,
@@ -1157,8 +1157,8 @@
     "fuerza_visitante": {
      "ataque": 0.126,
      "defensa": -0.083,
-     "neto": 0.044,
-     "peso": 42.7,
+     "neto": 0.043,
+     "peso": 42.6,
      "fiable": true
     },
     "forma_local": {
@@ -1286,14 +1286,14 @@
      "ataque": 0.303,
      "defensa": 0.618,
      "neto": 0.921,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.132,
      "defensa": -0.047,
      "neto": 0.085,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
@@ -1385,32 +1385,32 @@
    "local": "Genoa CFC",
    "visitante": "Udinese Calcio",
    "prediccion": {
-    "prob_1": 0.437,
-    "prob_X": 0.272,
+    "prob_1": 0.44,
+    "prob_X": 0.271,
     "prob_2": 0.29,
     "goles_esperados": [
-     1.344,
-     1.041
+     1.36,
+     1.049
     ],
-    "prob_over_2_5": 0.426,
-    "prob_btts": 0.477,
+    "prob_over_2_5": 0.432,
+    "prob_btts": 0.482,
     "marcadores": [
      [
       "1-1",
-      0.1282
+      0.1276
      ],
      [
       "1-0",
-      0.1244
+      0.123
      ],
      [
       "0-1",
-      0.0965
+      0.095
      ]
     ],
     "cuotas_justas": [
-     2.29,
-     3.67,
+     2.27,
+     3.7,
      3.45
     ],
     "resumen": "Gana Genoa CFC (ligero favorito, 44%).",
@@ -1418,17 +1418,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.105,
-     "defensa": 0.021,
+     "ataque": -0.106,
+     "defensa": 0.022,
      "neto": -0.084,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.088,
-     "defensa": -0.111,
-     "neto": -0.199,
-     "peso": 48.2,
+     "ataque": -0.081,
+     "defensa": -0.123,
+     "neto": -0.204,
+     "peso": 49.1,
      "fiable": true
     },
     "forma_local": {
@@ -1452,12 +1452,12 @@
      "e": 1,
      "p": 3,
      "gf": 5,
-     "gc": 12,
+     "gc": 10,
      "racha": [
-      "P",
       "P",
       "E",
       "G",
+      "P",
       "P"
      ]
     },
@@ -1498,11 +1498,11 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.08 vs -0.20). Genoa CFC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.34 – 1.04; el modelo ve marcando más a Genoa CFC. En forma reciente pinta algo mejor Genoa CFC (2G-1E-2P vs 1G-1E-3P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.08 vs -0.20). Genoa CFC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.36 – 1.05; el modelo ve marcando más a Genoa CFC. En forma reciente pinta algo mejor Genoa CFC (2G-1E-2P vs 1G-1E-3P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.574,
-     "por_que": "Pocos goles esperados en total (1.34 + 1.04 = 2.38). El modelo ve el partido cerrado (57% al under).",
+     "prob": 0.568,
+     "por_que": "Pocos goles esperados en total (1.36 + 1.05 = 2.41). El modelo ve el partido cerrado (57% al under).",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -1517,49 +1517,49 @@
    "local": "Getafe CF",
    "visitante": "Levante UD",
    "prediccion": {
-    "prob_1": 0.373,
-    "prob_X": 0.316,
-    "prob_2": 0.311,
+    "prob_1": 0.37,
+    "prob_X": 0.317,
+    "prob_2": 0.312,
     "goles_esperados": [
-     1.074,
-     0.955
+     1.07,
+     0.959
     ],
     "prob_over_2_5": 0.331,
-    "prob_btts": 0.41,
+    "prob_btts": 0.411,
     "marcadores": [
      [
       "1-1",
-      0.1401
+      0.141
      ],
      [
       "0-0",
-      0.1367
+      0.1375
      ],
      [
       "1-0",
-      0.1359
+      0.1345
      ]
     ],
     "cuotas_justas": [
-     2.68,
-     3.17,
-     3.21
+     2.7,
+     3.15,
+     3.2
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.428,
-     "defensa": 0.197,
+     "ataque": -0.429,
+     "defensa": 0.198,
      "neto": -0.231,
-     "peso": 48.9,
+     "peso": 48.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.014,
-     "defensa": -0.114,
-     "neto": -0.1,
+     "ataque": 0.016,
+     "defensa": -0.115,
+     "neto": -0.099,
      "peso": 33.8,
      "fiable": true
     },
@@ -1609,11 +1609,11 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Levante UD es más fuerte de fondo (neto -0.10 vs -0.23): es más completo en general. Getafe CF juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.07 – 0.95; el modelo ve marcando más a Getafe CF. Pero ojo: en forma reciente Getafe CF llega mejor que Levante UD, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "Levante UD es más fuerte de fondo (neto -0.10 vs -0.23): es más completo en general. Getafe CF juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.07 – 0.96; el modelo ve marcando más a Getafe CF. Pero ojo: en forma reciente Getafe CF llega mejor que Levante UD, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
      "prob": 0.669,
-     "por_que": "Pocos goles esperados en total (1.07 + 0.95 = 2.03); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (67% al under).",
+     "por_que": "Pocos goles esperados en total (1.07 + 0.96 = 2.03); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (67% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
       "prob": 0.852
@@ -1631,33 +1631,33 @@
    "local": "Deportivo Alavés",
    "visitante": "Elche CF",
    "prediccion": {
-    "prob_1": 0.465,
-    "prob_X": 0.266,
-    "prob_2": 0.269,
+    "prob_1": 0.461,
+    "prob_X": 0.272,
+    "prob_2": 0.267,
     "goles_esperados": [
-     1.515,
-     1.094
+     1.474,
+     1.061
     ],
-    "prob_over_2_5": 0.484,
-    "prob_btts": 0.524,
+    "prob_over_2_5": 0.465,
+    "prob_btts": 0.51,
     "marcadores": [
      [
       "1-1",
-      0.1268
+      0.1296
      ],
      [
       "1-0",
-      0.1068
+      0.1113
      ],
      [
       "2-1",
-      0.0924
+      0.0913
      ]
     ],
     "cuotas_justas": [
-     2.15,
-     3.76,
-     3.72
+     2.17,
+     3.67,
+     3.75
     ],
     "resumen": "Gana Deportivo Alavés (ligero favorito, 46%).",
     "confianza": "alta"
@@ -1665,16 +1665,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.026,
-     "defensa": 0.065,
-     "neto": 0.039,
-     "peso": 48.9,
+     "defensa": 0.066,
+     "neto": 0.04,
+     "peso": 48.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.017,
-     "defensa": -0.055,
-     "neto": -0.038,
-     "peso": 33.7,
+     "ataque": -0.016,
+     "defensa": -0.032,
+     "neto": -0.048,
+     "peso": 34.6,
      "fiable": true
     },
     "forma_local": {
@@ -1695,16 +1695,16 @@
     "forma_visitante": {
      "pj": 5,
      "g": 0,
-     "e": 1,
-     "p": 4,
+     "e": 2,
+     "p": 3,
      "gf": 3,
-     "gc": 9,
+     "gc": 8,
      "racha": [
-      "P",
       "P",
       "E",
       "P",
-      "P"
+      "P",
+      "E"
      ]
     },
     "cara_a_cara": [
@@ -1723,10 +1723,10 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.04 vs -0.04). Deportivo Alavés juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.51 – 1.09; el modelo ve marcando más a Deportivo Alavés. En forma reciente pinta algo mejor Deportivo Alavés (2G-2E-1P vs 0G-1E-4P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.04 vs -0.05). Deportivo Alavés juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.47 – 1.06; el modelo ve marcando más a Deportivo Alavés. En forma reciente pinta algo mejor Deportivo Alavés (2G-2E-1P vs 0G-2E-3P en 5).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.731,
+     "prob": 0.733,
      "por_que": "Doble oportunidad: cubre que Deportivo Alavés no pierda. El escenario que queda afuera (gane Elche CF) es el menos probable (27%), así que el mercado se cumple ~73% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -1775,17 +1775,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.709,
+     "ataque": -0.708,
      "defensa": 0.01,
      "neto": -0.699,
-     "peso": 10.9,
+     "peso": 10.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.03,
      "defensa": -0.109,
      "neto": -0.139,
-     "peso": 42.7,
+     "peso": 42.6,
      "fiable": true
     },
     "forma_local": {
@@ -1841,15 +1841,15 @@
    "local": "Atalanta BC",
    "visitante": "SSC Napoli",
    "prediccion": {
-    "prob_1": 0.38,
+    "prob_1": 0.379,
     "prob_X": 0.265,
     "prob_2": 0.355,
     "goles_esperados": [
-     1.304,
-     1.252
+     1.302,
+     1.251
     ],
     "prob_over_2_5": 0.47,
-    "prob_btts": 0.52,
+    "prob_btts": 0.519,
     "marcadores": [
      [
       "1-1",
@@ -1857,34 +1857,34 @@
      ],
      [
       "1-0",
-      0.1018
+      0.102
      ],
      [
       "0-1",
-      0.0978
+      0.098
      ]
     ],
     "cuotas_justas": [
-     2.63,
+     2.64,
      3.77,
-     2.82
+     2.81
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.303,
-     "defensa": 0.094,
+     "ataque": 0.301,
+     "defensa": 0.095,
      "neto": 0.397,
      "peso": 48.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.171,
-     "defensa": 0.327,
+     "ataque": 0.169,
+     "defensa": 0.328,
      "neto": 0.497,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
@@ -1957,7 +1957,7 @@
     "explicacion": "En fuerza de temporada están parejos (neto +0.40 vs +0.50). Atalanta BC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.30 – 1.25; el modelo ve marcando más a Atalanta BC. En forma reciente pinta algo mejor Atalanta BC (2G-2E-1P vs 1G-2E-2P en 5).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.62,
+     "prob": 0.621,
      "por_que": "Doble oportunidad: cubre que Atalanta BC no gane. El escenario que queda afuera (gane Atalanta BC) es el menos probable (38%), así que el mercado se cumple ~62% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -1973,41 +1973,41 @@
    "local": "RC Deportivo La Coruña",
    "visitante": "Real Madrid CF",
    "prediccion": {
-    "prob_1": 0.155,
+    "prob_1": 0.152,
     "prob_X": 0.214,
-    "prob_2": 0.631,
+    "prob_2": 0.633,
     "goles_esperados": [
-     0.895,
-     2.017
+     0.893,
+     2.031
     ],
-    "prob_over_2_5": 0.557,
-    "prob_btts": 0.517,
+    "prob_over_2_5": 0.56,
+    "prob_btts": 0.518,
     "marcadores": [
      [
       "0-2",
-      0.1106
+      0.1108
      ],
      [
       "0-1",
-      0.1058
+      0.1047
      ],
      [
       "1-1",
-      0.102
+      0.1018
      ]
     ],
     "cuotas_justas": [
-     6.46,
-     4.66,
-     1.59
+     6.56,
+     4.67,
+     1.58
     ],
     "resumen": "Gana Real Madrid CF (claro favorito, 63%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.04,
-     "defensa": -0.033,
+     "ataque": -0.037,
+     "defensa": -0.036,
      "neto": -0.073,
      "peso": 13.3,
      "fiable": true
@@ -2015,8 +2015,8 @@
     "fuerza_visitante": {
      "ataque": 0.532,
      "defensa": 0.457,
-     "neto": 0.988,
-     "peso": 49.9,
+     "neto": 0.989,
+     "peso": 49.8,
      "fiable": true
     },
     "forma_local": {
@@ -2050,14 +2050,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Real Madrid CF es más fuerte de fondo (neto +0.99 vs -0.07): ataca ~70% más que el promedio, encaja ~37% menos. RC Deportivo La Coruña juega en casa (~+28% de ventaja, ya contada). Goles esperados: 0.90 – 2.02; el modelo ve marcando más a Real Madrid CF. Y la forma reciente lo confirma: Real Madrid CF llega mejor (3G-1E-1P vs 2G-1E-2P).",
+    "explicacion": "Real Madrid CF es más fuerte de fondo (neto +0.99 vs -0.07): ataca ~70% más que el promedio, encaja ~37% menos. RC Deportivo La Coruña juega en casa (~+27% de ventaja, ya contada). Goles esperados: 0.89 – 2.03; el modelo ve marcando más a Real Madrid CF. Y la forma reciente lo confirma: Real Madrid CF llega mejor (3G-1E-1P vs 2G-1E-2P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.845,
+     "prob": 0.848,
      "por_que": "Doble oportunidad: cubre que RC Deportivo La Coruña no gane. El escenario que queda afuera (gane RC Deportivo La Coruña) es el menos probable (15%), así que el mercado se cumple ~85% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.791
+      "prob": 0.794
      },
      "confianza": "alta"
     }

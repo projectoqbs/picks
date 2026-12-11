@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "actualizado": "2026-12-10T21:42:11+00:00",
+ "actualizado": "2026-12-11T22:43:37+00:00",
  "partidos": [
   {
    "id": 558482,
@@ -11,50 +11,50 @@
    "local": "Frosinone Calcio",
    "visitante": "SS Lazio",
    "prediccion": {
-    "prob_1": 0.367,
-    "prob_X": 0.221,
-    "prob_2": 0.413,
+    "prob_1": 0.372,
+    "prob_X": 0.218,
+    "prob_2": 0.41,
     "goles_esperados": [
-     1.707,
-     1.82
+     1.749,
+     1.843
     ],
-    "prob_over_2_5": 0.684,
-    "prob_btts": 0.685,
+    "prob_over_2_5": 0.696,
+    "prob_btts": 0.695,
     "marcadores": [
      [
       "1-1",
-      0.0909
+      0.0883
      ],
      [
       "1-2",
-      0.0831
+      0.0818
      ],
      [
       "2-1",
-      0.0779
+      0.0776
      ]
     ],
     "cuotas_justas": [
-     2.73,
-     4.53,
-     2.42
+     2.69,
+     4.58,
+     2.44
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.447,
-     "defensa": -0.243,
-     "neto": 0.204,
-     "peso": 17.7,
+     "ataque": 0.471,
+     "defensa": -0.255,
+     "neto": 0.216,
+     "peso": 18.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.208,
+     "ataque": 0.206,
      "defensa": 0.202,
      "neto": 0.409,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
@@ -62,14 +62,14 @@
      "g": 2,
      "e": 1,
      "p": 2,
-     "gf": 10,
-     "gc": 10,
+     "gf": 11,
+     "gc": 12,
      "racha": [
-      "G",
       "P",
       "P",
       "G",
-      "E"
+      "E",
+      "G"
      ]
     },
     "forma_visitante": {
@@ -103,14 +103,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "SS Lazio es más fuerte de fondo (neto +0.41 vs +0.20): ataca ~23% más que el promedio, encaja ~18% menos. Frosinone Calcio juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.71 – 1.82; el modelo ve marcando más a SS Lazio. Y la forma reciente lo confirma: SS Lazio llega mejor (3G-2E-0P vs 2G-1E-2P).",
+    "explicacion": "SS Lazio es más fuerte de fondo (neto +0.41 vs +0.22): ataca ~23% más que el promedio, encaja ~18% menos. Frosinone Calcio juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.75 – 1.84; el modelo ve marcando más a SS Lazio. Y la forma reciente lo confirma: SS Lazio llega mejor (3G-2E-0P vs 2G-1E-2P).",
     "recomendacion": {
-     "mercado": "Ambos marcan: Sí",
-     "prob": 0.685,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.71 y 1.82. Probabilidad: 69%.",
+     "mercado": "Más de 2.5 goles",
+     "prob": 0.696,
+     "por_que": "Bastantes goles esperados (1.75 + 1.84 = 3.59); al menos una defensa floja. Probabilidad al over: 70%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.867
+      "prob": 0.873
      },
      "confianza": "alta"
     }
@@ -161,14 +161,14 @@
      "ataque": 0.712,
      "defensa": 0.392,
      "neto": 1.104,
-     "peso": 42.7,
+     "peso": 42.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.004,
      "defensa": -0.005,
      "neto": -0.001,
-     "peso": 42.7,
+     "peso": 42.6,
      "fiable": true
     },
     "forma_local": {
@@ -264,15 +264,15 @@
     "prob_X": 0.156,
     "prob_2": 0.751,
     "goles_esperados": [
-     0.75,
-     2.469
+     0.748,
+     2.466
     ],
-    "prob_over_2_5": 0.624,
+    "prob_over_2_5": 0.623,
     "prob_btts": 0.482,
     "marcadores": [
      [
       "0-2",
-      0.122
+      0.1222
      ],
      [
       "0-3",
@@ -280,12 +280,12 @@
      ],
      [
       "0-1",
-      0.0992
+      0.0995
      ]
     ],
     "cuotas_justas": [
      10.71,
-     6.43,
+     6.42,
      1.33
     ],
     "resumen": "Gana FC Internazionale Milano (claro favorito, 75%). se esperan goles (+2.5).",
@@ -293,17 +293,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.358,
-     "defensa": -0.087,
+     "ataque": -0.359,
+     "defensa": -0.086,
      "neto": -0.445,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.668,
-     "defensa": 0.22,
+     "ataque": 0.667,
+     "defensa": 0.221,
      "neto": 0.888,
-     "peso": 48.3,
+     "peso": 48.2,
      "fiable": true
     },
     "forma_local": {

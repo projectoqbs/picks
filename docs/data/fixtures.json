@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T21:42:08+00:00",
+ "actualizado": "2026-12-11T22:43:34+00:00",
  "fixtures": [
   {
    "id": 565888,
@@ -10,26 +10,6 @@
    "jornada": 13,
    "local": "Hamburger SV",
    "visitante": "FC Schalke 04"
-  },
-  {
-   "id": 558491,
-   "competicion_codigo": "SA",
-   "competicion": "Serie A",
-   "fecha_utc": "2026-12-11T19:45:00Z",
-   "estado": "TIMED",
-   "jornada": 15,
-   "local": "Udinese Calcio",
-   "visitante": "Frosinone Calcio"
-  },
-  {
-   "id": 559602,
-   "competicion_codigo": "FL1",
-   "competicion": "Ligue 1",
-   "fecha_utc": "2026-12-11T19:45:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "AJ Auxerre",
-   "visitante": "Toulouse FC"
   },
   {
    "id": 564783,
@@ -850,6 +830,26 @@
    "jornada": 17,
    "local": "RC Deportivo La Coruña",
    "visitante": "Real Madrid CF"
+  },
+  {
+   "id": 560701,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2026-12-21T20:00:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "Chelsea FC",
+   "visitante": "Aston Villa FC"
+  },
+  {
+   "id": 564788,
+   "competicion_codigo": "PD",
+   "competicion": "La Liga",
+   "fecha_utc": "2026-12-21T20:00:00Z",
+   "estado": "TIMED",
+   "jornada": 17,
+   "local": "Athletic Club",
+   "visitante": "Real Betis Balompié"
   }
  ]
 }

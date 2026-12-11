@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-14",
- "actualizado": "2026-12-10T21:42:11+00:00",
+ "actualizado": "2026-12-11T22:43:37+00:00",
  "partidos": [
   {
    "id": 558497,
@@ -15,7 +15,7 @@
     "prob_X": 0.232,
     "prob_2": 0.201,
     "goles_esperados": [
-     1.77,
+     1.768,
      0.95
     ],
     "prob_over_2_5": 0.511,
@@ -23,11 +23,11 @@
     "marcadores": [
      [
       "1-0",
-      0.1171
+      0.1173
      ],
      [
       "1-1",
-      0.1102
+      0.1103
      ],
      [
       "2-0",
@@ -37,24 +37,24 @@
     "cuotas_justas": [
      1.76,
      4.31,
-     4.98
+     4.97
     ],
     "resumen": "Gana Atalanta BC (claro favorito, 57%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.303,
-     "defensa": 0.094,
+     "ataque": 0.301,
+     "defensa": 0.095,
      "neto": 0.397,
      "peso": 48.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.105,
-     "defensa": 0.021,
+     "ataque": -0.106,
+     "defensa": 0.022,
      "neto": -0.084,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
@@ -146,23 +146,23 @@
    "local": "Juventus FC",
    "visitante": "AC Monza",
    "prediccion": {
-    "prob_1": 0.694,
+    "prob_1": 0.693,
     "prob_X": 0.181,
     "prob_2": 0.125,
     "goles_esperados": [
-     2.241,
-     0.831
+     2.238,
+     0.83
     ],
-    "prob_over_2_5": 0.593,
-    "prob_btts": 0.504,
+    "prob_over_2_5": 0.592,
+    "prob_btts": 0.503,
     "marcadores": [
      [
       "2-0",
-      0.1164
+      0.1165
      ],
      [
       "1-0",
-      0.1043
+      0.1045
      ],
      [
       "2-1",
@@ -171,24 +171,24 @@
     ],
     "cuotas_justas": [
      1.44,
-     5.52,
-     8.01
+     5.51,
+     8.0
     ],
     "resumen": "Gana Juventus FC (claro favorito, 69%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.239,
-     "defensa": 0.315,
+     "ataque": 0.238,
+     "defensa": 0.316,
      "neto": 0.554,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.019,
-     "defensa": -0.278,
-     "neto": -0.297,
+     "ataque": -0.02,
+     "defensa": -0.277,
+     "neto": -0.298,
      "peso": 27.8,
      "fiable": true
     },
@@ -255,7 +255,7 @@
     "explicacion": "Juventus FC es más fuerte de fondo (neto +0.55 vs -0.30): ataca ~27% más que el promedio, encaja ~27% menos. Juventus FC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 2.24 – 0.83; el modelo ve marcando más a Juventus FC. Y la forma reciente lo confirma: Juventus FC llega mejor (3G-1E-1P vs 2G-0E-3P).",
     "recomendacion": {
      "mercado": "1",
-     "prob": 0.694,
+     "prob": 0.693,
      "por_que": "Juventus FC es favorito en casa: marca más (2.24 vs 0.83) y es más fuerte de fondo (neto +0.55 vs -0.30). Probabilidad: 69%.",
      "alternativa": {
       "mercado": "1X",
@@ -274,50 +274,50 @@
    "local": "RCD Espanyol de Barcelona",
    "visitante": "RC Celta de Vigo",
    "prediccion": {
-    "prob_1": 0.378,
-    "prob_X": 0.3,
-    "prob_2": 0.322,
+    "prob_1": 0.375,
+    "prob_X": 0.302,
+    "prob_2": 0.323,
     "goles_esperados": [
-     1.163,
-     1.052
+     1.16,
+     1.057
     ],
-    "prob_over_2_5": 0.381,
-    "prob_btts": 0.453,
+    "prob_over_2_5": 0.382,
+    "prob_btts": 0.454,
     "marcadores": [
      [
       "1-1",
-      0.1388
+      0.1396
      ],
      [
       "1-0",
-      0.1216
+      0.1203
      ],
      [
       "0-0",
-      0.1143
+      0.115
      ]
     ],
     "cuotas_justas": [
-     2.65,
-     3.33,
-     3.1
+     2.67,
+     3.32,
+     3.09
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.128,
-     "defensa": 0.113,
-     "neto": -0.015,
-     "peso": 43.9,
+     "ataque": -0.127,
+     "defensa": 0.114,
+     "neto": -0.013,
+     "peso": 43.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.027,
-     "defensa": 0.107,
-     "neto": 0.134,
-     "peso": 48.9,
+     "ataque": 0.028,
+     "defensa": 0.106,
+     "neto": 0.135,
+     "peso": 48.8,
      "fiable": true
     },
     "forma_local": {
@@ -380,11 +380,11 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "RC Celta de Vigo es más fuerte de fondo (neto +0.13 vs -0.01): encaja ~10% menos. RCD Espanyol de Barcelona juega en casa (~+28% de ventaja, ya contada). Goles esperados: 1.16 – 1.05; el modelo ve marcando más a RCD Espanyol de Barcelona. Pero ojo: en forma reciente RCD Espanyol de Barcelona llega mejor que RC Celta de Vigo, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "RC Celta de Vigo es más fuerte de fondo (neto +0.14 vs -0.01): encaja ~10% menos. RCD Espanyol de Barcelona juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.16 – 1.06; el modelo ve marcando más a RCD Espanyol de Barcelona. Pero ojo: en forma reciente RCD Espanyol de Barcelona llega mejor que RC Celta de Vigo, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.619,
-     "por_que": "Pocos goles esperados en total (1.16 + 1.05 = 2.21). El modelo ve el partido cerrado (62% al under).",
+     "prob": 0.618,
+     "por_que": "Pocos goles esperados en total (1.16 + 1.06 = 2.22). El modelo ve el partido cerrado (62% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
       "prob": 0.816
@@ -407,7 +407,7 @@
     "prob_2": 0.219,
     "goles_esperados": [
      1.498,
-     0.915
+     0.916
     ],
     "prob_over_2_5": 0.434,
     "prob_btts": 0.477,
@@ -436,16 +436,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.024,
-     "defensa": 0.333,
+     "defensa": 0.332,
      "neto": 0.356,
-     "peso": 12.7,
+     "peso": 12.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.021,
      "defensa": 0.033,
      "neto": 0.054,
-     "peso": 48.0,
+     "peso": 47.9,
      "fiable": true
     },
     "forma_local": {
