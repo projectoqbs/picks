@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "actualizado": "2026-12-11T22:43:37+00:00",
+ "actualizado": "2026-12-12T21:22:00+00:00",
  "partidos": [
   {
    "id": 558482,
@@ -11,32 +11,32 @@
    "local": "Frosinone Calcio",
    "visitante": "SS Lazio",
    "prediccion": {
-    "prob_1": 0.372,
+    "prob_1": 0.371,
     "prob_X": 0.218,
-    "prob_2": 0.41,
+    "prob_2": 0.411,
     "goles_esperados": [
-     1.749,
-     1.843
+     1.755,
+     1.852
     ],
-    "prob_over_2_5": 0.696,
-    "prob_btts": 0.695,
+    "prob_over_2_5": 0.698,
+    "prob_btts": 0.697,
     "marcadores": [
      [
       "1-1",
-      0.0883
+      0.0877
      ],
      [
       "1-2",
-      0.0818
+      0.0817
      ],
      [
       "2-1",
-      0.0776
+      0.0774
      ]
     ],
     "cuotas_justas": [
      2.69,
-     4.58,
+     4.59,
      2.44
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
@@ -44,17 +44,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.471,
-     "defensa": -0.255,
-     "neto": 0.216,
+     "ataque": 0.476,
+     "defensa": -0.258,
+     "neto": 0.218,
      "peso": 18.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.206,
-     "defensa": 0.202,
-     "neto": 0.409,
-     "peso": 48.1,
+     "ataque": 0.211,
+     "defensa": 0.199,
+     "neto": 0.41,
+     "peso": 48.0,
      "fiable": true
     },
     "forma_local": {
@@ -103,14 +103,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "SS Lazio es más fuerte de fondo (neto +0.41 vs +0.22): ataca ~23% más que el promedio, encaja ~18% menos. Frosinone Calcio juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.75 – 1.84; el modelo ve marcando más a SS Lazio. Y la forma reciente lo confirma: SS Lazio llega mejor (3G-2E-0P vs 2G-1E-2P).",
+    "explicacion": "SS Lazio es más fuerte de fondo (neto +0.41 vs +0.22): ataca ~23% más que el promedio, encaja ~18% menos. Frosinone Calcio juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.75 – 1.85; el modelo ve marcando más a SS Lazio. Y la forma reciente lo confirma: SS Lazio llega mejor (3G-2E-0P vs 2G-1E-2P).",
     "recomendacion": {
      "mercado": "Más de 2.5 goles",
-     "prob": 0.696,
-     "por_que": "Bastantes goles esperados (1.75 + 1.84 = 3.59); al menos una defensa floja. Probabilidad al over: 70%.",
+     "prob": 0.698,
+     "por_que": "Bastantes goles esperados (1.75 + 1.85 = 3.61); al menos una defensa floja. Probabilidad al over: 70%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.873
+      "prob": 0.875
      },
      "confianza": "alta"
     }
@@ -125,50 +125,50 @@
    "local": "FC Bayern München",
    "visitante": "SV Werder Bremen",
    "prediccion": {
-    "prob_1": 0.842,
+    "prob_1": 0.841,
     "prob_X": 0.102,
     "prob_2": 0.056,
     "goles_esperados": [
-     3.453,
-     0.897
+     3.435,
+     0.89
     ],
-    "prob_over_2_5": 0.809,
-    "prob_btts": 0.576,
+    "prob_over_2_5": 0.805,
+    "prob_btts": 0.573,
     "marcadores": [
      [
       "3-0",
-      0.0887
+      0.0895
      ],
      [
       "3-1",
-      0.0795
+      0.0796
      ],
      [
       "2-0",
-      0.077
+      0.0782
      ]
     ],
     "cuotas_justas": [
      1.19,
-     9.83,
-     17.78
+     9.78,
+     17.75
     ],
     "resumen": "Gana FC Bayern München (claro favorito, 84%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.712,
-     "defensa": 0.392,
-     "neto": 1.104,
-     "peso": 42.6,
+     "ataque": 0.705,
+     "defensa": 0.4,
+     "neto": 1.105,
+     "peso": 42.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.004,
-     "defensa": -0.005,
-     "neto": -0.001,
-     "peso": 42.6,
+     "ataque": -0.004,
+     "defensa": 0.0,
+     "neto": -0.004,
+     "peso": 42.5,
      "fiable": true
     },
     "forma_local": {
@@ -238,11 +238,11 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "FC Bayern München es más fuerte de fondo (neto +1.10 vs -0.00): ataca ~104% más que el promedio, encaja ~32% menos. FC Bayern München juega en casa (~+27% de ventaja, ya contada). Goles esperados: 3.45 – 0.90; el modelo ve marcando más a FC Bayern München. Y la forma reciente lo confirma: FC Bayern München llega mejor (2G-3E-0P vs 2G-1E-2P).",
+    "explicacion": "FC Bayern München es más fuerte de fondo (neto +1.10 vs -0.00): ataca ~102% más que el promedio, encaja ~33% menos. FC Bayern München juega en casa (~+27% de ventaja, ya contada). Goles esperados: 3.44 – 0.89; el modelo ve marcando más a FC Bayern München. Y la forma reciente lo confirma: FC Bayern München llega mejor (2G-3E-0P vs 2G-1E-2P).",
     "recomendacion": {
      "mercado": "1",
-     "prob": 0.842,
-     "por_que": "FC Bayern München es favorito en casa: marca más (3.45 vs 0.90) y es más fuerte de fondo (neto +1.10 vs -0.00). Probabilidad: 84%.",
+     "prob": 0.841,
+     "por_que": "FC Bayern München es favorito en casa: marca más (3.44 vs 0.89) y es más fuerte de fondo (neto +1.10 vs -0.00). Probabilidad: 84%.",
      "alternativa": {
       "mercado": "1X",
       "prob": 0.944
@@ -260,50 +260,50 @@
    "local": "US Lecce",
    "visitante": "FC Internazionale Milano",
    "prediccion": {
-    "prob_1": 0.093,
-    "prob_X": 0.156,
-    "prob_2": 0.751,
+    "prob_1": 0.091,
+    "prob_X": 0.154,
+    "prob_2": 0.755,
     "goles_esperados": [
-     0.748,
-     2.466
+     0.73,
+     2.465
     ],
-    "prob_over_2_5": 0.623,
-    "prob_btts": 0.482,
+    "prob_over_2_5": 0.619,
+    "prob_btts": 0.474,
     "marcadores": [
      [
       "0-2",
-      0.1222
+      0.1245
      ],
      [
       "0-3",
-      0.1004
+      0.1023
      ],
      [
       "0-1",
-      0.0995
+      0.1014
      ]
     ],
     "cuotas_justas": [
-     10.71,
-     6.42,
-     1.33
+     11.03,
+     6.47,
+     1.32
     ],
     "resumen": "Gana FC Internazionale Milano (claro favorito, 75%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.359,
-     "defensa": -0.086,
-     "neto": -0.445,
-     "peso": 48.1,
+     "ataque": -0.382,
+     "defensa": -0.084,
+     "neto": -0.466,
+     "peso": 49.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.667,
-     "defensa": 0.221,
-     "neto": 0.888,
-     "peso": 48.2,
+     "ataque": 0.67,
+     "defensa": 0.218,
+     "neto": 0.889,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
@@ -311,14 +311,14 @@
      "g": 1,
      "e": 1,
      "p": 3,
-     "gf": 4,
-     "gc": 8,
+     "gf": 3,
+     "gc": 7,
      "racha": [
-      "P",
       "E",
       "P",
       "P",
-      "G"
+      "G",
+      "P"
      ]
     },
     "forma_visitante": {
@@ -373,14 +373,14 @@
       "goles_visitante": 4
      }
     ],
-    "explicacion": "FC Internazionale Milano es más fuerte de fondo (neto +0.89 vs -0.45): ataca ~95% más que el promedio, encaja ~20% menos. US Lecce juega en casa (~+15% de ventaja, ya contada). Goles esperados: 0.75 – 2.47; el modelo ve marcando más a FC Internazionale Milano. Y la forma reciente lo confirma: FC Internazionale Milano llega mejor (2G-2E-1P vs 1G-1E-3P).",
+    "explicacion": "FC Internazionale Milano es más fuerte de fondo (neto +0.89 vs -0.47): ataca ~95% más que el promedio, encaja ~20% menos. US Lecce juega en casa (~+15% de ventaja, ya contada). Goles esperados: 0.73 – 2.46; el modelo ve marcando más a FC Internazionale Milano. Y la forma reciente lo confirma: FC Internazionale Milano llega mejor (2G-2E-1P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "2",
-     "prob": 0.751,
-     "por_que": "El modelo ve a FC Internazionale Milano marcando más que US Lecce pese a la localía (2.47 vs 0.75), y lo respalda una diferencia de fuerza clara (neto +0.89 vs -0.45). Probabilidad del modelo: 75%.",
+     "prob": 0.755,
+     "por_que": "El modelo ve a FC Internazionale Milano marcando más que US Lecce pese a la localía (2.46 vs 0.73), y lo respalda una diferencia de fuerza clara (neto +0.89 vs -0.47). Probabilidad del modelo: 75%.",
      "alternativa": {
       "mercado": "X2",
-      "prob": 0.907
+      "prob": 0.909
      },
      "confianza": "alta"
     }
