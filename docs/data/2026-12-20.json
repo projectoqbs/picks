@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "actualizado": "2026-12-13T20:41:35+00:00",
+ "actualizado": "2026-12-15T00:00:49+00:00",
  "partidos": [
   {
    "id": 558484,
@@ -11,32 +11,32 @@
    "local": "ACF Fiorentina",
    "visitante": "Bologna FC 1909",
    "prediccion": {
-    "prob_1": 0.346,
-    "prob_X": 0.261,
+    "prob_1": 0.345,
+    "prob_X": 0.262,
     "prob_2": 0.393,
     "goles_esperados": [
-     1.246,
-     1.348
+     1.245,
+     1.349
     ],
     "prob_over_2_5": 0.48,
     "prob_btts": 0.526,
     "marcadores": [
      [
       "1-1",
-      0.1241
+      0.1246
      ],
      [
       "0-1",
-      0.1021
+      0.1017
      ],
      [
       "1-0",
-      0.0945
+      0.0939
      ]
     ],
     "cuotas_justas": [
-     2.89,
-     3.83,
+     2.9,
+     3.82,
      2.54
     ],
     "resumen": "Partido parejo.",
@@ -47,14 +47,14 @@
      "ataque": 0.077,
      "defensa": -0.053,
      "neto": 0.024,
-     "peso": 49.0,
+     "peso": 48.9,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.097,
+     "ataque": 0.098,
      "defensa": 0.145,
-     "neto": 0.242,
-     "peso": 49.0,
+     "neto": 0.243,
+     "peso": 48.9,
      "fiable": true
     },
     "forma_local": {
@@ -127,8 +127,8 @@
     "explicacion": "Bologna FC 1909 es más fuerte de fondo (neto +0.24 vs +0.02): encaja ~13% menos. ACF Fiorentina juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.25 – 1.35; el modelo ve marcando más a Bologna FC 1909. Y la forma reciente lo confirma: Bologna FC 1909 llega mejor (2G-2E-1P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.654,
-     "por_que": "Doble oportunidad: cubre que ACF Fiorentina no gane. El escenario que queda afuera (gane ACF Fiorentina) es el menos probable (35%), así que el mercado se cumple ~65% de las veces.",
+     "prob": 0.655,
+     "por_que": "Doble oportunidad: cubre que ACF Fiorentina no gane. El escenario que queda afuera (gane ACF Fiorentina) es el menos probable (34%), así que el mercado se cumple ~66% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -143,33 +143,33 @@
    "local": "Rayo Vallecano de Madrid",
    "visitante": "Málaga CF",
    "prediccion": {
-    "prob_1": 0.66,
-    "prob_X": 0.212,
-    "prob_2": 0.128,
+    "prob_1": 0.661,
+    "prob_X": 0.213,
+    "prob_2": 0.126,
     "goles_esperados": [
-     2.007,
-     0.762
+     2.009,
+     0.76
     ],
     "prob_over_2_5": 0.523,
-    "prob_btts": 0.467,
+    "prob_btts": 0.466,
     "marcadores": [
      [
       "2-0",
-      0.1263
+      0.1266
      ],
      [
       "1-0",
-      0.1208
+      0.1207
      ],
      [
       "1-1",
-      0.101
+      0.1012
      ]
     ],
     "cuotas_justas": [
      1.51,
-     4.71,
-     7.84
+     4.7,
+     7.91
     ],
     "resumen": "Gana Rayo Vallecano de Madrid (claro favorito, 66%).",
     "confianza": "alta"
@@ -177,16 +177,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.143,
-     "defensa": 0.083,
+     "defensa": 0.084,
      "neto": -0.059,
-     "peso": 49.8,
+     "peso": 49.7,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.33,
      "defensa": -0.461,
      "neto": -0.791,
-     "peso": 14.3,
+     "peso": 14.2,
      "fiable": true
     },
     "forma_local": {
@@ -223,371 +223,11 @@
     "explicacion": "Rayo Vallecano de Madrid es más fuerte de fondo (neto -0.06 vs -0.79): es más completo en general. Rayo Vallecano de Madrid juega en casa (~+27% de ventaja, ya contada). Goles esperados: 2.01 – 0.76; el modelo ve marcando más a Rayo Vallecano de Madrid. Y la forma reciente lo confirma: Rayo Vallecano de Madrid llega mejor (2G-0E-3P vs 0G-0E-5P).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.873,
+     "prob": 0.874,
      "por_que": "Doble oportunidad: cubre que Rayo Vallecano de Madrid no pierda. El escenario que queda afuera (gane Málaga CF) es el menos probable (13%), así que el mercado se cumple ~87% de las veces.",
      "alternativa": {
       "mercado": "12",
-      "prob": 0.788
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 560693,
-   "competicion": "Premier League",
-   "competicion_codigo": "PL",
-   "fecha_utc": "2026-12-20T14:00:00Z",
-   "jornada": 16,
-   "local": "Brighton & Hove Albion FC",
-   "visitante": "Ipswich Town FC",
-   "prediccion": {
-    "prob_1": 0.73,
-    "prob_X": 0.173,
-    "prob_2": 0.097,
-    "goles_esperados": [
-     2.506,
-     0.838
-    ],
-    "prob_over_2_5": 0.649,
-    "prob_btts": 0.528,
-    "marcadores": [
-     [
-      "2-0",
-      0.1108
-     ],
-     [
-      "2-1",
-      0.0929
-     ],
-     [
-      "3-0",
-      0.0925
-     ]
-    ],
-    "cuotas_justas": [
-     1.37,
-     5.77,
-     10.29
-    ],
-    "resumen": "Gana Brighton & Hove Albion FC (claro favorito, 73%). se esperan goles (+2.5).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": 0.174,
-     "defensa": 0.228,
-     "neto": 0.402,
-     "peso": 48.7,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": -0.181,
-     "defensa": -0.336,
-     "neto": -0.517,
-     "peso": 23.7,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 1,
-     "e": 2,
-     "p": 2,
-     "gf": 2,
-     "gc": 4,
-     "racha": [
-      "P",
-      "P",
-      "E",
-      "E",
-      "G"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 0,
-     "e": 1,
-     "p": 4,
-     "gf": 3,
-     "gc": 11,
-     "racha": [
-      "P",
-      "E",
-      "P",
-      "P",
-      "P"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2025-01-16",
-      "local": "Ipswich Town FC",
-      "visitante": "Brighton & Hove Albion FC",
-      "goles_local": 0,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2024-09-14",
-      "local": "Brighton & Hove Albion FC",
-      "visitante": "Ipswich Town FC",
-      "goles_local": 0,
-      "goles_visitante": 0
-     }
-    ],
-    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.40 vs -0.52): ataca ~19% más que el promedio, encaja ~20% menos. Brighton & Hove Albion FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 2.51 – 0.84; el modelo ve marcando más a Brighton & Hove Albion FC. Y la forma reciente lo confirma: Brighton & Hove Albion FC llega mejor (1G-2E-2P vs 0G-1E-4P).",
-    "recomendacion": {
-     "mercado": "1",
-     "prob": 0.73,
-     "por_que": "Brighton & Hove Albion FC es favorito en casa: marca más (2.51 vs 0.84) y es más fuerte de fondo (neto +0.40 vs -0.52). Probabilidad: 73%.",
-     "alternativa": {
-      "mercado": "1X",
-      "prob": 0.903
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 560694,
-   "competicion": "Premier League",
-   "competicion_codigo": "PL",
-   "fecha_utc": "2026-12-20T14:00:00Z",
-   "jornada": 16,
-   "local": "Nottingham Forest FC",
-   "visitante": "Everton FC",
-   "prediccion": {
-    "prob_1": 0.412,
-    "prob_X": 0.308,
-    "prob_2": 0.28,
-    "goles_esperados": [
-     1.267,
-     1.0
-    ],
-    "prob_over_2_5": 0.395,
-    "prob_btts": 0.467,
-    "marcadores": [
-     [
-      "1-1",
-      0.1441
-     ],
-     [
-      "1-0",
-      0.1184
-     ],
-     [
-      "0-0",
-      0.1163
-     ]
-    ],
-    "cuotas_justas": [
-     2.43,
-     3.24,
-     3.57
-    ],
-    "resumen": "Partido parejo. pocos goles (-2.5).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.026,
-     "defensa": 0.115,
-     "neto": 0.089,
-     "peso": 48.7,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": -0.118,
-     "defensa": 0.146,
-     "neto": 0.028,
-     "peso": 48.8,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 1,
-     "e": 3,
-     "p": 1,
-     "gf": 6,
-     "gc": 7,
-     "racha": [
-      "P",
-      "G",
-      "E",
-      "E",
-      "E"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 0,
-     "e": 2,
-     "p": 3,
-     "gf": 5,
-     "gc": 11,
-     "racha": [
-      "P",
-      "E",
-      "P",
-      "E",
-      "P"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2025-12-30",
-      "local": "Nottingham Forest FC",
-      "visitante": "Everton FC",
-      "goles_local": 0,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2025-12-06",
-      "local": "Everton FC",
-      "visitante": "Nottingham Forest FC",
-      "goles_local": 3,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2025-04-12",
-      "local": "Nottingham Forest FC",
-      "visitante": "Everton FC",
-      "goles_local": 0,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2024-12-29",
-      "local": "Everton FC",
-      "visitante": "Nottingham Forest FC",
-      "goles_local": 0,
-      "goles_visitante": 2
-     },
-     {
-      "fecha": "2024-04-21",
-      "local": "Everton FC",
-      "visitante": "Nottingham Forest FC",
-      "goles_local": 2,
-      "goles_visitante": 0
-     }
-    ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.09 vs +0.03). Nottingham Forest FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.27 – 1.00; el modelo ve marcando más a Nottingham Forest FC. En forma reciente pinta algo mejor Nottingham Forest FC (1G-3E-1P vs 0G-2E-3P en 5).",
-    "recomendacion": {
-     "mercado": "Menos de 2.5 goles",
-     "prob": 0.605,
-     "por_que": "Pocos goles esperados en total (1.27 + 1.00 = 2.27). El modelo ve el partido cerrado (60% al under).",
-     "alternativa": null,
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 560697,
-   "competicion": "Premier League",
-   "competicion_codigo": "PL",
-   "fecha_utc": "2026-12-20T14:00:00Z",
-   "jornada": 16,
-   "local": "Sunderland AFC",
-   "visitante": "Crystal Palace FC",
-   "prediccion": {
-    "prob_1": 0.408,
-    "prob_X": 0.297,
-    "prob_2": 0.294,
-    "goles_esperados": [
-     1.334,
-     1.097
-    ],
-    "prob_over_2_5": 0.438,
-    "prob_btts": 0.503,
-    "marcadores": [
-     [
-      "1-1",
-      0.1413
-     ],
-     [
-      "1-0",
-      0.1048
-     ],
-     [
-      "0-0",
-      0.1005
-     ]
-    ],
-    "cuotas_justas": [
-     2.45,
-     3.36,
-     3.4
-    ],
-    "resumen": "Partido parejo.",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.231,
-     "defensa": 0.115,
-     "neto": -0.116,
-     "peso": 33.6,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": -0.026,
-     "defensa": -0.11,
-     "neto": -0.136,
-     "peso": 47.8,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 1,
-     "e": 2,
-     "p": 2,
-     "gf": 4,
-     "gc": 6,
-     "racha": [
-      "E",
-      "P",
-      "P",
-      "G",
-      "E"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 0,
-     "e": 1,
-     "p": 4,
-     "gf": 9,
-     "gc": 14,
-     "racha": [
-      "P",
-      "P",
-      "P",
-      "P",
-      "E"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-01-17",
-      "local": "Sunderland AFC",
-      "visitante": "Crystal Palace FC",
-      "goles_local": 2,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2025-09-13",
-      "local": "Crystal Palace FC",
-      "visitante": "Sunderland AFC",
-      "goles_local": 0,
-      "goles_visitante": 0
-     }
-    ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.12 vs -0.14). Sunderland AFC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.33 – 1.10; el modelo ve marcando más a Sunderland AFC. En forma reciente pinta algo mejor Sunderland AFC (1G-2E-2P vs 0G-1E-4P en 5).",
-    "recomendacion": {
-     "mercado": "Menos de 2.5 goles",
-     "prob": 0.562,
-     "por_que": "Pocos goles esperados en total (1.33 + 1.10 = 2.43). El modelo ve el partido cerrado (56% al under).",
-     "alternativa": {
-      "mercado": "X2",
-      "prob": 0.592
+      "prob": 0.787
      },
      "confianza": "alta"
     }
@@ -603,31 +243,31 @@
    "visitante": "Cagliari Calcio",
    "prediccion": {
     "prob_1": 0.45,
-    "prob_X": 0.269,
+    "prob_X": 0.27,
     "prob_2": 0.281,
     "goles_esperados": [
-     1.373,
-     1.021
+     1.372,
+     1.022
     ],
     "prob_over_2_5": 0.429,
-    "prob_btts": 0.476,
+    "prob_btts": 0.477,
     "marcadores": [
      [
-      "1-0",
-      0.1267
+      "1-1",
+      0.127
      ],
      [
-      "1-1",
-      0.1265
+      "1-0",
+      0.1261
      ],
      [
       "0-1",
-      0.0946
+      0.0942
      ]
     ],
     "cuotas_justas": [
      2.22,
-     3.72,
+     3.71,
      3.56
     ],
     "resumen": "Gana Torino FC (ligero favorito, 45%).",
@@ -638,14 +278,14 @@
      "ataque": -0.014,
      "defensa": -0.071,
      "neto": -0.085,
-     "peso": 48.9,
+     "peso": 48.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.197,
      "defensa": -0.043,
-     "neto": -0.241,
-     "peso": 48.9,
+     "neto": -0.24,
+     "peso": 48.8,
      "fiable": true
     },
     "forma_local": {
@@ -734,33 +374,33 @@
    "local": "Venezia FC",
    "visitante": "AC Monza",
    "prediccion": {
-    "prob_1": 0.342,
-    "prob_X": 0.271,
-    "prob_2": 0.387,
+    "prob_1": 0.327,
+    "prob_X": 0.27,
+    "prob_2": 0.403,
     "goles_esperados": [
-     1.172,
-     1.264
+     1.146,
+     1.306
     ],
-    "prob_over_2_5": 0.44,
-    "prob_btts": 0.494,
+    "prob_over_2_5": 0.444,
+    "prob_btts": 0.496,
     "marcadores": [
      [
       "1-1",
-      0.1282
+      0.128
      ],
      [
       "0-1",
-      0.1121
+      0.1134
      ],
      [
       "1-0",
-      0.104
+      0.0996
      ]
     ],
     "cuotas_justas": [
-     2.92,
-     3.69,
-     2.59
+     3.06,
+     3.7,
+     2.48
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
@@ -769,15 +409,15 @@
     "fuerza_local": {
      "ataque": -0.407,
      "defensa": -0.104,
-     "neto": -0.511,
+     "neto": -0.512,
      "peso": 23.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.017,
-     "defensa": -0.278,
-     "neto": -0.296,
-     "peso": 27.7,
+     "ataque": 0.014,
+     "defensa": -0.256,
+     "neto": -0.242,
+     "peso": 28.6,
      "fiable": true
     },
     "forma_local": {
@@ -797,16 +437,16 @@
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 2,
+     "g": 3,
      "e": 0,
-     "p": 3,
-     "gf": 6,
-     "gc": 7,
+     "p": 2,
+     "gf": 7,
+     "gc": 6,
      "racha": [
-      "P",
       "P",
       "G",
       "P",
+      "G",
       "G"
      ]
     },
@@ -826,14 +466,374 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "AC Monza es más fuerte de fondo (neto -0.30 vs -0.51): es más completo en general. Venezia FC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.17 – 1.26; el modelo ve marcando más a AC Monza. Pero ojo: en forma reciente Venezia FC llega mejor que AC Monza, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "AC Monza es más fuerte de fondo (neto -0.24 vs -0.51): es más completo en general. Venezia FC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.15 – 1.31; el modelo ve marcando más a AC Monza. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.658,
-     "por_que": "Doble oportunidad: cubre que Venezia FC no gane. El escenario que queda afuera (gane Venezia FC) es el menos probable (34%), así que el mercado se cumple ~66% de las veces.",
+     "prob": 0.673,
+     "por_que": "Doble oportunidad: cubre que Venezia FC no gane. El escenario que queda afuera (gane Venezia FC) es el menos probable (33%), así que el mercado se cumple ~67% de las veces.",
      "alternativa": {
       "mercado": "Menos de 2.5 goles",
-      "prob": 0.56
+      "prob": 0.556
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 560693,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-20T14:00:00Z",
+   "jornada": 16,
+   "local": "Brighton & Hove Albion FC",
+   "visitante": "Ipswich Town FC",
+   "prediccion": {
+    "prob_1": 0.731,
+    "prob_X": 0.173,
+    "prob_2": 0.097,
+    "goles_esperados": [
+     2.51,
+     0.837
+    ],
+    "prob_over_2_5": 0.65,
+    "prob_btts": 0.528,
+    "marcadores": [
+     [
+      "2-0",
+      0.1108
+     ],
+     [
+      "2-1",
+      0.0928
+     ],
+     [
+      "3-0",
+      0.0927
+     ]
+    ],
+    "cuotas_justas": [
+     1.37,
+     5.79,
+     10.34
+    ],
+    "resumen": "Gana Brighton & Hove Albion FC (claro favorito, 73%). se esperan goles (+2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.174,
+     "defensa": 0.226,
+     "neto": 0.4,
+     "peso": 48.6,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.181,
+     "defensa": -0.337,
+     "neto": -0.518,
+     "peso": 23.6,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 2,
+     "p": 2,
+     "gf": 2,
+     "gc": 4,
+     "racha": [
+      "P",
+      "P",
+      "E",
+      "E",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 0,
+     "e": 1,
+     "p": 4,
+     "gf": 3,
+     "gc": 11,
+     "racha": [
+      "P",
+      "E",
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2025-01-16",
+      "local": "Ipswich Town FC",
+      "visitante": "Brighton & Hove Albion FC",
+      "goles_local": 0,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-09-14",
+      "local": "Brighton & Hove Albion FC",
+      "visitante": "Ipswich Town FC",
+      "goles_local": 0,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.40 vs -0.52): ataca ~19% más que el promedio, encaja ~20% menos. Brighton & Hove Albion FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 2.51 – 0.84; el modelo ve marcando más a Brighton & Hove Albion FC. Y la forma reciente lo confirma: Brighton & Hove Albion FC llega mejor (1G-2E-2P vs 0G-1E-4P).",
+    "recomendacion": {
+     "mercado": "1",
+     "prob": 0.731,
+     "por_que": "Brighton & Hove Albion FC es favorito en casa: marca más (2.51 vs 0.84) y es más fuerte de fondo (neto +0.40 vs -0.52). Probabilidad: 73%.",
+     "alternativa": {
+      "mercado": "1X",
+      "prob": 0.903
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 560694,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-20T14:00:00Z",
+   "jornada": 16,
+   "local": "Nottingham Forest FC",
+   "visitante": "Everton FC",
+   "prediccion": {
+    "prob_1": 0.413,
+    "prob_X": 0.308,
+    "prob_2": 0.279,
+    "goles_esperados": [
+     1.27,
+     0.999
+    ],
+    "prob_over_2_5": 0.396,
+    "prob_btts": 0.467,
+    "marcadores": [
+     [
+      "1-1",
+      0.144
+     ],
+     [
+      "1-0",
+      0.1186
+     ],
+     [
+      "0-0",
+      0.1162
+     ]
+    ],
+    "cuotas_justas": [
+     2.42,
+     3.24,
+     3.59
+    ],
+    "resumen": "Partido parejo. pocos goles (-2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.026,
+     "defensa": 0.113,
+     "neto": 0.087,
+     "peso": 48.6,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.118,
+     "defensa": 0.144,
+     "neto": 0.026,
+     "peso": 48.7,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 3,
+     "p": 1,
+     "gf": 6,
+     "gc": 7,
+     "racha": [
+      "P",
+      "G",
+      "E",
+      "E",
+      "E"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 0,
+     "e": 2,
+     "p": 3,
+     "gf": 5,
+     "gc": 11,
+     "racha": [
+      "P",
+      "E",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2025-12-30",
+      "local": "Nottingham Forest FC",
+      "visitante": "Everton FC",
+      "goles_local": 0,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2025-12-06",
+      "local": "Everton FC",
+      "visitante": "Nottingham Forest FC",
+      "goles_local": 3,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-04-12",
+      "local": "Nottingham Forest FC",
+      "visitante": "Everton FC",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-12-29",
+      "local": "Everton FC",
+      "visitante": "Nottingham Forest FC",
+      "goles_local": 0,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-04-21",
+      "local": "Everton FC",
+      "visitante": "Nottingham Forest FC",
+      "goles_local": 2,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "En fuerza de temporada están parejos (neto +0.09 vs +0.03). Nottingham Forest FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.27 – 1.00; el modelo ve marcando más a Nottingham Forest FC. En forma reciente pinta algo mejor Nottingham Forest FC (1G-3E-1P vs 0G-2E-3P en 5).",
+    "recomendacion": {
+     "mercado": "Menos de 2.5 goles",
+     "prob": 0.604,
+     "por_que": "Pocos goles esperados en total (1.27 + 1.00 = 2.27). El modelo ve el partido cerrado (60% al under).",
+     "alternativa": null,
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 560697,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-20T14:00:00Z",
+   "jornada": 16,
+   "local": "Sunderland AFC",
+   "visitante": "Crystal Palace FC",
+   "prediccion": {
+    "prob_1": 0.405,
+    "prob_X": 0.298,
+    "prob_2": 0.297,
+    "goles_esperados": [
+     1.327,
+     1.103
+    ],
+    "prob_over_2_5": 0.438,
+    "prob_btts": 0.503,
+    "marcadores": [
+     [
+      "1-1",
+      0.1414
+     ],
+     [
+      "1-0",
+      0.1043
+     ],
+     [
+      "0-0",
+      0.1006
+     ]
+    ],
+    "cuotas_justas": [
+     2.47,
+     3.36,
+     3.36
+    ],
+    "resumen": "Partido parejo.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.232,
+     "defensa": 0.112,
+     "neto": -0.12,
+     "peso": 33.6,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.019,
+     "defensa": -0.105,
+     "neto": -0.124,
+     "peso": 48.7,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 2,
+     "p": 2,
+     "gf": 4,
+     "gc": 6,
+     "racha": [
+      "E",
+      "P",
+      "P",
+      "G",
+      "E"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 1,
+     "e": 1,
+     "p": 3,
+     "gf": 10,
+     "gc": 12,
+     "racha": [
+      "P",
+      "P",
+      "P",
+      "E",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-01-17",
+      "local": "Sunderland AFC",
+      "visitante": "Crystal Palace FC",
+      "goles_local": 2,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-09-13",
+      "local": "Crystal Palace FC",
+      "visitante": "Sunderland AFC",
+      "goles_local": 0,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "En fuerza de temporada están parejos (neto -0.12 vs -0.12). Sunderland AFC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.33 – 1.10; el modelo ve marcando más a Sunderland AFC. También parejos en forma (1G-2E-2P vs 1G-1E-3P en 5).",
+    "recomendacion": {
+     "mercado": "Menos de 2.5 goles",
+     "prob": 0.562,
+     "por_que": "Pocos goles esperados en total (1.33 + 1.10 = 2.43). El modelo ve el partido cerrado (56% al under).",
+     "alternativa": {
+      "mercado": "X2",
+      "prob": 0.595
      },
      "confianza": "alta"
     }
@@ -873,7 +873,7 @@
     ],
     "cuotas_justas": [
      2.45,
-     4.1,
+     4.09,
      2.87
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
@@ -884,14 +884,14 @@
      "ataque": 0.087,
      "defensa": 0.119,
      "neto": 0.206,
-     "peso": 43.5,
+     "peso": 43.4,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.262,
+     "ataque": 0.261,
      "defensa": 0.093,
      "neto": 0.354,
-     "peso": 43.4,
+     "peso": 43.3,
      "fiable": true
     },
     "forma_local": {
@@ -983,65 +983,65 @@
    "local": "RC Celta de Vigo",
    "visitante": "Club Atlético de Madrid",
    "prediccion": {
-    "prob_1": 0.287,
-    "prob_X": 0.265,
-    "prob_2": 0.448,
+    "prob_1": 0.289,
+    "prob_X": 0.267,
+    "prob_2": 0.445,
     "goles_esperados": [
      1.186,
-     1.537
+     1.527
     ],
-    "prob_over_2_5": 0.512,
-    "prob_btts": 0.551,
+    "prob_over_2_5": 0.509,
+    "prob_btts": 0.55,
     "marcadores": [
      [
       "1-1",
-      0.1261
+      0.127
      ],
      [
       "0-1",
-      0.0946
+      0.0945
      ],
      [
       "1-2",
-      0.092
+      0.0917
      ]
     ],
     "cuotas_justas": [
-     3.48,
-     3.77,
-     2.23
+     3.47,
+     3.75,
+     2.25
     ],
-    "resumen": "Gana Club Atlético de Madrid (ligero favorito, 45%).",
+    "resumen": "Gana Club Atlético de Madrid (ligero favorito, 44%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.03,
-     "defensa": 0.107,
-     "neto": 0.137,
-     "peso": 48.6,
+     "ataque": 0.029,
+     "defensa": 0.11,
+     "neto": 0.139,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.395,
-     "defensa": 0.237,
+     "ataque": 0.394,
+     "defensa": 0.238,
      "neto": 0.632,
-     "peso": 50.6,
+     "peso": 50.5,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
      "g": 0,
-     "e": 1,
-     "p": 4,
-     "gf": 3,
-     "gc": 11,
+     "e": 2,
+     "p": 3,
+     "gf": 4,
+     "gc": 9,
      "racha": [
-      "P",
       "E",
       "P",
       "P",
-      "P"
+      "P",
+      "E"
      ]
     },
     "forma_visitante": {
@@ -1096,149 +1096,14 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Club Atlético de Madrid es más fuerte de fondo (neto +0.63 vs +0.14): ataca ~48% más que el promedio, encaja ~21% menos. RC Celta de Vigo juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.19 – 1.54; el modelo ve marcando más a Club Atlético de Madrid. Y la forma reciente lo confirma: Club Atlético de Madrid llega mejor (2G-1E-2P vs 0G-1E-4P).",
+    "explicacion": "Club Atlético de Madrid es más fuerte de fondo (neto +0.63 vs +0.14): ataca ~48% más que el promedio, encaja ~21% menos. RC Celta de Vigo juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.19 – 1.53; el modelo ve marcando más a Club Atlético de Madrid. Y la forma reciente lo confirma: Club Atlético de Madrid llega mejor (2G-1E-2P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.713,
+     "prob": 0.711,
      "por_que": "Doble oportunidad: cubre que RC Celta de Vigo no gane. El escenario que queda afuera (gane RC Celta de Vigo) es el menos probable (29%), así que el mercado se cumple ~71% de las veces.",
      "alternativa": {
       "mercado": "Ambos marcan: Sí",
-      "prob": 0.551
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 560699,
-   "competicion": "Premier League",
-   "competicion_codigo": "PL",
-   "fecha_utc": "2026-12-20T16:30:00Z",
-   "jornada": 16,
-   "local": "Arsenal FC",
-   "visitante": "Manchester United FC",
-   "prediccion": {
-    "prob_1": 0.685,
-    "prob_X": 0.203,
-    "prob_2": 0.111,
-    "goles_esperados": [
-     2.171,
-     0.775
-    ],
-    "prob_over_2_5": 0.565,
-    "prob_btts": 0.486,
-    "marcadores": [
-     [
-      "2-0",
-      0.1239
-     ],
-     [
-      "1-0",
-      0.1055
-     ],
-     [
-      "1-1",
-      0.097
-     ]
-    ],
-    "cuotas_justas": [
-     1.46,
-     4.92,
-     8.97
-    ],
-    "resumen": "Gana Arsenal FC (claro favorito, 69%).",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": 0.326,
-     "defensa": 0.619,
-     "neto": 0.945,
-     "peso": 48.7,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.131,
-     "defensa": -0.04,
-     "neto": 0.091,
-     "peso": 47.8,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 1,
-     "e": 4,
-     "p": 0,
-     "gf": 10,
-     "gc": 7,
-     "racha": [
-      "E",
-      "E",
-      "E",
-      "E",
-      "G"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 1,
-     "e": 1,
-     "p": 3,
-     "gf": 8,
-     "gc": 15,
-     "racha": [
-      "E",
-      "P",
-      "P",
-      "P",
-      "G"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-01-25",
-      "local": "Arsenal FC",
-      "visitante": "Manchester United FC",
-      "goles_local": 2,
-      "goles_visitante": 3
-     },
-     {
-      "fecha": "2025-08-17",
-      "local": "Manchester United FC",
-      "visitante": "Arsenal FC",
-      "goles_local": 0,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2025-03-09",
-      "local": "Manchester United FC",
-      "visitante": "Arsenal FC",
-      "goles_local": 1,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2024-12-04",
-      "local": "Arsenal FC",
-      "visitante": "Manchester United FC",
-      "goles_local": 2,
-      "goles_visitante": 0
-     },
-     {
-      "fecha": "2024-05-12",
-      "local": "Manchester United FC",
-      "visitante": "Arsenal FC",
-      "goles_local": 0,
-      "goles_visitante": 1
-     }
-    ],
-    "explicacion": "Arsenal FC es más fuerte de fondo (neto +0.94 vs +0.09): ataca ~39% más que el promedio, encaja ~46% menos. Arsenal FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 2.17 – 0.78; el modelo ve marcando más a Arsenal FC. Y la forma reciente lo confirma: Arsenal FC llega mejor (1G-4E-0P vs 1G-1E-3P).",
-    "recomendacion": {
-     "mercado": "1",
-     "prob": 0.685,
-     "por_que": "Arsenal FC es favorito en casa: marca más (2.17 vs 0.78) y es más fuerte de fondo (neto +0.94 vs +0.09). Probabilidad: 69%.",
-     "alternativa": {
-      "mercado": "1X",
-      "prob": 0.889
+      "prob": 0.55
      },
      "confianza": "alta"
     }
@@ -1258,7 +1123,7 @@
     "prob_2": 0.434,
     "goles_esperados": [
      1.37,
-     1.648
+     1.649
     ],
     "prob_over_2_5": 0.581,
     "prob_btts": 0.609,
@@ -1289,14 +1154,14 @@
      "ataque": -0.272,
      "defensa": -0.068,
      "neto": -0.34,
-     "peso": 43.2,
+     "peso": 43.1,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.131,
      "defensa": -0.052,
      "neto": 0.079,
-     "peso": 43.5,
+     "peso": 43.4,
      "fiable": true
     },
     "forma_local": {
@@ -1373,7 +1238,142 @@
      "por_que": "Doble oportunidad: cubre que 1. FC Union Berlin no gane. El escenario que queda afuera (gane 1. FC Union Berlin) es el menos probable (31%), así que el mercado se cumple ~69% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.81
+      "prob": 0.811
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 560699,
+   "competicion": "Premier League",
+   "competicion_codigo": "PL",
+   "fecha_utc": "2026-12-20T16:30:00Z",
+   "jornada": 16,
+   "local": "Arsenal FC",
+   "visitante": "Manchester United FC",
+   "prediccion": {
+    "prob_1": 0.69,
+    "prob_X": 0.201,
+    "prob_2": 0.109,
+    "goles_esperados": [
+     2.188,
+     0.767
+    ],
+    "prob_over_2_5": 0.567,
+    "prob_btts": 0.484,
+    "marcadores": [
+     [
+      "2-0",
+      0.1246
+     ],
+     [
+      "1-0",
+      0.1054
+     ],
+     [
+      "1-1",
+      0.0959
+     ]
+    ],
+    "cuotas_justas": [
+     1.45,
+     4.98,
+     9.19
+    ],
+    "resumen": "Gana Arsenal FC (claro favorito, 69%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.326,
+     "defensa": 0.617,
+     "neto": 0.943,
+     "peso": 48.6,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.123,
+     "defensa": -0.047,
+     "neto": 0.075,
+     "peso": 48.7,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 4,
+     "p": 0,
+     "gf": 10,
+     "gc": 7,
+     "racha": [
+      "E",
+      "E",
+      "E",
+      "E",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 1,
+     "e": 0,
+     "p": 4,
+     "gf": 5,
+     "gc": 13,
+     "racha": [
+      "P",
+      "P",
+      "P",
+      "G",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-01-25",
+      "local": "Arsenal FC",
+      "visitante": "Manchester United FC",
+      "goles_local": 2,
+      "goles_visitante": 3
+     },
+     {
+      "fecha": "2025-08-17",
+      "local": "Manchester United FC",
+      "visitante": "Arsenal FC",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-03-09",
+      "local": "Manchester United FC",
+      "visitante": "Arsenal FC",
+      "goles_local": 1,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-12-04",
+      "local": "Arsenal FC",
+      "visitante": "Manchester United FC",
+      "goles_local": 2,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2024-05-12",
+      "local": "Manchester United FC",
+      "visitante": "Arsenal FC",
+      "goles_local": 0,
+      "goles_visitante": 1
+     }
+    ],
+    "explicacion": "Arsenal FC es más fuerte de fondo (neto +0.94 vs +0.07): ataca ~39% más que el promedio, encaja ~46% menos. Arsenal FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 2.19 – 0.77; el modelo ve marcando más a Arsenal FC. Y la forma reciente lo confirma: Arsenal FC llega mejor (1G-4E-0P vs 1G-0E-4P).",
+    "recomendacion": {
+     "mercado": "1",
+     "prob": 0.69,
+     "por_que": "Arsenal FC es favorito en casa: marca más (2.19 vs 0.77) y es más fuerte de fondo (neto +0.94 vs +0.07). Probabilidad: 69%.",
+     "alternativa": {
+      "mercado": "1X",
+      "prob": 0.891
      },
      "confianza": "alta"
     }
@@ -1388,65 +1388,65 @@
    "local": "Genoa CFC",
    "visitante": "Udinese Calcio",
    "prediccion": {
-    "prob_1": 0.441,
-    "prob_X": 0.269,
-    "prob_2": 0.291,
+    "prob_1": 0.429,
+    "prob_X": 0.271,
+    "prob_2": 0.299,
     "goles_esperados": [
-     1.36,
-     1.049
+     1.338,
+     1.068
     ],
-    "prob_over_2_5": 0.433,
-    "prob_btts": 0.482,
+    "prob_over_2_5": 0.432,
+    "prob_btts": 0.483,
     "marcadores": [
      [
       "1-1",
-      0.1268
+      0.1279
      ],
      [
       "1-0",
-      0.1236
+      0.1215
      ],
      [
       "0-1",
-      0.0957
+      0.0972
      ]
     ],
     "cuotas_justas": [
-     2.27,
-     3.72,
-     3.44
+     2.33,
+     3.69,
+     3.34
     ],
-    "resumen": "Gana Genoa CFC (ligero favorito, 44%).",
+    "resumen": "Gana Genoa CFC (ligero favorito, 43%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.104,
-     "defensa": 0.022,
-     "neto": -0.082,
-     "peso": 47.9,
+     "ataque": -0.121,
+     "defensa": 0.004,
+     "neto": -0.117,
+     "peso": 48.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.078,
      "defensa": -0.124,
-     "neto": -0.202,
-     "peso": 48.9,
+     "neto": -0.203,
+     "peso": 48.8,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 2,
+     "g": 1,
      "e": 1,
-     "p": 2,
-     "gf": 7,
-     "gc": 9,
+     "p": 3,
+     "gf": 5,
+     "gc": 11,
      "racha": [
-      "G",
       "P",
       "G",
       "P",
-      "E"
+      "E",
+      "P"
      ]
     },
     "forma_visitante": {
@@ -1501,11 +1501,11 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Genoa CFC es más fuerte de fondo (neto -0.08 vs -0.20): es más completo en general. Genoa CFC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.36 – 1.05; el modelo ve marcando más a Genoa CFC. Y la forma reciente lo confirma: Genoa CFC llega mejor (2G-1E-2P vs 1G-1E-3P).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.12 vs -0.20). Genoa CFC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.34 – 1.07; el modelo ve marcando más a Genoa CFC. También parejos en forma (1G-1E-3P vs 1G-1E-3P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.567,
-     "por_que": "Pocos goles esperados en total (1.36 + 1.05 = 2.41). El modelo ve el partido cerrado (57% al under).",
+     "prob": 0.568,
+     "por_que": "Pocos goles esperados en total (1.34 + 1.07 = 2.41). El modelo ve el partido cerrado (57% al under).",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -1521,48 +1521,48 @@
    "visitante": "Levante UD",
    "prediccion": {
     "prob_1": 0.362,
-    "prob_X": 0.315,
-    "prob_2": 0.324,
+    "prob_X": 0.316,
+    "prob_2": 0.322,
     "goles_esperados": [
-     1.08,
-     1.006
+     1.082,
+     1.003
     ],
-    "prob_over_2_5": 0.347,
+    "prob_over_2_5": 0.346,
     "prob_btts": 0.426,
     "marcadores": [
      [
       "1-1",
-      0.1421
+      0.1425
      ],
      [
       "0-0",
-      0.1313
+      0.132
      ],
      [
       "1-0",
-      0.127
+      0.1269
      ]
     ],
     "cuotas_justas": [
-     2.77,
-     3.18,
-     3.09
+     2.76,
+     3.17,
+     3.11
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.447,
-     "defensa": 0.189,
-     "neto": -0.257,
-     "peso": 49.7,
+     "ataque": -0.448,
+     "defensa": 0.19,
+     "neto": -0.258,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.054,
-     "defensa": -0.146,
-     "neto": -0.092,
+     "defensa": -0.147,
+     "neto": -0.093,
      "peso": 34.6,
      "fiable": true
     },
@@ -1612,14 +1612,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Levante UD es más fuerte de fondo (neto -0.09 vs -0.26): es más completo en general. Getafe CF juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.08 – 1.01; el modelo ve marcando más a Getafe CF. Y la forma reciente lo confirma: Levante UD llega mejor (0G-3E-2P vs 0G-1E-4P).",
+    "explicacion": "Levante UD es más fuerte de fondo (neto -0.09 vs -0.26): es más completo en general. Getafe CF juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.08 – 1.00; el modelo ve marcando más a Getafe CF. Y la forma reciente lo confirma: Levante UD llega mejor (0G-3E-2P vs 0G-1E-4P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.653,
-     "por_que": "Pocos goles esperados en total (1.08 + 1.01 = 2.09); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (65% al under).",
+     "prob": 0.654,
+     "por_que": "Pocos goles esperados en total (1.08 + 1.00 = 2.08); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (65% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.841
+      "prob": 0.842
      },
      "confianza": "alta"
     }
@@ -1634,50 +1634,50 @@
    "local": "Deportivo Alavés",
    "visitante": "Elche CF",
    "prediccion": {
-    "prob_1": 0.463,
-    "prob_X": 0.27,
-    "prob_2": 0.267,
+    "prob_1": 0.464,
+    "prob_X": 0.271,
+    "prob_2": 0.265,
     "goles_esperados": [
-     1.51,
-     1.088
+     1.511,
+     1.084
     ],
-    "prob_over_2_5": 0.481,
+    "prob_over_2_5": 0.48,
     "prob_btts": 0.523,
     "marcadores": [
      [
       "1-1",
-      0.1287
+      0.1292
      ],
      [
       "1-0",
-      0.1059
+      0.1058
      ],
      [
       "2-1",
-      0.0923
+      0.0924
      ]
     ],
     "cuotas_justas": [
      2.16,
-     3.7,
-     3.75
+     3.69,
+     3.77
     ],
     "resumen": "Gana Deportivo Alavés (ligero favorito, 46%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.003,
-     "defensa": 0.044,
+     "ataque": 0.002,
+     "defensa": 0.045,
      "neto": 0.047,
-     "peso": 49.6,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.013,
-     "defensa": -0.032,
-     "neto": -0.045,
-     "peso": 34.5,
+     "defensa": -0.031,
+     "neto": -0.044,
+     "peso": 34.4,
      "fiable": true
     },
     "forma_local": {
@@ -1726,10 +1726,10 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.05 vs -0.04). Deportivo Alavés juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.51 – 1.09; el modelo ve marcando más a Deportivo Alavés. En forma reciente pinta algo mejor Deportivo Alavés (2G-3E-0P vs 0G-2E-3P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.05 vs -0.04). Deportivo Alavés juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.51 – 1.08; el modelo ve marcando más a Deportivo Alavés. En forma reciente pinta algo mejor Deportivo Alavés (2G-3E-0P vs 0G-2E-3P en 5).",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.733,
+     "prob": 0.735,
      "por_que": "Doble oportunidad: cubre que Deportivo Alavés no pierda. El escenario que queda afuera (gane Elche CF) es el menos probable (27%), así que el mercado se cumple ~73% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -1769,7 +1769,7 @@
      ]
     ],
     "cuotas_justas": [
-     3.12,
+     3.11,
      3.4,
      2.6
     ],
@@ -1780,7 +1780,7 @@
     "fuerza_local": {
      "ataque": -0.525,
      "defensa": 0.035,
-     "neto": -0.49,
+     "neto": -0.489,
      "peso": 11.8,
      "fiable": true
     },
@@ -1788,7 +1788,7 @@
      "ataque": -0.041,
      "defensa": -0.104,
      "neto": -0.145,
-     "peso": 43.4,
+     "peso": 43.3,
      "fiable": true
     },
     "forma_local": {
@@ -1844,80 +1844,80 @@
    "local": "Atalanta BC",
    "visitante": "SSC Napoli",
    "prediccion": {
-    "prob_1": 0.38,
-    "prob_X": 0.264,
-    "prob_2": 0.356,
+    "prob_1": 0.388,
+    "prob_X": 0.265,
+    "prob_2": 0.347,
     "goles_esperados": [
-     1.303,
-     1.254
+     1.318,
+     1.231
     ],
-    "prob_over_2_5": 0.471,
-    "prob_btts": 0.519,
+    "prob_over_2_5": 0.469,
+    "prob_btts": 0.518,
     "marcadores": [
      [
       "1-1",
-      0.1253
+      0.1259
      ],
      [
       "1-0",
-      0.1025
+      0.1039
      ],
      [
       "0-1",
-      0.0986
+      0.0971
      ]
     ],
     "cuotas_justas": [
-     2.63,
-     3.79,
-     2.81
+     2.58,
+     3.78,
+     2.88
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.304,
-     "defensa": 0.093,
-     "neto": 0.398,
-     "peso": 48.0,
+     "ataque": 0.318,
+     "defensa": 0.108,
+     "neto": 0.426,
+     "peso": 48.9,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.172,
-     "defensa": 0.327,
-     "neto": 0.498,
-     "peso": 47.9,
+     "ataque": 0.167,
+     "defensa": 0.329,
+     "neto": 0.497,
+     "peso": 48.8,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 2,
+     "g": 3,
      "e": 2,
-     "p": 1,
-     "gf": 9,
-     "gc": 10,
+     "p": 0,
+     "gf": 12,
+     "gc": 7,
      "racha": [
-      "P",
       "G",
       "E",
       "G",
-      "E"
+      "E",
+      "G"
      ]
     },
     "forma_visitante": {
      "pj": 5,
      "g": 1,
-     "e": 2,
-     "p": 2,
-     "gf": 2,
-     "gc": 4,
+     "e": 3,
+     "p": 1,
+     "gf": 3,
+     "gc": 3,
      "racha": [
-      "P",
       "E",
       "G",
       "E",
-      "P"
+      "P",
+      "E"
      ]
     },
     "cara_a_cara": [
@@ -1957,11 +1957,11 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.40 vs +0.50). Atalanta BC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.30 – 1.25; el modelo ve marcando más a Atalanta BC. En forma reciente pinta algo mejor Atalanta BC (2G-2E-1P vs 1G-2E-2P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.43 vs +0.50). Atalanta BC juega en casa (~+15% de ventaja, ya contada). Goles esperados: 1.32 – 1.23; el modelo ve marcando más a Atalanta BC. En forma reciente pinta algo mejor Atalanta BC (3G-2E-0P vs 1G-3E-1P en 5).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.62,
-     "por_que": "Doble oportunidad: cubre que Atalanta BC no gane. El escenario que queda afuera (gane Atalanta BC) es el menos probable (38%), así que el mercado se cumple ~62% de las veces.",
+     "prob": 0.612,
+     "por_que": "Doble oportunidad: cubre que Atalanta BC no gane. El escenario que queda afuera (gane Atalanta BC) es el menos probable (39%), así que el mercado se cumple ~61% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -1976,50 +1976,50 @@
    "local": "RC Deportivo La Coruña",
    "visitante": "Real Madrid CF",
    "prediccion": {
-    "prob_1": 0.152,
-    "prob_X": 0.218,
-    "prob_2": 0.63,
+    "prob_1": 0.145,
+    "prob_X": 0.214,
+    "prob_2": 0.641,
     "goles_esperados": [
-     0.882,
-     2.007
+     0.871,
+     2.048
     ],
-    "prob_over_2_5": 0.551,
+    "prob_over_2_5": 0.558,
     "prob_btts": 0.512,
     "marcadores": [
      [
       "0-2",
-      0.112
+      0.1132
      ],
      [
       "0-1",
-      0.1064
+      0.1051
      ],
      [
       "1-1",
-      0.1037
+      0.1017
      ]
     ],
     "cuotas_justas": [
-     6.59,
-     4.59,
-     1.59
+     6.9,
+     4.68,
+     1.56
     ],
-    "resumen": "Gana Real Madrid CF (claro favorito, 63%).",
+    "resumen": "Gana Real Madrid CF (claro favorito, 64%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.046,
-     "defensa": -0.022,
-     "neto": -0.067,
-     "peso": 14.3,
+     "ataque": -0.047,
+     "defensa": -0.023,
+     "neto": -0.07,
+     "peso": 14.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.533,
-     "defensa": 0.458,
-     "neto": 0.991,
-     "peso": 49.6,
+     "ataque": 0.555,
+     "defensa": 0.471,
+     "neto": 1.026,
+     "peso": 50.5,
      "fiable": true
     },
     "forma_local": {
@@ -2042,25 +2042,25 @@
      "g": 3,
      "e": 1,
      "p": 1,
-     "gf": 11,
+     "gf": 13,
      "gc": 4,
      "racha": [
       "G",
-      "G",
       "P",
       "G",
-      "E"
+      "E",
+      "G"
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Real Madrid CF es más fuerte de fondo (neto +0.99 vs -0.07): ataca ~70% más que el promedio, encaja ~37% menos. RC Deportivo La Coruña juega en casa (~+27% de ventaja, ya contada). Goles esperados: 0.88 – 2.01; el modelo ve marcando más a Real Madrid CF. Y la forma reciente lo confirma: Real Madrid CF llega mejor (3G-1E-1P vs 1G-2E-2P).",
+    "explicacion": "Real Madrid CF es más fuerte de fondo (neto +1.03 vs -0.07): ataca ~74% más que el promedio, encaja ~38% menos. RC Deportivo La Coruña juega en casa (~+27% de ventaja, ya contada). Goles esperados: 0.87 – 2.05; el modelo ve marcando más a Real Madrid CF. Y la forma reciente lo confirma: Real Madrid CF llega mejor (3G-1E-1P vs 1G-2E-2P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.848,
-     "por_que": "Doble oportunidad: cubre que RC Deportivo La Coruña no gane. El escenario que queda afuera (gane RC Deportivo La Coruña) es el menos probable (15%), así que el mercado se cumple ~85% de las veces.",
+     "prob": 0.855,
+     "por_que": "Doble oportunidad: cubre que RC Deportivo La Coruña no gane. El escenario que queda afuera (gane RC Deportivo La Coruña) es el menos probable (14%), así que el mercado se cumple ~86% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.789
+      "prob": 0.794
      },
      "confianza": "alta"
     }

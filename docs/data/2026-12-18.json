@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-18",
- "actualizado": "2026-12-13T20:41:35+00:00",
+ "actualizado": "2026-12-15T00:00:49+00:00",
  "partidos": [
   {
    "id": 558482,
@@ -11,50 +11,50 @@
    "local": "Frosinone Calcio",
    "visitante": "SS Lazio",
    "prediccion": {
-    "prob_1": 0.366,
+    "prob_1": 0.365,
     "prob_X": 0.217,
-    "prob_2": 0.417,
+    "prob_2": 0.418,
     "goles_esperados": [
-     1.739,
-     1.867
+     1.738,
+     1.87
     ],
     "prob_over_2_5": 0.699,
-    "prob_btts": 0.696,
+    "prob_btts": 0.697,
     "marcadores": [
      [
       "1-1",
-      0.0872
+      0.0875
      ],
      [
       "1-2",
-      0.0823
+      0.0824
      ],
      [
       "2-1",
-      0.0767
+      0.0766
      ]
     ],
     "cuotas_justas": [
-     2.73,
-     4.61,
-     2.4
+     2.74,
+     4.6,
+     2.39
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.475,
-     "defensa": -0.256,
-     "neto": 0.219,
-     "peso": 18.6,
+     "ataque": 0.474,
+     "defensa": -0.257,
+     "neto": 0.217,
+     "peso": 18.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.221,
+     "ataque": 0.22,
      "defensa": 0.209,
      "neto": 0.429,
-     "peso": 48.9,
+     "peso": 48.8,
      "fiable": true
     },
     "forma_local": {
@@ -110,7 +110,7 @@
      "por_que": "Bastantes goles esperados (1.74 + 1.87 = 3.61); al menos una defensa floja. Probabilidad al over: 70%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.874
+      "prob": 0.875
      },
      "confianza": "alta"
     }
@@ -126,7 +126,7 @@
    "visitante": "SV Werder Bremen",
    "prediccion": {
     "prob_1": 0.837,
-    "prob_X": 0.104,
+    "prob_X": 0.105,
     "prob_2": 0.058,
     "goles_esperados": [
      3.415,
@@ -150,7 +150,7 @@
     ],
     "cuotas_justas": [
      1.19,
-     9.57,
+     9.56,
      17.17
     ],
     "resumen": "Gana FC Bayern München (claro favorito, 84%). se esperan goles (+2.5).",
@@ -161,7 +161,7 @@
      "ataque": 0.682,
      "defensa": 0.37,
      "neto": 1.052,
-     "peso": 43.4,
+     "peso": 43.3,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -261,11 +261,11 @@
    "visitante": "FC Internazionale Milano",
    "prediccion": {
     "prob_1": 0.095,
-    "prob_X": 0.155,
+    "prob_X": 0.156,
     "prob_2": 0.749,
     "goles_esperados": [
      0.758,
-     2.467
+     2.468
     ],
     "prob_over_2_5": 0.625,
     "prob_btts": 0.486,
@@ -280,12 +280,12 @@
      ],
      [
       "0-1",
-      0.0989
+      0.0986
      ]
     ],
     "cuotas_justas": [
-     10.49,
-     6.44,
+     10.54,
+     6.42,
      1.33
     ],
     "resumen": "Gana FC Internazionale Milano (claro favorito, 75%). se esperan goles (+2.5).",
@@ -293,17 +293,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.383,
+     "ataque": -0.384,
      "defensa": -0.082,
-     "neto": -0.465,
-     "peso": 48.9,
+     "neto": -0.466,
+     "peso": 48.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.673,
-     "defensa": 0.181,
+     "ataque": 0.672,
+     "defensa": 0.182,
      "neto": 0.854,
-     "peso": 49.0,
+     "peso": 48.9,
      "fiable": true
     },
     "forma_local": {
