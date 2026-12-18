@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "actualizado": "2026-12-18T11:50:10+00:00",
+ "actualizado": "2026-12-18T18:34:14+00:00",
  "partidos": [
   {
    "id": 560702,
@@ -47,7 +47,7 @@
      "ataque": 0.224,
      "defensa": 0.047,
      "neto": 0.271,
-     "peso": 48.3,
+     "peso": 48.2,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -235,7 +235,7 @@
     "prob_2": 0.413,
     "goles_esperados": [
      1.106,
-     1.359
+     1.358
     ],
     "prob_over_2_5": 0.447,
     "prob_btts": 0.51,
@@ -540,7 +540,7 @@
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.228,
+     "ataque": 0.227,
      "defensa": 0.152,
      "neto": 0.379,
      "peso": 48.3,
@@ -592,7 +592,7 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "Brentford FC es más fuerte de fondo (neto +0.38 vs -0.52): ataca ~26% más que el promedio, encaja ~14% menos. Ipswich Town FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.08 – 2.21; el modelo ve marcando más a Brentford FC. Y la forma reciente lo confirma: Brentford FC llega mejor (3G-2E-0P vs 0G-1E-4P).",
+    "explicacion": "Brentford FC es más fuerte de fondo (neto +0.38 vs -0.52): ataca ~25% más que el promedio, encaja ~14% menos. Ipswich Town FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.08 – 2.21; el modelo ve marcando más a Brentford FC. Y la forma reciente lo confirma: Brentford FC llega mejor (3G-2E-0P vs 0G-1E-4P).",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.834,
@@ -614,7 +614,7 @@
    "local": "Hull City AFC",
    "visitante": "Liverpool FC",
    "prediccion": {
-    "prob_1": 0.383,
+    "prob_1": 0.382,
     "prob_X": 0.3,
     "prob_2": 0.318,
     "goles_esperados": [
@@ -640,14 +640,14 @@
     "cuotas_justas": [
      2.61,
      3.34,
-     3.15
+     3.14
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.038,
+     "ataque": 0.037,
      "defensa": 0.388,
      "neto": 0.425,
      "peso": 13.5,
@@ -698,7 +698,7 @@
      "por_que": "Pocos goles esperados en total (1.28 + 1.15 = 2.42); la defensa de Hull City AFC aprieta. El modelo ve el partido cerrado (56% al under).",
      "alternativa": {
       "mercado": "X2",
-      "prob": 0.617
+      "prob": 0.618
      },
      "confianza": "alta"
     }

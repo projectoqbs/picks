@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-21",
- "actualizado": "2026-12-18T11:50:10+00:00",
+ "actualizado": "2026-12-18T18:34:14+00:00",
  "partidos": [
   {
    "id": 560701,
@@ -11,12 +11,12 @@
    "local": "Chelsea FC",
    "visitante": "Aston Villa FC",
    "prediccion": {
-    "prob_1": 0.449,
+    "prob_1": 0.448,
     "prob_X": 0.239,
     "prob_2": 0.312,
     "goles_esperados": [
      1.897,
-     1.566
+     1.565
     ],
     "prob_over_2_5": 0.672,
     "prob_btts": 0.681,
@@ -54,7 +54,7 @@
      "ataque": 0.224,
      "defensa": 0.047,
      "neto": 0.271,
-     "peso": 48.3,
+     "peso": 48.2,
      "fiable": true
     },
     "forma_local": {
@@ -124,11 +124,11 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.28 vs +0.27). Chelsea FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.90 – 1.57; el modelo ve marcando más a Chelsea FC. En forma reciente pinta algo mejor Aston Villa FC (2G-1E-2P vs 2G-3E-0P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.28 vs +0.27). Chelsea FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.90 – 1.56; el modelo ve marcando más a Chelsea FC. En forma reciente pinta algo mejor Aston Villa FC (2G-1E-2P vs 2G-3E-0P en 5).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
      "prob": 0.681,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.90 y 1.57. Probabilidad: 68%.",
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.90 y 1.56. Probabilidad: 68%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
       "prob": 0.869
