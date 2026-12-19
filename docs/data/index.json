@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T11:17:50+00:00",
+ "actualizado": "2026-12-19T18:01:04+00:00",
  "dias": [
   "2026-12-19",
   "2026-12-20",
@@ -36,11 +36,6 @@
  ],
  "tablas": [
   {
-   "codigo": "PL",
-   "nombre": "Premier League",
-   "archivo": "tabla_PL.json"
-  },
-  {
    "codigo": "PD",
    "nombre": "La Liga",
    "archivo": "tabla_PD.json"
@@ -54,7 +49,12 @@
    "codigo": "BL1",
    "nombre": "Bundesliga",
    "archivo": "tabla_BL1.json"
+  },
+  {
+   "codigo": "PL",
+   "nombre": "Premier League",
+   "archivo": "tabla_PL.json"
   }
  ],
- "total_partidos": 49
+ "total_partidos": 45
 }
