@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-29",
- "actualizado": "2026-12-20T11:27:11+00:00",
+ "actualizado": "2026-12-20T18:05:56+00:00",
  "partidos": [
   {
    "id": 560716,
@@ -13,13 +13,13 @@
    "prediccion": {
     "prob_1": 0.417,
     "prob_X": 0.322,
-    "prob_2": 0.262,
+    "prob_2": 0.261,
     "goles_esperados": [
-     1.202,
-     0.898
+     1.2,
+     0.895
     ],
-    "prob_over_2_5": 0.35,
-    "prob_btts": 0.428,
+    "prob_over_2_5": 0.349,
+    "prob_btts": 0.426,
     "marcadores": [
      [
       "1-1",
@@ -27,32 +27,32 @@
      ],
      [
       "0-0",
-      0.1358
+      0.1365
      ],
      [
       "1-0",
-      0.1338
+      0.1344
      ]
     ],
     "cuotas_justas": [
      2.4,
      3.11,
-     3.82
+     3.83
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.039,
-     "defensa": 0.361,
-     "neto": 0.401,
+     "ataque": 0.037,
+     "defensa": 0.363,
+     "neto": 0.4,
      "peso": 14.4,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.022,
-     "defensa": 0.265,
+     "ataque": 0.02,
+     "defensa": 0.267,
      "neto": 0.287,
      "peso": 34.2,
      "fiable": true
@@ -88,14 +88,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "En fuerza de temporada están parejos (neto +0.40 vs +0.29). Hull City AFC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.20 – 0.90; el modelo ve marcando más a Hull City AFC. También parejos en forma (3G-1E-1P vs 3G-1E-1P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto +0.40 vs +0.29). Hull City AFC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.20 – 0.90; el modelo ve marcando más a Hull City AFC. También parejos en forma (3G-1E-1P vs 3G-1E-1P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.65,
-     "por_que": "Pocos goles esperados en total (1.20 + 0.90 = 2.10); la defensa de Hull City AFC aprieta. El modelo ve el partido cerrado (65% al under).",
+     "prob": 0.651,
+     "por_que": "Pocos goles esperados en total (1.20 + 0.90 = 2.09); la defensa de Hull City AFC aprieta. El modelo ve el partido cerrado (65% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.839
+      "prob": 0.84
      },
      "confianza": "alta"
     }
@@ -110,50 +110,50 @@
    "local": "Tottenham Hotspur FC",
    "visitante": "Brighton & Hove Albion FC",
    "prediccion": {
-    "prob_1": 0.302,
-    "prob_X": 0.283,
-    "prob_2": 0.415,
+    "prob_1": 0.294,
+    "prob_X": 0.282,
+    "prob_2": 0.424,
     "goles_esperados": [
-     1.206,
-     1.451
+     1.189,
+     1.471
     ],
     "prob_over_2_5": 0.496,
-    "prob_btts": 0.549,
+    "prob_btts": 0.548,
     "marcadores": [
      [
       "1-1",
-      0.1352
+      0.1347
      ],
      [
       "0-1",
-      0.0895
+      0.0905
      ],
      [
       "1-2",
-      0.0891
+      0.09
      ]
     ],
     "cuotas_justas": [
-     3.31,
-     3.53,
-     2.41
+     3.4,
+     3.54,
+     2.36
     ],
-    "resumen": "Partido parejo.",
+    "resumen": "Gana Brighton & Hove Albion FC (ligero favorito, 42%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.005,
-     "defensa": 0.033,
+     "ataque": 0.004,
+     "defensa": 0.035,
      "neto": 0.038,
-     "peso": 49.2,
+     "peso": 49.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.173,
-     "defensa": 0.227,
-     "neto": 0.4,
-     "peso": 48.1,
+     "ataque": 0.189,
+     "defensa": 0.242,
+     "neto": 0.431,
+     "peso": 49.1,
      "fiable": true
     },
     "forma_local": {
@@ -173,16 +173,16 @@
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 1,
+     "g": 2,
      "e": 2,
-     "p": 2,
-     "gf": 2,
-     "gc": 4,
+     "p": 1,
+     "gf": 6,
+     "gc": 2,
      "racha": [
       "P",
-      "P",
       "E",
       "E",
+      "G",
       "G"
      ]
     },
@@ -223,11 +223,11 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.40 vs +0.04): ataca ~19% más que el promedio, encaja ~20% menos. Tottenham Hotspur FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.21 – 1.45; el modelo ve marcando más a Brighton & Hove Albion FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.43 vs +0.04): ataca ~21% más que el promedio, encaja ~21% menos. Tottenham Hotspur FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.19 – 1.47; el modelo ve marcando más a Brighton & Hove Albion FC. Y la forma reciente lo confirma: Brighton & Hove Albion FC llega mejor (2G-2E-1P vs 1G-2E-2P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.698,
-     "por_que": "Doble oportunidad: cubre que Tottenham Hotspur FC no gane. El escenario que queda afuera (gane Tottenham Hotspur FC) es el menos probable (30%), así que el mercado se cumple ~70% de las veces.",
+     "prob": 0.706,
+     "por_que": "Doble oportunidad: cubre que Tottenham Hotspur FC no gane. El escenario que queda afuera (gane Tottenham Hotspur FC) es el menos probable (29%), así que el mercado se cumple ~71% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -242,48 +242,48 @@
    "local": "Everton FC",
    "visitante": "Manchester City FC",
    "prediccion": {
-    "prob_1": 0.214,
-    "prob_X": 0.269,
-    "prob_2": 0.517,
+    "prob_1": 0.212,
+    "prob_X": 0.268,
+    "prob_2": 0.519,
     "goles_esperados": [
      0.983,
-     1.644
+     1.655
     ],
-    "prob_over_2_5": 0.488,
-    "prob_btts": 0.517,
+    "prob_over_2_5": 0.491,
+    "prob_btts": 0.518,
     "marcadores": [
      [
       "1-1",
-      0.1286
+      0.1281
      ],
      [
       "0-1",
-      0.1071
+      0.1066
      ],
      [
       "0-2",
-      0.0977
+      0.098
      ]
     ],
     "cuotas_justas": [
-     4.67,
-     3.71,
-     1.94
+     4.71,
+     3.73,
+     1.92
     ],
     "resumen": "Gana Manchester City FC (ligero favorito, 52%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.119,
-     "defensa": 0.144,
-     "neto": 0.025,
-     "peso": 48.2,
+     "ataque": -0.12,
+     "defensa": 0.136,
+     "neto": 0.016,
+     "peso": 49.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.41,
-     "defensa": 0.307,
+     "ataque": 0.408,
+     "defensa": 0.309,
      "neto": 0.717,
      "peso": 49.2,
      "fiable": true
@@ -293,13 +293,13 @@
      "g": 0,
      "e": 2,
      "p": 3,
-     "gf": 5,
-     "gc": 11,
+     "gf": 6,
+     "gc": 9,
      "racha": [
-      "P",
       "E",
       "P",
       "E",
+      "P",
       "P"
      ]
     },
@@ -355,10 +355,10 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.72 vs +0.03): ataca ~51% más que el promedio, encaja ~26% menos. Everton FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 0.98 – 1.64; el modelo ve marcando más a Manchester City FC. Y la forma reciente lo confirma: Manchester City FC llega mejor (2G-3E-0P vs 0G-2E-3P).",
+    "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.72 vs +0.02): ataca ~50% más que el promedio, encaja ~27% menos. Everton FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 0.98 – 1.66; el modelo ve marcando más a Manchester City FC. Y la forma reciente lo confirma: Manchester City FC llega mejor (2G-3E-0P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.786,
+     "prob": 0.788,
      "por_que": "Doble oportunidad: cubre que Everton FC no gane. El escenario que queda afuera (gane Everton FC) es el menos probable (21%), así que el mercado se cumple ~79% de las veces.",
      "alternativa": null,
      "confianza": "alta"

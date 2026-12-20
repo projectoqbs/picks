@@ -1,102 +1,12 @@
 {
- "actualizado": "2026-12-20T11:27:09+00:00",
+ "actualizado": "2026-12-20T18:05:54+00:00",
  "fixtures": [
-  {
-   "id": 558484,
-   "competicion_codigo": "SA",
-   "competicion": "Serie A",
-   "fecha_utc": "2026-12-20T11:30:00Z",
-   "estado": "TIMED",
-   "jornada": 16,
-   "local": "ACF Fiorentina",
-   "visitante": "Bologna FC 1909"
-  },
-  {
-   "id": 564795,
-   "competicion_codigo": "PD",
-   "competicion": "La Liga",
-   "fecha_utc": "2026-12-20T13:00:00Z",
-   "estado": "TIMED",
-   "jornada": 17,
-   "local": "Rayo Vallecano de Madrid",
-   "visitante": "Málaga CF"
-  },
-  {
-   "id": 560693,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-20T14:00:00Z",
-   "estado": "TIMED",
-   "jornada": 16,
-   "local": "Brighton & Hove Albion FC",
-   "visitante": "Ipswich Town FC"
-  },
-  {
-   "id": 560694,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-20T14:00:00Z",
-   "estado": "TIMED",
-   "jornada": 16,
-   "local": "Nottingham Forest FC",
-   "visitante": "Everton FC"
-  },
-  {
-   "id": 560697,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-20T14:00:00Z",
-   "estado": "TIMED",
-   "jornada": 16,
-   "local": "Sunderland AFC",
-   "visitante": "Crystal Palace FC"
-  },
-  {
-   "id": 558487,
-   "competicion_codigo": "SA",
-   "competicion": "Serie A",
-   "fecha_utc": "2026-12-20T14:00:00Z",
-   "estado": "TIMED",
-   "jornada": 16,
-   "local": "Torino FC",
-   "visitante": "Cagliari Calcio"
-  },
-  {
-   "id": 558488,
-   "competicion_codigo": "SA",
-   "competicion": "Serie A",
-   "fecha_utc": "2026-12-20T14:00:00Z",
-   "estado": "TIMED",
-   "jornada": 16,
-   "local": "Venezia FC",
-   "visitante": "AC Monza"
-  },
-  {
-   "id": 565897,
-   "competicion_codigo": "BL1",
-   "competicion": "Bundesliga",
-   "fecha_utc": "2026-12-20T14:30:00Z",
-   "estado": "TIMED",
-   "jornada": 14,
-   "local": "SC Freiburg",
-   "visitante": "VfB Stuttgart"
-  },
-  {
-   "id": 564794,
-   "competicion_codigo": "PD",
-   "competicion": "La Liga",
-   "fecha_utc": "2026-12-20T15:15:00Z",
-   "estado": "TIMED",
-   "jornada": 17,
-   "local": "RC Celta de Vigo",
-   "visitante": "Club Atlético de Madrid"
-  },
   {
    "id": 560699,
    "competicion_codigo": "PL",
    "competicion": "Premier League",
    "fecha_utc": "2026-12-20T16:30:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 16,
    "local": "Arsenal FC",
    "visitante": "Manchester United FC"
@@ -106,7 +16,7 @@
    "competicion_codigo": "BL1",
    "competicion": "Bundesliga",
    "fecha_utc": "2026-12-20T16:30:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 14,
    "local": "1. FC Union Berlin",
    "visitante": "TSG 1899 Hoffenheim"
@@ -116,7 +26,7 @@
    "competicion_codigo": "SA",
    "competicion": "Serie A",
    "fecha_utc": "2026-12-20T17:00:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 16,
    "local": "Genoa CFC",
    "visitante": "Udinese Calcio"
@@ -126,7 +36,7 @@
    "competicion_codigo": "PD",
    "competicion": "La Liga",
    "fecha_utc": "2026-12-20T17:30:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 17,
    "local": "Getafe CF",
    "visitante": "Levante UD"
@@ -136,7 +46,7 @@
    "competicion_codigo": "PD",
    "competicion": "La Liga",
    "fecha_utc": "2026-12-20T17:30:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 17,
    "local": "Deportivo Alavés",
    "visitante": "Elche CF"
