@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "actualizado": "2026-12-19T18:01:04+00:00",
+ "actualizado": "2026-12-20T11:27:11+00:00",
  "partidos": [
   {
    "id": 558484,
@@ -11,50 +11,50 @@
    "local": "ACF Fiorentina",
    "visitante": "Bologna FC 1909",
    "prediccion": {
-    "prob_1": 0.342,
-    "prob_X": 0.263,
-    "prob_2": 0.395,
+    "prob_1": 0.34,
+    "prob_X": 0.264,
+    "prob_2": 0.396,
     "goles_esperados": [
-     1.232,
-     1.346
+     1.23,
+     1.349
     ],
     "prob_over_2_5": 0.476,
-    "prob_btts": 0.523,
+    "prob_btts": 0.524,
     "marcadores": [
      [
       "1-1",
-      0.125
+      0.1255
      ],
      [
       "0-1",
-      0.1031
+      0.1027
      ],
      [
       "1-0",
-      0.0944
+      0.0936
      ]
     ],
     "cuotas_justas": [
-     2.93,
-     3.8,
-     2.53
+     2.94,
+     3.79,
+     2.52
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.071,
+     "ataque": 0.07,
      "defensa": -0.046,
      "neto": 0.025,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.093,
      "defensa": 0.153,
-     "neto": 0.247,
-     "peso": 48.5,
+     "neto": 0.246,
+     "peso": 48.4,
      "fiable": true
     },
     "forma_local": {
@@ -127,7 +127,7 @@
     "explicacion": "Bologna FC 1909 es más fuerte de fondo (neto +0.25 vs +0.03): encaja ~14% menos. ACF Fiorentina juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.23 – 1.35; el modelo ve marcando más a Bologna FC 1909. Y la forma reciente lo confirma: Bologna FC 1909 llega mejor (2G-2E-1P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.658,
+     "prob": 0.66,
      "por_que": "Doble oportunidad: cubre que ACF Fiorentina no gane. El escenario que queda afuera (gane ACF Fiorentina) es el menos probable (34%), así que el mercado se cumple ~66% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -143,33 +143,33 @@
    "local": "Rayo Vallecano de Madrid",
    "visitante": "Málaga CF",
    "prediccion": {
-    "prob_1": 0.662,
+    "prob_1": 0.661,
     "prob_X": 0.213,
     "prob_2": 0.126,
     "goles_esperados": [
-     2.01,
-     0.757
+     2.009,
+     0.759
     ],
     "prob_over_2_5": 0.523,
-    "prob_btts": 0.465,
+    "prob_btts": 0.466,
     "marcadores": [
      [
       "2-0",
-      0.127
+      0.1267
      ],
      [
       "1-0",
-      0.1209
+      0.1207
      ],
      [
       "1-1",
-      0.1011
+      0.1012
      ]
     ],
     "cuotas_justas": [
      1.51,
      4.7,
-     7.95
+     7.93
     ],
     "resumen": "Gana Rayo Vallecano de Madrid (claro favorito, 66%).",
     "confianza": "alta"
@@ -177,15 +177,15 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.142,
-     "defensa": 0.085,
+     "defensa": 0.084,
      "neto": -0.057,
      "peso": 49.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.331,
+     "ataque": -0.33,
      "defensa": -0.461,
-     "neto": -0.792,
+     "neto": -0.791,
      "peso": 14.1,
      "fiable": true
     },
@@ -242,50 +242,50 @@
    "local": "Torino FC",
    "visitante": "Cagliari Calcio",
    "prediccion": {
-    "prob_1": 0.447,
-    "prob_X": 0.271,
-    "prob_2": 0.282,
+    "prob_1": 0.445,
+    "prob_X": 0.273,
+    "prob_2": 0.283,
     "goles_esperados": [
-     1.358,
-     1.017
+     1.354,
+     1.02
     ],
     "prob_over_2_5": 0.424,
-    "prob_btts": 0.473,
+    "prob_btts": 0.474,
     "marcadores": [
      [
       "1-1",
-      0.1275
+      0.1282
      ],
      [
       "1-0",
-      0.1273
+      0.1264
      ],
      [
       "0-1",
-      0.0955
+      0.0953
      ]
     ],
     "cuotas_justas": [
-     2.24,
-     3.68,
-     3.55
+     2.25,
+     3.67,
+     3.54
     ],
-    "resumen": "Gana Torino FC (ligero favorito, 45%).",
+    "resumen": "Gana Torino FC (ligero favorito, 44%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
      "ataque": -0.021,
-     "defensa": -0.062,
-     "neto": -0.083,
-     "peso": 48.4,
+     "defensa": -0.063,
+     "neto": -0.084,
+     "peso": 48.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.204,
      "defensa": -0.036,
-     "neto": -0.239,
-     "peso": 48.4,
+     "neto": -0.24,
+     "peso": 48.3,
      "fiable": true
     },
     "forma_local": {
@@ -355,11 +355,11 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "Torino FC es más fuerte de fondo (neto -0.08 vs -0.24): es más completo en general. Torino FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.36 – 1.02; el modelo ve marcando más a Torino FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "Torino FC es más fuerte de fondo (neto -0.08 vs -0.24): es más completo en general. Torino FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.35 – 1.02; el modelo ve marcando más a Torino FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
      "prob": 0.576,
-     "por_que": "Pocos goles esperados en total (1.36 + 1.02 = 2.38). El modelo ve el partido cerrado (58% al under).",
+     "por_que": "Pocos goles esperados en total (1.35 + 1.02 = 2.37). El modelo ve el partido cerrado (58% al under).",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -374,32 +374,32 @@
    "local": "Venezia FC",
    "visitante": "AC Monza",
    "prediccion": {
-    "prob_1": 0.324,
-    "prob_X": 0.271,
+    "prob_1": 0.323,
+    "prob_X": 0.272,
     "prob_2": 0.405,
     "goles_esperados": [
-     1.135,
-     1.302
+     1.134,
+     1.305
     ],
     "prob_over_2_5": 0.44,
-    "prob_btts": 0.493,
+    "prob_btts": 0.494,
     "marcadores": [
      [
       "1-1",
-      0.1282
+      0.1287
      ],
      [
       "0-1",
-      0.1148
+      0.1143
      ],
      [
       "1-0",
-      0.1001
+      0.0994
      ]
     ],
     "cuotas_justas": [
-     3.09,
-     3.69,
+     3.1,
+     3.68,
      2.47
     ],
     "resumen": "Partido parejo.",
@@ -407,17 +407,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.414,
-     "defensa": -0.097,
-     "neto": -0.511,
-     "peso": 23.4,
+     "ataque": -0.412,
+     "defensa": -0.096,
+     "neto": -0.509,
+     "peso": 23.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.009,
      "defensa": -0.249,
      "neto": -0.24,
-     "peso": 28.4,
+     "peso": 28.3,
      "fiable": true
     },
     "forma_local": {
@@ -466,10 +466,10 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "AC Monza es más fuerte de fondo (neto -0.24 vs -0.51): es más completo en general. Venezia FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.14 – 1.30; el modelo ve marcando más a AC Monza. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "explicacion": "AC Monza es más fuerte de fondo (neto -0.24 vs -0.51): es más completo en general. Venezia FC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.13 – 1.30; el modelo ve marcando más a AC Monza. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.676,
+     "prob": 0.677,
      "por_que": "Doble oportunidad: cubre que Venezia FC no gane. El escenario que queda afuera (gane Venezia FC) es el menos probable (32%), así que el mercado se cumple ~68% de las veces.",
      "alternativa": {
       "mercado": "Menos de 2.5 goles",
@@ -488,7 +488,7 @@
    "local": "Brighton & Hove Albion FC",
    "visitante": "Ipswich Town FC",
    "prediccion": {
-    "prob_1": 0.728,
+    "prob_1": 0.729,
     "prob_X": 0.174,
     "prob_2": 0.097,
     "goles_esperados": [
@@ -514,7 +514,7 @@
     "cuotas_justas": [
      1.37,
      5.74,
-     10.27
+     10.28
     ],
     "resumen": "Gana Brighton & Hove Albion FC (claro favorito, 73%). se esperan goles (+2.5).",
     "confianza": "alta"
@@ -524,7 +524,7 @@
      "ataque": 0.173,
      "defensa": 0.227,
      "neto": 0.4,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -583,7 +583,7 @@
     "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.40 vs -0.52): ataca ~19% más que el promedio, encaja ~20% menos. Brighton & Hove Albion FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 2.50 – 0.84; el modelo ve marcando más a Brighton & Hove Albion FC. Y la forma reciente lo confirma: Brighton & Hove Albion FC llega mejor (1G-2E-2P vs 0G-1E-4P).",
     "recomendacion": {
      "mercado": "1",
-     "prob": 0.728,
+     "prob": 0.729,
      "por_que": "Brighton & Hove Albion FC es favorito en casa: marca más (2.50 vs 0.84) y es más fuerte de fondo (neto +0.40 vs -0.52). Probabilidad: 73%.",
      "alternativa": {
       "mercado": "1X",
@@ -606,8 +606,8 @@
     "prob_X": 0.309,
     "prob_2": 0.279,
     "goles_esperados": [
-     1.267,
-     1.0
+     1.268,
+     0.999
     ],
     "prob_over_2_5": 0.395,
     "prob_btts": 0.467,
@@ -638,7 +638,7 @@
      "ataque": -0.027,
      "defensa": 0.113,
      "neto": 0.086,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -750,7 +750,7 @@
      ],
      [
       "1-0",
-      0.1038
+      0.1039
      ],
      [
       "0-0",
@@ -758,7 +758,7 @@
      ]
     ],
     "cuotas_justas": [
-     2.48,
+     2.47,
      3.35,
      3.36
     ],
@@ -767,17 +767,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.232,
+     "ataque": -0.231,
      "defensa": 0.114,
      "neto": -0.117,
-     "peso": 33.3,
+     "peso": 33.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.02,
      "defensa": -0.104,
      "neto": -0.124,
-     "peso": 48.3,
+     "peso": 48.2,
      "fiable": true
     },
     "forma_local": {
@@ -848,50 +848,50 @@
    "local": "SC Freiburg",
    "visitante": "VfB Stuttgart",
    "prediccion": {
-    "prob_1": 0.407,
+    "prob_1": 0.408,
     "prob_X": 0.245,
-    "prob_2": 0.348,
+    "prob_2": 0.347,
     "goles_esperados": [
-     1.699,
-     1.56
+     1.703,
+     1.557
     ],
     "prob_over_2_5": 0.632,
     "prob_btts": 0.652,
     "marcadores": [
      [
       "1-1",
-      0.1088
+      0.1086
      ],
      [
       "2-1",
-      0.0865
+      0.0867
      ],
      [
       "1-2",
-      0.0794
+      0.0792
      ]
     ],
     "cuotas_justas": [
-     2.46,
+     2.45,
      4.08,
-     2.87
+     2.88
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.087,
-     "defensa": 0.12,
-     "neto": 0.206,
-     "peso": 43.0,
+     "ataque": 0.088,
+     "defensa": 0.119,
+     "neto": 0.207,
+     "peso": 42.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.262,
-     "defensa": 0.093,
-     "neto": 0.355,
-     "peso": 43.0,
+     "defensa": 0.092,
+     "neto": 0.354,
+     "peso": 42.9,
      "fiable": true
     },
     "forma_local": {
@@ -961,7 +961,7 @@
       "goles_visitante": 3
      }
     ],
-    "explicacion": "VfB Stuttgart es más fuerte de fondo (neto +0.35 vs +0.21): ataca ~30% más que el promedio. SC Freiburg juega en casa (~+26% de ventaja, ya contada). Goles esperados: 1.70 – 1.56; el modelo ve marcando más a SC Freiburg. Pero ojo: en forma reciente SC Freiburg llega mejor que VfB Stuttgart, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "VfB Stuttgart es más fuerte de fondo (neto +0.35 vs +0.21): ataca ~30% más que el promedio. SC Freiburg juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.70 – 1.56; el modelo ve marcando más a SC Freiburg. Pero ojo: en forma reciente SC Freiburg llega mejor que VfB Stuttgart, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
      "prob": 0.652,
@@ -985,45 +985,45 @@
    "prediccion": {
     "prob_1": 0.288,
     "prob_X": 0.267,
-    "prob_2": 0.445,
+    "prob_2": 0.446,
     "goles_esperados": [
      1.185,
-     1.527
+     1.53
     ],
-    "prob_over_2_5": 0.509,
-    "prob_btts": 0.55,
+    "prob_over_2_5": 0.51,
+    "prob_btts": 0.551,
     "marcadores": [
      [
       "1-1",
-      0.127
+      0.1269
      ],
      [
       "0-1",
-      0.0945
+      0.0944
      ],
      [
       "1-2",
-      0.0917
+      0.0918
      ]
     ],
     "cuotas_justas": [
-     3.47,
+     3.48,
      3.75,
-     2.25
+     2.24
     ],
-    "resumen": "Gana Club Atlético de Madrid (ligero favorito, 44%).",
+    "resumen": "Gana Club Atlético de Madrid (ligero favorito, 45%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
      "ataque": 0.03,
-     "defensa": 0.111,
+     "defensa": 0.11,
      "neto": 0.14,
-     "peso": 49.1,
+     "peso": 49.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.396,
+     "ataque": 0.397,
      "defensa": 0.239,
      "neto": 0.636,
      "peso": 50.0,
@@ -1103,142 +1103,7 @@
      "por_que": "Doble oportunidad: cubre que RC Celta de Vigo no gane. El escenario que queda afuera (gane RC Celta de Vigo) es el menos probable (29%), así que el mercado se cumple ~71% de las veces.",
      "alternativa": {
       "mercado": "Ambos marcan: Sí",
-      "prob": 0.55
-     },
-     "confianza": "alta"
-    }
-   }
-  },
-  {
-   "id": 565900,
-   "competicion": "Bundesliga",
-   "competicion_codigo": "BL1",
-   "fecha_utc": "2026-12-20T16:30:00Z",
-   "jornada": 14,
-   "local": "1. FC Union Berlin",
-   "visitante": "TSG 1899 Hoffenheim",
-   "prediccion": {
-    "prob_1": 0.312,
-    "prob_X": 0.255,
-    "prob_2": 0.434,
-    "goles_esperados": [
-     1.37,
-     1.649
-    ],
-    "prob_over_2_5": 0.581,
-    "prob_btts": 0.61,
-    "marcadores": [
-     [
-      "1-1",
-      0.1178
-     ],
-     [
-      "1-2",
-      0.091
-     ],
-     [
-      "2-1",
-      0.0756
-     ]
-    ],
-    "cuotas_justas": [
-     3.21,
-     3.93,
-     2.31
-    ],
-    "resumen": "Gana TSG 1899 Hoffenheim (ligero favorito, 43%). se esperan goles (+2.5). ambos marcan.",
-    "confianza": "alta"
-   },
-   "analisis": {
-    "fuerza_local": {
-     "ataque": -0.271,
-     "defensa": -0.067,
-     "neto": -0.338,
-     "peso": 42.7,
-     "fiable": true
-    },
-    "fuerza_visitante": {
-     "ataque": 0.13,
-     "defensa": -0.05,
-     "neto": 0.081,
-     "peso": 43.0,
-     "fiable": true
-    },
-    "forma_local": {
-     "pj": 5,
-     "g": 0,
-     "e": 0,
-     "p": 5,
-     "gf": 4,
-     "gc": 13,
-     "racha": [
-      "P",
-      "P",
-      "P",
-      "P",
-      "P"
-     ]
-    },
-    "forma_visitante": {
-     "pj": 5,
-     "g": 2,
-     "e": 1,
-     "p": 2,
-     "gf": 6,
-     "gc": 8,
-     "racha": [
-      "G",
-      "P",
-      "P",
-      "E",
-      "G"
-     ]
-    },
-    "cara_a_cara": [
-     {
-      "fecha": "2026-01-31",
-      "local": "TSG 1899 Hoffenheim",
-      "visitante": "1. FC Union Berlin",
-      "goles_local": 3,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2025-09-13",
-      "local": "1. FC Union Berlin",
-      "visitante": "TSG 1899 Hoffenheim",
-      "goles_local": 2,
-      "goles_visitante": 4
-     },
-     {
-      "fecha": "2025-02-08",
-      "local": "TSG 1899 Hoffenheim",
-      "visitante": "1. FC Union Berlin",
-      "goles_local": 0,
-      "goles_visitante": 4
-     },
-     {
-      "fecha": "2024-09-21",
-      "local": "1. FC Union Berlin",
-      "visitante": "TSG 1899 Hoffenheim",
-      "goles_local": 2,
-      "goles_visitante": 1
-     },
-     {
-      "fecha": "2024-02-17",
-      "local": "TSG 1899 Hoffenheim",
-      "visitante": "1. FC Union Berlin",
-      "goles_local": 0,
-      "goles_visitante": 1
-     }
-    ],
-    "explicacion": "TSG 1899 Hoffenheim es más fuerte de fondo (neto +0.08 vs -0.34): ataca ~14% más que el promedio. 1. FC Union Berlin juega en casa (~+26% de ventaja, ya contada). Goles esperados: 1.37 – 1.65; el modelo ve marcando más a TSG 1899 Hoffenheim. Y la forma reciente lo confirma: TSG 1899 Hoffenheim llega mejor (2G-1E-2P vs 0G-0E-5P).",
-    "recomendacion": {
-     "mercado": "X2",
-     "prob": 0.688,
-     "por_que": "Doble oportunidad: cubre que 1. FC Union Berlin no gane. El escenario que queda afuera (gane 1. FC Union Berlin) es el menos probable (31%), así que el mercado se cumple ~69% de las veces.",
-     "alternativa": {
-      "mercado": "Más de 1.5 goles",
-      "prob": 0.811
+      "prob": 0.551
      },
      "confianza": "alta"
     }
@@ -1289,7 +1154,7 @@
      "ataque": 0.325,
      "defensa": 0.618,
      "neto": 0.943,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -1380,6 +1245,141 @@
    }
   },
   {
+   "id": 565900,
+   "competicion": "Bundesliga",
+   "competicion_codigo": "BL1",
+   "fecha_utc": "2026-12-20T16:30:00Z",
+   "jornada": 14,
+   "local": "1. FC Union Berlin",
+   "visitante": "TSG 1899 Hoffenheim",
+   "prediccion": {
+    "prob_1": 0.313,
+    "prob_X": 0.255,
+    "prob_2": 0.432,
+    "goles_esperados": [
+     1.373,
+     1.646
+    ],
+    "prob_over_2_5": 0.581,
+    "prob_btts": 0.61,
+    "marcadores": [
+     [
+      "1-1",
+      0.1178
+     ],
+     [
+      "1-2",
+      0.0909
+     ],
+     [
+      "2-1",
+      0.0758
+     ]
+    ],
+    "cuotas_justas": [
+     3.19,
+     3.93,
+     2.31
+    ],
+    "resumen": "Gana TSG 1899 Hoffenheim (ligero favorito, 43%). se esperan goles (+2.5). ambos marcan.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.27,
+     "defensa": -0.068,
+     "neto": -0.338,
+     "peso": 42.7,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.131,
+     "defensa": -0.051,
+     "neto": 0.08,
+     "peso": 42.9,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 0,
+     "e": 0,
+     "p": 5,
+     "gf": 4,
+     "gc": 13,
+     "racha": [
+      "P",
+      "P",
+      "P",
+      "P",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 6,
+     "gc": 8,
+     "racha": [
+      "G",
+      "P",
+      "P",
+      "E",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-01-31",
+      "local": "TSG 1899 Hoffenheim",
+      "visitante": "1. FC Union Berlin",
+      "goles_local": 3,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-09-13",
+      "local": "1. FC Union Berlin",
+      "visitante": "TSG 1899 Hoffenheim",
+      "goles_local": 2,
+      "goles_visitante": 4
+     },
+     {
+      "fecha": "2025-02-08",
+      "local": "TSG 1899 Hoffenheim",
+      "visitante": "1. FC Union Berlin",
+      "goles_local": 0,
+      "goles_visitante": 4
+     },
+     {
+      "fecha": "2024-09-21",
+      "local": "1. FC Union Berlin",
+      "visitante": "TSG 1899 Hoffenheim",
+      "goles_local": 2,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-02-17",
+      "local": "TSG 1899 Hoffenheim",
+      "visitante": "1. FC Union Berlin",
+      "goles_local": 0,
+      "goles_visitante": 1
+     }
+    ],
+    "explicacion": "TSG 1899 Hoffenheim es más fuerte de fondo (neto +0.08 vs -0.34): ataca ~14% más que el promedio. 1. FC Union Berlin juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.37 – 1.65; el modelo ve marcando más a TSG 1899 Hoffenheim. Y la forma reciente lo confirma: TSG 1899 Hoffenheim llega mejor (2G-1E-2P vs 0G-0E-5P).",
+    "recomendacion": {
+     "mercado": "X2",
+     "prob": 0.687,
+     "por_que": "Doble oportunidad: cubre que 1. FC Union Berlin no gane. El escenario que queda afuera (gane 1. FC Union Berlin) es el menos probable (31%), así que el mercado se cumple ~69% de las veces.",
+     "alternativa": {
+      "mercado": "Más de 1.5 goles",
+      "prob": 0.811
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
    "id": 558485,
    "competicion": "Serie A",
    "competicion_codigo": "SA",
@@ -1388,35 +1388,35 @@
    "local": "Genoa CFC",
    "visitante": "Udinese Calcio",
    "prediccion": {
-    "prob_1": 0.427,
-    "prob_X": 0.273,
-    "prob_2": 0.3,
+    "prob_1": 0.425,
+    "prob_X": 0.274,
+    "prob_2": 0.301,
     "goles_esperados": [
-     1.324,
-     1.062
+     1.321,
+     1.065
     ],
     "prob_over_2_5": 0.427,
-    "prob_btts": 0.479,
+    "prob_btts": 0.48,
     "marcadores": [
      [
       "1-1",
-      0.1284
+      0.1291
      ],
      [
       "1-0",
-      0.1227
+      0.1219
      ],
      [
       "0-1",
-      0.0986
+      0.0984
      ]
     ],
     "cuotas_justas": [
-     2.34,
-     3.67,
-     3.33
+     2.35,
+     3.65,
+     3.32
     ],
-    "resumen": "Gana Genoa CFC (ligero favorito, 43%).",
+    "resumen": "Gana Genoa CFC (ligero favorito, 42%).",
     "confianza": "alta"
    },
    "analisis": {
@@ -1424,14 +1424,14 @@
      "ataque": -0.127,
      "defensa": 0.012,
      "neto": -0.115,
-     "peso": 48.4,
+     "peso": 48.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.086,
      "defensa": -0.116,
      "neto": -0.202,
-     "peso": 48.4,
+     "peso": 48.3,
      "fiable": true
     },
     "forma_local": {
@@ -1520,12 +1520,12 @@
    "local": "Getafe CF",
    "visitante": "Levante UD",
    "prediccion": {
-    "prob_1": 0.363,
+    "prob_1": 0.362,
     "prob_X": 0.316,
-    "prob_2": 0.321,
+    "prob_2": 0.322,
     "goles_esperados": [
      1.082,
-     1.002
+     1.003
     ],
     "prob_over_2_5": 0.346,
     "prob_btts": 0.426,
@@ -1536,11 +1536,11 @@
      ],
      [
       "0-0",
-      0.1321
+      0.132
      ],
      [
       "1-0",
-      0.127
+      0.1267
      ]
     ],
     "cuotas_justas": [
@@ -1554,13 +1554,13 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.446,
-     "defensa": 0.191,
+     "defensa": 0.19,
      "neto": -0.256,
-     "peso": 49.1,
+     "peso": 49.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.054,
+     "ataque": 0.055,
      "defensa": -0.146,
      "neto": -0.092,
      "peso": 34.2,
@@ -1619,7 +1619,7 @@
      "por_que": "Pocos goles esperados en total (1.08 + 1.00 = 2.08); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (65% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.842
+      "prob": 0.841
      },
      "confianza": "alta"
     }
@@ -1634,12 +1634,12 @@
    "local": "Deportivo Alavés",
    "visitante": "Elche CF",
    "prediccion": {
-    "prob_1": 0.465,
+    "prob_1": 0.464,
     "prob_X": 0.271,
     "prob_2": 0.265,
     "goles_esperados": [
-     1.513,
-     1.083
+     1.512,
+     1.085
     ],
     "prob_over_2_5": 0.481,
     "prob_btts": 0.523,
@@ -1650,7 +1650,7 @@
      ],
      [
       "1-0",
-      0.1058
+      0.1057
      ],
      [
       "2-1",
@@ -1658,9 +1658,9 @@
      ]
     ],
     "cuotas_justas": [
-     2.15,
+     2.16,
      3.69,
-     3.78
+     3.77
     ],
     "resumen": "Gana Deportivo Alavés (ligero favorito, 46%).",
     "confianza": "alta"
@@ -1668,14 +1668,14 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.003,
-     "defensa": 0.046,
+     "defensa": 0.045,
      "neto": 0.049,
      "peso": 49.0,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.012,
-     "defensa": -0.031,
+     "defensa": -0.032,
      "neto": -0.044,
      "peso": 34.1,
      "fiable": true
@@ -1730,7 +1730,7 @@
     "recomendacion": {
      "mercado": "1X",
      "prob": 0.735,
-     "por_que": "Doble oportunidad: cubre que Deportivo Alavés no pierda. El escenario que queda afuera (gane Elche CF) es el menos probable (26%), así que el mercado se cumple ~74% de las veces.",
+     "por_que": "Doble oportunidad: cubre que Deportivo Alavés no pierda. El escenario que queda afuera (gane Elche CF) es el menos probable (27%), así que el mercado se cumple ~73% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -1745,49 +1745,49 @@
    "local": "FC Schalke 04",
    "visitante": "Borussia Mönchengladbach",
    "prediccion": {
-    "prob_1": 0.32,
+    "prob_1": 0.321,
     "prob_X": 0.295,
-    "prob_2": 0.385,
+    "prob_2": 0.384,
     "goles_esperados": [
-     1.121,
-     1.254
+     1.125,
+     1.253
     ],
-    "prob_over_2_5": 0.424,
+    "prob_over_2_5": 0.425,
     "prob_btts": 0.491,
     "marcadores": [
      [
       "1-1",
-      0.1396
+      0.1395
      ],
      [
       "0-1",
-      0.1078
+      0.1074
      ],
      [
       "0-0",
-      0.1018
+      0.1015
      ]
     ],
     "cuotas_justas": [
-     3.12,
+     3.11,
      3.39,
-     2.6
+     2.61
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.524,
-     "defensa": 0.035,
+     "ataque": -0.523,
+     "defensa": 0.034,
      "neto": -0.49,
      "peso": 11.7,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.041,
-     "defensa": -0.103,
-     "neto": -0.144,
+     "defensa": -0.104,
+     "neto": -0.145,
      "peso": 42.9,
      "fiable": true
     },
@@ -1822,14 +1822,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Borussia Mönchengladbach es más fuerte de fondo (neto -0.14 vs -0.49): es más completo en general. FC Schalke 04 juega en casa (~+26% de ventaja, ya contada). Goles esperados: 1.12 – 1.25; el modelo ve marcando más a Borussia Mönchengladbach. Pero ojo: en forma reciente FC Schalke 04 llega mejor que Borussia Mönchengladbach, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "Borussia Mönchengladbach es más fuerte de fondo (neto -0.14 vs -0.49): es más completo en general. FC Schalke 04 juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.12 – 1.25; el modelo ve marcando más a Borussia Mönchengladbach. Pero ojo: en forma reciente FC Schalke 04 llega mejor que Borussia Mönchengladbach, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.68,
+     "prob": 0.679,
      "por_que": "Doble oportunidad: cubre que FC Schalke 04 no gane. El escenario que queda afuera (gane FC Schalke 04) es el menos probable (32%), así que el mercado se cumple ~68% de las veces.",
      "alternativa": {
       "mercado": "Menos de 2.5 goles",
-      "prob": 0.576
+      "prob": 0.575
      },
      "confianza": "alta"
     }
@@ -1844,40 +1844,40 @@
    "local": "Atalanta BC",
    "visitante": "SSC Napoli",
    "prediccion": {
-    "prob_1": 0.385,
-    "prob_X": 0.266,
-    "prob_2": 0.348,
+    "prob_1": 0.383,
+    "prob_X": 0.267,
+    "prob_2": 0.35,
     "goles_esperados": [
-     1.303,
-     1.225
+     1.299,
+     1.228
     ],
     "prob_over_2_5": 0.463,
-    "prob_btts": 0.513,
+    "prob_btts": 0.514,
     "marcadores": [
      [
       "1-1",
-      0.1265
+      0.1271
      ],
      [
       "1-0",
-      0.1049
+      0.1041
      ],
      [
       "0-1",
-      0.0987
+      0.0985
      ]
     ],
     "cuotas_justas": [
-     2.6,
-     3.76,
-     2.87
+     2.61,
+     3.74,
+     2.86
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.311,
+     "ataque": 0.31,
      "defensa": 0.116,
      "neto": 0.427,
      "peso": 48.4,
@@ -1887,7 +1887,7 @@
      "ataque": 0.161,
      "defensa": 0.338,
      "neto": 0.499,
-     "peso": 48.4,
+     "peso": 48.3,
      "fiable": true
     },
     "forma_local": {
@@ -1960,8 +1960,8 @@
     "explicacion": "En fuerza de temporada están parejos (neto +0.43 vs +0.50). Atalanta BC juega en casa (~+14% de ventaja, ya contada). Goles esperados: 1.30 – 1.23; el modelo ve marcando más a Atalanta BC. En forma reciente pinta algo mejor Atalanta BC (3G-2E-0P vs 1G-3E-1P en 5).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.615,
-     "por_que": "Doble oportunidad: cubre que Atalanta BC no gane. El escenario que queda afuera (gane Atalanta BC) es el menos probable (39%), así que el mercado se cumple ~61% de las veces.",
+     "prob": 0.617,
+     "por_que": "Doble oportunidad: cubre que Atalanta BC no gane. El escenario que queda afuera (gane Atalanta BC) es el menos probable (38%), así que el mercado se cumple ~62% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
@@ -1981,9 +1981,9 @@
     "prob_2": 0.643,
     "goles_esperados": [
      0.869,
-     2.053
+     2.056
     ],
-    "prob_over_2_5": 0.559,
+    "prob_over_2_5": 0.56,
     "prob_btts": 0.512,
     "marcadores": [
      [
@@ -1992,17 +1992,17 @@
      ],
      [
       "0-1",
-      0.105
+      0.1048
      ],
      [
       "1-1",
-      0.1015
+      0.1014
      ]
     ],
     "cuotas_justas": [
-     6.93,
-     4.69,
-     1.56
+     6.95,
+     4.7,
+     1.55
     ],
     "resumen": "Gana Real Madrid CF (claro favorito, 64%).",
     "confianza": "alta"
@@ -2010,14 +2010,14 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.048,
-     "defensa": -0.025,
+     "defensa": -0.026,
      "neto": -0.074,
      "peso": 14.1,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.556,
-     "defensa": 0.471,
+     "ataque": 0.557,
+     "defensa": 0.47,
      "neto": 1.027,
      "peso": 50.0,
      "fiable": true
@@ -2053,14 +2053,14 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Real Madrid CF es más fuerte de fondo (neto +1.03 vs -0.07): ataca ~74% más que el promedio, encaja ~38% menos. RC Deportivo La Coruña juega en casa (~+27% de ventaja, ya contada). Goles esperados: 0.87 – 2.05; el modelo ve marcando más a Real Madrid CF. Y la forma reciente lo confirma: Real Madrid CF llega mejor (3G-1E-1P vs 1G-2E-2P).",
+    "explicacion": "Real Madrid CF es más fuerte de fondo (neto +1.03 vs -0.07): ataca ~75% más que el promedio, encaja ~37% menos. RC Deportivo La Coruña juega en casa (~+27% de ventaja, ya contada). Goles esperados: 0.87 – 2.06; el modelo ve marcando más a Real Madrid CF. Y la forma reciente lo confirma: Real Madrid CF llega mejor (3G-1E-1P vs 1G-2E-2P).",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.856,
      "por_que": "Doble oportunidad: cubre que RC Deportivo La Coruña no gane. El escenario que queda afuera (gane RC Deportivo La Coruña) es el menos probable (14%), así que el mercado se cumple ~86% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.794
+      "prob": 0.795
      },
      "confianza": "alta"
     }

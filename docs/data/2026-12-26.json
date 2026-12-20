@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "actualizado": "2026-12-19T18:01:04+00:00",
+ "actualizado": "2026-12-20T11:27:11+00:00",
  "partidos": [
   {
    "id": 560702,
@@ -47,14 +47,14 @@
      "ataque": 0.222,
      "defensa": 0.048,
      "neto": 0.27,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.022,
      "defensa": 0.265,
      "neto": 0.287,
-     "peso": 34.3,
+     "peso": 34.2,
      "fiable": true
     },
     "forma_local": {
@@ -165,10 +165,10 @@
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.232,
+     "ataque": -0.231,
      "defensa": 0.114,
      "neto": -0.117,
-     "peso": 33.3,
+     "peso": 33.2,
      "fiable": true
     },
     "forma_local": {
@@ -274,15 +274,15 @@
     "fuerza_local": {
      "ataque": -0.097,
      "defensa": 0.076,
-     "neto": -0.022,
-     "peso": 49.2,
+     "neto": -0.021,
+     "peso": 49.1,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.173,
      "defensa": 0.227,
      "neto": 0.4,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
@@ -371,12 +371,12 @@
    "local": "Tottenham Hotspur FC",
    "visitante": "AFC Bournemouth",
    "prediccion": {
-    "prob_1": 0.369,
+    "prob_1": 0.368,
     "prob_X": 0.279,
     "prob_2": 0.352,
     "goles_esperados": [
-     1.398,
-     1.362
+     1.397,
+     1.363
     ],
     "prob_over_2_5": 0.521,
     "prob_btts": 0.572,
@@ -395,7 +395,7 @@
      ]
     ],
     "cuotas_justas": [
-     2.71,
+     2.72,
      3.58,
      2.84
     ],
@@ -404,31 +404,31 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.006,
+     "ataque": 0.005,
      "defensa": 0.033,
-     "neto": 0.039,
-     "peso": 48.2,
+     "neto": 0.038,
+     "peso": 49.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.11,
      "defensa": 0.08,
      "neto": 0.19,
-     "peso": 49.2,
+     "peso": 49.1,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 2,
+     "g": 1,
      "e": 2,
-     "p": 1,
-     "gf": 6,
-     "gc": 4,
+     "p": 2,
+     "gf": 5,
+     "gc": 6,
      "racha": [
       "G",
-      "G",
       "E",
       "E",
+      "P",
       "P"
      ]
     },
@@ -484,10 +484,10 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "AFC Bournemouth es más fuerte de fondo (neto +0.19 vs +0.04): ataca ~12% más que el promedio. Tottenham Hotspur FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.40 – 1.36; el modelo ve marcando más a Tottenham Hotspur FC. Pero ojo: en forma reciente Tottenham Hotspur FC llega mejor que AFC Bournemouth, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "AFC Bournemouth es más fuerte de fondo (neto +0.19 vs +0.04): ataca ~12% más que el promedio. Tottenham Hotspur FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.40 – 1.36; el modelo ve marcando más a Tottenham Hotspur FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.631,
+     "prob": 0.632,
      "por_que": "Doble oportunidad: cubre que Tottenham Hotspur FC no gane. El escenario que queda afuera (gane Tottenham Hotspur FC) es el menos probable (37%), así que el mercado se cumple ~63% de las veces.",
      "alternativa": {
       "mercado": "Ambos marcan: Sí",
@@ -549,7 +549,7 @@
      "ataque": 0.218,
      "defensa": 0.113,
      "neto": 0.331,
-     "peso": 49.2,
+     "peso": 49.1,
      "fiable": true
     },
     "forma_local": {
@@ -620,14 +620,14 @@
    "local": "Hull City AFC",
    "visitante": "Liverpool FC",
    "prediccion": {
-    "prob_1": 0.376,
+    "prob_1": 0.375,
     "prob_X": 0.299,
     "prob_2": 0.326,
     "goles_esperados": [
-     1.279,
-     1.175
+     1.278,
+     1.176
     ],
-    "prob_over_2_5": 0.444,
+    "prob_over_2_5": 0.445,
     "prob_btts": 0.512,
     "marcadores": [
      [
@@ -636,11 +636,11 @@
      ],
      [
       "0-0",
-      0.099
+      0.0989
      ],
      [
       "1-0",
-      0.0969
+      0.0968
      ]
     ],
     "cuotas_justas": [
@@ -653,17 +653,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.04,
-     "defensa": 0.362,
+     "ataque": 0.039,
+     "defensa": 0.361,
      "neto": 0.401,
      "peso": 14.4,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.291,
-     "defensa": 0.202,
-     "neto": 0.493,
-     "peso": 48.2,
+     "ataque": 0.292,
+     "defensa": 0.203,
+     "neto": 0.494,
+     "peso": 49.1,
      "fiable": true
     },
     "forma_local": {
@@ -686,25 +686,25 @@
      "g": 2,
      "e": 2,
      "p": 1,
-     "gf": 7,
-     "gc": 5,
+     "gf": 5,
+     "gc": 6,
      "racha": [
-      "G",
       "E",
       "G",
       "P",
-      "E"
+      "E",
+      "G"
      ]
     },
     "cara_a_cara": [],
     "explicacion": "En fuerza de temporada están parejos (neto +0.40 vs +0.49). Hull City AFC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.28 – 1.18; el modelo ve marcando más a Hull City AFC. También parejos en forma (3G-1E-1P vs 2G-2E-1P en 5).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.556,
+     "prob": 0.555,
      "por_que": "Pocos goles esperados en total (1.28 + 1.18 = 2.45); la defensa de Hull City AFC aprieta. El modelo ve el partido cerrado (56% al under).",
      "alternativa": {
       "mercado": "X2",
-      "prob": 0.624
+      "prob": 0.625
      },
      "confianza": "alta"
     }
@@ -719,9 +719,9 @@
    "local": "Newcastle United FC",
    "visitante": "Manchester City FC",
    "prediccion": {
-    "prob_1": 0.281,
+    "prob_1": 0.282,
     "prob_X": 0.253,
-    "prob_2": 0.466,
+    "prob_2": 0.465,
     "goles_esperados": [
      1.348,
      1.777
@@ -731,7 +731,7 @@
     "marcadores": [
      [
       "1-1",
-      0.1158
+      0.1159
      ],
      [
       "1-2",
@@ -762,7 +762,7 @@
      "ataque": 0.41,
      "defensa": 0.307,
      "neto": 0.717,
-     "peso": 49.3,
+     "peso": 49.2,
      "fiable": true
     },
     "forma_local": {
@@ -835,11 +835,11 @@
     "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.72 vs +0.26): ataca ~51% más que el promedio, encaja ~26% menos. Newcastle United FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.35 – 1.78; el modelo ve marcando más a Manchester City FC. Pero ojo: en forma reciente Newcastle United FC llega mejor que Manchester City FC, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.719,
+     "prob": 0.718,
      "por_que": "Doble oportunidad: cubre que Newcastle United FC no gane. El escenario que queda afuera (gane Newcastle United FC) es el menos probable (28%), así que el mercado se cumple ~72% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.83
+      "prob": 0.829
      },
      "confianza": "alta"
     }

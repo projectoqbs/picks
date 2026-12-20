@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-29",
- "actualizado": "2026-12-19T18:01:04+00:00",
+ "actualizado": "2026-12-20T11:27:11+00:00",
  "partidos": [
   {
    "id": 560716,
@@ -31,7 +31,7 @@
      ],
      [
       "1-0",
-      0.1339
+      0.1338
      ]
     ],
     "cuotas_justas": [
@@ -44,8 +44,8 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.04,
-     "defensa": 0.362,
+     "ataque": 0.039,
+     "defensa": 0.361,
      "neto": 0.401,
      "peso": 14.4,
      "fiable": true
@@ -54,7 +54,7 @@
      "ataque": 0.022,
      "defensa": 0.265,
      "neto": 0.287,
-     "peso": 34.3,
+     "peso": 34.2,
      "fiable": true
     },
     "forma_local": {
@@ -115,9 +115,9 @@
     "prob_2": 0.415,
     "goles_esperados": [
      1.206,
-     1.45
+     1.451
     ],
-    "prob_over_2_5": 0.495,
+    "prob_over_2_5": 0.496,
     "prob_btts": 0.549,
     "marcadores": [
      [
@@ -126,11 +126,11 @@
      ],
      [
       "0-1",
-      0.0894
+      0.0895
      ],
      [
       "1-2",
-      0.089
+      0.0891
      ]
     ],
     "cuotas_justas": [
@@ -143,31 +143,31 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.006,
+     "ataque": 0.005,
      "defensa": 0.033,
-     "neto": 0.039,
-     "peso": 48.2,
+     "neto": 0.038,
+     "peso": 49.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.173,
      "defensa": 0.227,
      "neto": 0.4,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 2,
+     "g": 1,
      "e": 2,
-     "p": 1,
-     "gf": 6,
-     "gc": 4,
+     "p": 2,
+     "gf": 5,
+     "gc": 6,
      "racha": [
       "G",
-      "G",
       "E",
       "E",
+      "P",
       "P"
      ]
     },
@@ -223,7 +223,7 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.40 vs +0.04): ataca ~19% más que el promedio, encaja ~20% menos. Tottenham Hotspur FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.21 – 1.45; el modelo ve marcando más a Brighton & Hove Albion FC. Pero ojo: en forma reciente Tottenham Hotspur FC llega mejor que Brighton & Hove Albion FC, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.40 vs +0.04): ataca ~19% más que el promedio, encaja ~20% menos. Tottenham Hotspur FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.21 – 1.45; el modelo ve marcando más a Brighton & Hove Albion FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.698,
@@ -266,9 +266,9 @@
      ]
     ],
     "cuotas_justas": [
-     4.68,
+     4.67,
      3.71,
-     1.93
+     1.94
     ],
     "resumen": "Gana Manchester City FC (ligero favorito, 52%).",
     "confianza": "alta"
@@ -285,7 +285,7 @@
      "ataque": 0.41,
      "defensa": 0.307,
      "neto": 0.717,
-     "peso": 49.3,
+     "peso": 49.2,
      "fiable": true
     },
     "forma_local": {
