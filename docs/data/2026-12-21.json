@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-21",
- "actualizado": "2026-12-20T18:05:56+00:00",
+ "actualizado": "2026-12-21T13:54:47+00:00",
  "partidos": [
   {
    "id": 560701,
@@ -11,19 +11,19 @@
    "local": "Chelsea FC",
    "visitante": "Aston Villa FC",
    "prediccion": {
-    "prob_1": 0.448,
+    "prob_1": 0.447,
     "prob_X": 0.241,
     "prob_2": 0.312,
     "goles_esperados": [
-     1.889,
-     1.558
+     1.885,
+     1.556
     ],
-    "prob_over_2_5": 0.669,
-    "prob_btts": 0.68,
+    "prob_over_2_5": 0.668,
+    "prob_btts": 0.679,
     "marcadores": [
      [
       "1-1",
-      0.1031
+      0.1033
      ],
      [
       "2-1",
@@ -31,12 +31,12 @@
      ],
      [
       "1-2",
-      0.073
+      0.0731
      ]
     ],
     "cuotas_justas": [
-     2.23,
-     4.16,
+     2.24,
+     4.15,
      3.21
     ],
     "resumen": "Gana Chelsea FC (ligero favorito, 45%). se esperan goles (+2.5). ambos marcan.",
@@ -44,17 +44,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.275,
-     "defensa": 0.008,
+     "ataque": 0.273,
+     "defensa": 0.01,
      "neto": 0.283,
-     "peso": 48.1,
+     "peso": 48.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.22,
-     "defensa": 0.05,
+     "ataque": 0.219,
+     "defensa": 0.052,
      "neto": 0.271,
-     "peso": 48.1,
+     "peso": 48.0,
      "fiable": true
     },
     "forma_local": {
@@ -127,11 +127,11 @@
     "explicacion": "En fuerza de temporada están parejos (neto +0.28 vs +0.27). Chelsea FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.89 – 1.56; el modelo ve marcando más a Chelsea FC. En forma reciente pinta algo mejor Aston Villa FC (2G-1E-2P vs 2G-3E-0P en 5).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
-     "prob": 0.68,
+     "prob": 0.679,
      "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.89 y 1.56. Probabilidad: 68%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.868
+      "prob": 0.867
      },
      "confianza": "alta"
     }
@@ -146,32 +146,32 @@
    "local": "Athletic Club",
    "visitante": "Real Betis Balompié",
    "prediccion": {
-    "prob_1": 0.432,
-    "prob_X": 0.269,
+    "prob_1": 0.433,
+    "prob_X": 0.268,
     "prob_2": 0.299,
     "goles_esperados": [
-     1.49,
+     1.494,
      1.201
     ],
-    "prob_over_2_5": 0.504,
-    "prob_btts": 0.548,
+    "prob_over_2_5": 0.505,
+    "prob_btts": 0.549,
     "marcadores": [
      [
       "1-1",
-      0.1283
+      0.1277
      ],
      [
       "1-0",
-      0.0941
+      0.0944
      ],
      [
       "2-1",
-      0.0904
+      0.0905
      ]
     ],
     "cuotas_justas": [
-     2.32,
-     3.71,
+     2.31,
+     3.73,
      3.35
     ],
     "resumen": "Gana Athletic Club (ligero favorito, 43%).",
@@ -179,17 +179,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.116,
+     "ataque": 0.119,
      "defensa": 0.193,
-     "neto": 0.309,
-     "peso": 49.1,
+     "neto": 0.311,
+     "peso": 49.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.233,
-     "defensa": 0.097,
-     "neto": 0.33,
-     "peso": 49.0,
+     "ataque": 0.235,
+     "defensa": 0.096,
+     "neto": 0.331,
+     "peso": 48.9,
      "fiable": true
     },
     "forma_local": {
