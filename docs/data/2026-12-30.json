@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-30",
- "actualizado": "2026-12-21T13:54:47+00:00",
+ "actualizado": "2026-12-21T21:55:48+00:00",
  "partidos": [
   {
    "id": 560712,
@@ -151,7 +151,7 @@
     "prob_2": 0.595,
     "goles_esperados": [
      1.154,
-     2.164
+     2.165
     ],
     "prob_over_2_5": 0.644,
     "prob_btts": 0.615,
@@ -180,8 +180,8 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.153,
-     "defensa": -0.323,
-     "neto": -0.476,
+     "defensa": -0.324,
+     "neto": -0.477,
      "peso": 14.4,
      "fiable": true
     },
@@ -223,7 +223,7 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Brentford FC es más fuerte de fondo (neto +0.33 vs -0.48): ataca ~24% más que el promedio, encaja ~11% menos. Coventry City FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.15 – 2.16; el modelo ve marcando más a Brentford FC. Y la forma reciente lo confirma: Brentford FC llega mejor (2G-2E-1P vs 1G-1E-3P).",
+    "explicacion": "Brentford FC es más fuerte de fondo (neto +0.33 vs -0.48): ataca ~24% más que el promedio, encaja ~11% menos. Coventry City FC juega en casa (~+20% de ventaja, ya contada). Goles esperados: 1.15 – 2.17; el modelo ve marcando más a Brentford FC. Y la forma reciente lo confirma: Brentford FC llega mejor (2G-2E-1P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.814,
@@ -246,7 +246,7 @@
    "visitante": "Nottingham Forest FC",
    "prediccion": {
     "prob_1": 0.473,
-    "prob_X": 0.268,
+    "prob_X": 0.269,
     "prob_2": 0.258,
     "goles_esperados": [
      1.633,
@@ -265,12 +265,12 @@
      ],
      [
       "1-0",
-      0.089
+      0.0889
      ]
     ],
     "cuotas_justas": [
      2.11,
-     3.73,
+     3.72,
      3.87
     ],
     "resumen": "Gana Newcastle United FC (ligero favorito, 47%).",
@@ -761,7 +761,7 @@
    "local": "Ipswich Town FC",
    "visitante": "Chelsea FC",
    "prediccion": {
-    "prob_1": 0.173,
+    "prob_1": 0.174,
     "prob_X": 0.203,
     "prob_2": 0.624,
     "goles_esperados": [
@@ -796,7 +796,7 @@
     "fuerza_local": {
      "ataque": -0.21,
      "defensa": -0.359,
-     "neto": -0.569,
+     "neto": -0.568,
      "peso": 24.3,
      "fiable": true
     },
