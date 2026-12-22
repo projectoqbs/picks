@@ -1,26 +1,6 @@
 {
- "actualizado": "2026-12-21T21:55:47+00:00",
+ "actualizado": "2026-12-22T13:15:51+00:00",
  "fixtures": [
-  {
-   "id": 560701,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-21T20:00:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 16,
-   "local": "Chelsea FC",
-   "visitante": "Aston Villa FC"
-  },
-  {
-   "id": 564788,
-   "competicion_codigo": "PD",
-   "competicion": "La Liga",
-   "fecha_utc": "2026-12-21T20:00:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 17,
-   "local": "Athletic Club",
-   "visitante": "Real Betis Balompié"
-  },
   {
    "id": 560702,
    "competicion_codigo": "PL",
@@ -220,6 +200,16 @@
    "jornada": 18,
    "local": "Ipswich Town FC",
    "visitante": "Chelsea FC"
+  },
+  {
+   "id": 560724,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2027-01-01T20:00:00Z",
+   "estado": "TIMED",
+   "jornada": 19,
+   "local": "Leeds United FC",
+   "visitante": "Everton FC"
   }
  ]
 }
