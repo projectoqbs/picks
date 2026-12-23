@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-02",
- "actualizado": "2026-12-23T12:56:37+00:00",
+ "actualizado": "2026-12-23T19:46:48+00:00",
  "partidos": [
   {
    "id": 558473,
@@ -31,7 +31,7 @@
      ],
      [
       "0-1",
-      0.1279
+      0.128
      ]
     ],
     "cuotas_justas": [
@@ -45,7 +45,7 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.225,
-     "defensa": -0.029,
+     "defensa": -0.028,
      "neto": -0.253,
      "peso": 49.0,
      "fiable": true
@@ -189,7 +189,7 @@
      "ataque": 0.137,
      "defensa": -0.055,
      "neto": 0.082,
-     "peso": 48.9,
+     "peso": 48.8,
      "fiable": true
     },
     "forma_local": {
@@ -317,14 +317,14 @@
      "ataque": -0.124,
      "defensa": 0.067,
      "neto": -0.057,
-     "peso": 49.9,
+     "peso": 49.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.4,
      "defensa": 0.257,
      "neto": 0.658,
-     "peso": 50.7,
+     "peso": 50.6,
      "fiable": true
     },
     "forma_local": {
@@ -447,7 +447,7 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.028,
-     "defensa": -0.047,
+     "defensa": -0.048,
      "neto": -0.076,
      "peso": 49.0,
      "fiable": true
@@ -823,7 +823,7 @@
     "cuotas_justas": [
      1.17,
      9.11,
-     26.23
+     26.22
     ],
     "resumen": "Gana Arsenal FC (claro favorito, 85%). se esperan goles (+2.5).",
     "confianza": "alta"
@@ -1014,7 +1014,7 @@
     "prob_X": 0.152,
     "prob_2": 0.086,
     "goles_esperados": [
-     2.781,
+     2.78,
      0.884
     ],
     "prob_over_2_5": 0.709,
@@ -1035,7 +1035,7 @@
     ],
     "cuotas_justas": [
      1.31,
-     6.57,
+     6.56,
      11.63
     ],
     "resumen": "Gana Liverpool FC (claro favorito, 76%). se esperan goles (+2.5).",
@@ -1046,7 +1046,7 @@
      "ataque": 0.289,
      "defensa": 0.205,
      "neto": 0.494,
-     "peso": 48.9,
+     "peso": 48.8,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -1260,7 +1260,7 @@
      ],
      [
       "1-0",
-      0.0944
+      0.0943
      ],
      [
       "2-1",
@@ -1495,9 +1495,9 @@
     "prob_2": 0.161,
     "goles_esperados": [
      2.861,
-     1.383
+     1.384
     ],
-    "prob_over_2_5": 0.795,
+    "prob_over_2_5": 0.796,
     "prob_btts": 0.706,
     "marcadores": [
      [
@@ -1585,8 +1585,8 @@
     "explicacion": "AS Roma es más fuerte de fondo (neto +0.73 vs +0.12): ataca ~51% más que el promedio, encaja ~27% menos. AS Roma juega en casa (~+13% de ventaja, ya contada). Goles esperados: 2.86 – 1.38; el modelo ve marcando más a AS Roma. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "Más de 2.5 goles",
-     "prob": 0.795,
-     "por_que": "Bastantes goles esperados (2.86 + 1.38 = 4.24); al menos una defensa floja. Probabilidad al over: 80%.",
+     "prob": 0.796,
+     "por_que": "Bastantes goles esperados (2.86 + 1.38 = 4.25); al menos una defensa floja. Probabilidad al over: 80%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
       "prob": 0.924
@@ -1775,14 +1775,14 @@
      "ataque": 0.148,
      "defensa": -0.088,
      "neto": 0.06,
-     "peso": 50.7,
+     "peso": 50.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.077,
      "defensa": -0.038,
      "neto": -0.115,
-     "peso": 49.8,
+     "peso": 49.7,
      "fiable": true
     },
     "forma_local": {
@@ -1914,7 +1914,7 @@
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.293,
+     "ataque": 0.292,
      "defensa": 0.248,
      "neto": 0.541,
      "peso": 49.1,
@@ -2002,12 +2002,12 @@
    "local": "RCD Espanyol de Barcelona",
    "visitante": "FC Barcelona",
    "prediccion": {
-    "prob_1": 0.134,
+    "prob_1": 0.133,
     "prob_X": 0.19,
     "prob_2": 0.676,
     "goles_esperados": [
      0.94,
-     2.309
+     2.31
     ],
     "prob_over_2_5": 0.63,
     "prob_btts": 0.553,
@@ -2018,7 +2018,7 @@
      ],
      [
       "1-2",
-      0.0973
+      0.0972
      ],
      [
       "1-1",
@@ -2026,7 +2026,7 @@
      ]
     ],
     "cuotas_justas": [
-     7.49,
+     7.5,
      5.25,
      1.48
     ],
@@ -2042,10 +2042,10 @@
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.832,
+     "ataque": 0.833,
      "defensa": 0.332,
      "neto": 1.164,
-     "peso": 50.7,
+     "peso": 50.6,
      "fiable": true
     },
     "forma_local": {
@@ -2137,7 +2137,7 @@
      1.339,
      1.917
     ],
-    "prob_over_2_5": 0.631,
+    "prob_over_2_5": 0.632,
     "prob_btts": 0.631,
     "marcadores": [
      [
@@ -2249,11 +2249,11 @@
      ],
      [
       "1-1",
-      0.1101
+      0.1102
      ]
     ],
     "cuotas_justas": [
-     1.65,
+     1.66,
      4.27,
      6.18
     ],
@@ -2264,14 +2264,14 @@
     "fuerza_local": {
      "ataque": 0.054,
      "defensa": 0.08,
-     "neto": 0.134,
+     "neto": 0.133,
      "peso": 42.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.359,
      "defensa": -0.121,
-     "neto": -0.48,
+     "neto": -0.479,
      "peso": 38.8,
      "fiable": true
     },
@@ -2393,7 +2393,7 @@
      "ataque": 0.282,
      "defensa": 0.052,
      "neto": 0.333,
-     "peso": 43.2,
+     "peso": 43.1,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -2528,7 +2528,7 @@
      "ataque": -0.035,
      "defensa": 0.152,
      "neto": 0.117,
-     "peso": 34.4,
+     "peso": 34.3,
      "fiable": true
     },
     "fuerza_visitante": {
