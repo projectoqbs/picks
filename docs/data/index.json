@@ -1,11 +1,12 @@
 {
- "actualizado": "2026-12-22T20:08:12+00:00",
+ "actualizado": "2026-12-23T12:56:37+00:00",
  "dias": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-29",
   "2026-12-30",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "competiciones": [
   {
@@ -38,7 +39,22 @@
    "codigo": "PL",
    "nombre": "Premier League",
    "archivo": "tabla_PL.json"
+  },
+  {
+   "codigo": "SA",
+   "nombre": "Serie A",
+   "archivo": "tabla_SA.json"
+  },
+  {
+   "codigo": "PD",
+   "nombre": "La Liga",
+   "archivo": "tabla_PD.json"
+  },
+  {
+   "codigo": "FL1",
+   "nombre": "Ligue 1",
+   "archivo": "tabla_FL1.json"
   }
  ],
- "total_partidos": 21
+ "total_partidos": 42
 }
