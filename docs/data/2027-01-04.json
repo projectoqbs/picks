@@ -1,0 +1,138 @@
+{
+ "fecha": "2027-01-04",
+ "actualizado": "2026-12-25T12:53:58+00:00",
+ "partidos": [
+  {
+   "id": 564803,
+   "competicion": "La Liga",
+   "competicion_codigo": "PD",
+   "fecha_utc": "2027-01-04T20:00:00Z",
+   "jornada": 18,
+   "local": "Real Betis Balompié",
+   "visitante": "Deportivo Alavés",
+   "prediccion": {
+    "prob_1": 0.526,
+    "prob_X": 0.249,
+    "prob_2": 0.225,
+    "goles_esperados": [
+     1.737,
+     1.062
+    ],
+    "prob_over_2_5": 0.53,
+    "prob_btts": 0.545,
+    "marcadores": [
+     [
+      "1-1",
+      0.1183
+     ],
+     [
+      "1-0",
+      0.0997
+     ],
+     [
+      "2-1",
+      0.0975
+     ]
+    ],
+    "cuotas_justas": [
+     1.9,
+     4.02,
+     4.44
+    ],
+    "resumen": "Gana Real Betis Balompié (ligero favorito, 53%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.233,
+     "defensa": 0.089,
+     "neto": 0.322,
+     "peso": 49.5,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.009,
+     "defensa": 0.06,
+     "neto": 0.069,
+     "peso": 49.5,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 1,
+     "e": 2,
+     "p": 2,
+     "gf": 9,
+     "gc": 10,
+     "racha": [
+      "E",
+      "P",
+      "G",
+      "E",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 3,
+     "e": 2,
+     "p": 0,
+     "gf": 12,
+     "gc": 7,
+     "racha": [
+      "G",
+      "G",
+      "E",
+      "E",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-01-25",
+      "local": "Deportivo Alavés",
+      "visitante": "Real Betis Balompié",
+      "goles_local": 2,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-08-22",
+      "local": "Real Betis Balompié",
+      "visitante": "Deportivo Alavés",
+      "goles_local": 1,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-01-18",
+      "local": "Real Betis Balompié",
+      "visitante": "Deportivo Alavés",
+      "goles_local": 1,
+      "goles_visitante": 3
+     },
+     {
+      "fecha": "2024-08-25",
+      "local": "Deportivo Alavés",
+      "visitante": "Real Betis Balompié",
+      "goles_local": 0,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2024-02-18",
+      "local": "Real Betis Balompié",
+      "visitante": "Deportivo Alavés",
+      "goles_local": 0,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Real Betis Balompié es más fuerte de fondo (neto +0.32 vs +0.07): ataca ~26% más que el promedio. Real Betis Balompié juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.74 – 1.06; el modelo ve marcando más a Real Betis Balompié. Pero ojo: en forma reciente Deportivo Alavés llega mejor que Real Betis Balompié, así que puede estar más cerca de lo que dice el neto.",
+    "recomendacion": {
+     "mercado": "1X",
+     "prob": 0.775,
+     "por_que": "Doble oportunidad: cubre que Real Betis Balompié no pierda. El escenario que queda afuera (gane Deportivo Alavés) es el menos probable (23%), así que el mercado se cumple ~77% de las veces.",
+     "alternativa": null,
+     "confianza": "alta"
+    }
+   }
+  }
+ ]
+}
