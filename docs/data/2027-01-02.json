@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-02",
- "actualizado": "2026-12-26T18:35:21+00:00",
+ "actualizado": "2026-12-27T12:26:16+00:00",
  "partidos": [
   {
    "id": 558473,
@@ -147,18 +147,18 @@
    "visitante": "Manchester United FC",
    "prediccion": {
     "prob_1": 0.564,
-    "prob_X": 0.235,
+    "prob_X": 0.236,
     "prob_2": 0.2,
     "goles_esperados": [
-     1.99,
-     1.124
+     1.989,
+     1.125
     ],
     "prob_over_2_5": 0.602,
-    "prob_btts": 0.593,
+    "prob_btts": 0.594,
     "marcadores": [
      [
       "1-1",
-      0.1094
+      0.1098
      ],
      [
       "2-1",
@@ -166,12 +166,12 @@
      ],
      [
       "2-0",
-      0.0879
+      0.0878
      ]
     ],
     "cuotas_justas": [
      1.77,
-     4.25,
+     4.23,
      4.99
     ],
     "resumen": "Gana Brighton & Hove Albion FC (claro favorito, 56%). se esperan goles (+2.5). ambos marcan.",
@@ -179,17 +179,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.222,
-     "defensa": 0.255,
+     "ataque": 0.223,
+     "defensa": 0.254,
      "neto": 0.477,
      "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.14,
-     "defensa": -0.059,
+     "ataque": 0.141,
+     "defensa": -0.06,
      "neto": 0.081,
-     "peso": 48.6,
+     "peso": 48.5,
      "fiable": true
     },
     "forma_local": {
@@ -259,14 +259,14 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.48 vs +0.08): ataca ~25% más que el promedio, encaja ~23% menos. Brighton & Hove Albion FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.99 – 1.12; el modelo ve marcando más a Brighton & Hove Albion FC. Y la forma reciente lo confirma: Brighton & Hove Albion FC llega mejor (3G-2E-0P vs 1G-0E-4P).",
+    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.48 vs +0.08): ataca ~25% más que el promedio, encaja ~22% menos. Brighton & Hove Albion FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.99 – 1.12; el modelo ve marcando más a Brighton & Hove Albion FC. Y la forma reciente lo confirma: Brighton & Hove Albion FC llega mejor (3G-2E-0P vs 1G-0E-4P).",
     "recomendacion": {
      "mercado": "1X",
      "prob": 0.8,
      "por_que": "Doble oportunidad: cubre que Brighton & Hove Albion FC no pierda. El escenario que queda afuera (gane Manchester United FC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.827
+      "prob": 0.828
      },
      "confianza": "alta"
     }
@@ -293,7 +293,7 @@
     "marcadores": [
      [
       "1-1",
-      0.1249
+      0.125
      ],
      [
       "0-1",
@@ -317,14 +317,14 @@
      "ataque": -0.124,
      "defensa": 0.067,
      "neto": -0.057,
-     "peso": 49.6,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.4,
      "defensa": 0.257,
-     "neto": 0.658,
-     "peso": 50.4,
+     "neto": 0.657,
+     "peso": 50.3,
      "fiable": true
     },
     "forma_local": {
@@ -446,7 +446,7 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.029,
+     "ataque": -0.028,
      "defensa": -0.048,
      "neto": -0.076,
      "peso": 48.7,
@@ -563,7 +563,7 @@
      "ataque": 0.067,
      "defensa": -0.066,
      "neto": 0.001,
-     "peso": 48.8,
+     "peso": 48.7,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -662,19 +662,19 @@
    "local": "Brentford FC",
    "visitante": "Crystal Palace FC",
    "prediccion": {
-    "prob_1": 0.579,
+    "prob_1": 0.578,
     "prob_X": 0.231,
     "prob_2": 0.191,
     "goles_esperados": [
-     2.038,
-     1.106
+     2.039,
+     1.108
     ],
-    "prob_over_2_5": 0.608,
-    "prob_btts": 0.592,
+    "prob_over_2_5": 0.609,
+    "prob_btts": 0.593,
     "marcadores": [
      [
       "1-1",
-      0.107
+      0.1073
      ],
      [
       "2-1",
@@ -682,12 +682,12 @@
      ],
      [
       "2-0",
-      0.0895
+      0.0894
      ]
     ],
     "cuotas_justas": [
      1.73,
-     4.34,
+     4.33,
      5.25
     ],
     "resumen": "Gana Brentford FC (claro favorito, 58%). se esperan goles (+2.5). ambos marcan.",
@@ -696,14 +696,14 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.194,
-     "defensa": 0.127,
+     "defensa": 0.126,
      "neto": 0.321,
      "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.004,
-     "defensa": -0.112,
+     "ataque": -0.003,
+     "defensa": -0.113,
      "neto": -0.116,
      "peso": 48.6,
      "fiable": true
@@ -778,11 +778,11 @@
     "explicacion": "Brentford FC es más fuerte de fondo (neto +0.32 vs -0.12): ataca ~21% más que el promedio, encaja ~12% menos. Brentford FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 2.04 – 1.11; el modelo ve marcando más a Brentford FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "1X",
-     "prob": 0.809,
+     "prob": 0.81,
      "por_que": "Doble oportunidad: cubre que Brentford FC no pierda. El escenario que queda afuera (gane Crystal Palace FC) es el menos probable (19%), así que el mercado se cumple ~81% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.831
+      "prob": 0.832
      },
      "confianza": "alta"
     }
@@ -798,10 +798,10 @@
    "visitante": "Ipswich Town FC",
    "prediccion": {
     "prob_1": 0.844,
-    "prob_X": 0.116,
+    "prob_X": 0.117,
     "prob_2": 0.04,
     "goles_esperados": [
-     2.906,
+     2.907,
      0.551
     ],
     "prob_over_2_5": 0.671,
@@ -809,7 +809,7 @@
     "marcadores": [
      [
       "2-0",
-      0.1331
+      0.133
      ],
      [
       "3-0",
@@ -822,25 +822,25 @@
     ],
     "cuotas_justas": [
      1.19,
-     8.59,
-     25.09
+     8.57,
+     25.22
     ],
     "resumen": "Gana Arsenal FC (claro favorito, 84%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.336,
+     "ataque": 0.337,
      "defensa": 0.589,
-     "neto": 0.925,
-     "peso": 48.5,
+     "neto": 0.926,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.239,
-     "defensa": -0.324,
+     "ataque": -0.238,
+     "defensa": -0.325,
      "neto": -0.563,
-     "peso": 25.1,
+     "peso": 25.0,
      "fiable": true
     },
     "forma_local": {
@@ -911,50 +911,50 @@
    "local": "Sunderland AFC",
    "visitante": "Hull City AFC",
    "prediccion": {
-    "prob_1": 0.26,
-    "prob_X": 0.327,
-    "prob_2": 0.413,
+    "prob_1": 0.259,
+    "prob_X": 0.33,
+    "prob_2": 0.411,
     "goles_esperados": [
-     0.873,
-     1.17
+     0.864,
+     1.156
     ],
-    "prob_over_2_5": 0.335,
-    "prob_btts": 0.415,
+    "prob_over_2_5": 0.329,
+    "prob_btts": 0.41,
     "marcadores": [
      [
-      "1-1",
-      0.1458
+      "0-0",
+      0.1464
      ],
      [
-      "0-0",
-      0.1431
+      "1-1",
+      0.1463
      ],
      [
       "0-1",
-      0.1384
+      0.1394
      ]
     ],
     "cuotas_justas": [
-     3.85,
-     3.06,
-     2.42
+     3.86,
+     3.03,
+     2.43
     ],
     "resumen": "Partido parejo. pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.184,
+     "ataque": -0.183,
      "defensa": 0.117,
      "neto": -0.066,
      "peso": 34.8,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.042,
-     "defensa": 0.359,
-     "neto": 0.401,
-     "peso": 14.2,
+     "ataque": 0.03,
+     "defensa": 0.368,
+     "neto": 0.398,
+     "peso": 15.2,
      "fiable": true
     },
     "forma_local": {
@@ -974,28 +974,28 @@
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 3,
-     "e": 1,
+     "g": 2,
+     "e": 2,
      "p": 1,
-     "gf": 9,
-     "gc": 5,
+     "gf": 7,
+     "gc": 4,
      "racha": [
-      "G",
       "E",
       "G",
       "G",
-      "P"
+      "P",
+      "E"
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Hull City AFC es más fuerte de fondo (neto +0.40 vs -0.07): encaja ~30% menos. Sunderland AFC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 0.87 – 1.17; el modelo ve marcando más a Hull City AFC. Y la forma reciente lo confirma: Hull City AFC llega mejor (3G-1E-1P vs 2G-2E-1P).",
+    "explicacion": "Hull City AFC es más fuerte de fondo (neto +0.40 vs -0.07): encaja ~31% menos. Sunderland AFC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 0.86 – 1.16; el modelo ve marcando más a Hull City AFC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.74,
+     "prob": 0.741,
      "por_que": "Doble oportunidad: cubre que Sunderland AFC no gane. El escenario que queda afuera (gane Sunderland AFC) es el menos probable (26%), así que el mercado se cumple ~74% de las veces.",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.849
+      "prob": 0.853
      },
      "confianza": "alta"
     }
@@ -1011,47 +1011,47 @@
    "visitante": "Coventry City FC",
    "prediccion": {
     "prob_1": 0.761,
-    "prob_X": 0.152,
+    "prob_X": 0.153,
     "prob_2": 0.086,
     "goles_esperados": [
-     2.786,
-     0.89
+     2.779,
+     0.886
     ],
-    "prob_over_2_5": 0.71,
-    "prob_btts": 0.559,
+    "prob_over_2_5": 0.709,
+    "prob_btts": 0.558,
     "marcadores": [
      [
       "2-0",
-      0.0983
+      0.0989
      ],
      [
       "3-0",
-      0.0913
+      0.0916
      ],
      [
       "2-1",
-      0.0875
+      0.0876
      ]
     ],
     "cuotas_justas": [
      1.31,
-     6.57,
-     11.58
+     6.53,
+     11.62
     ],
     "resumen": "Gana Liverpool FC (claro favorito, 76%). se esperan goles (+2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.292,
-     "defensa": 0.202,
-     "neto": 0.494,
-     "peso": 48.6,
+     "ataque": 0.291,
+     "defensa": 0.206,
+     "neto": 0.497,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.147,
-     "defensa": -0.326,
+     "defensa": -0.327,
      "neto": -0.473,
      "peso": 14.2,
      "fiable": true
@@ -1064,11 +1064,11 @@
      "gf": 5,
      "gc": 6,
      "racha": [
-      "E",
       "G",
       "P",
       "E",
-      "G"
+      "G",
+      "E"
      ]
     },
     "forma_visitante": {
@@ -1087,11 +1087,11 @@
      ]
     },
     "cara_a_cara": [],
-    "explicacion": "Liverpool FC es más fuerte de fondo (neto +0.49 vs -0.47): ataca ~34% más que el promedio, encaja ~18% menos. Liverpool FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 2.79 – 0.89; el modelo ve marcando más a Liverpool FC. Y la forma reciente lo confirma: Liverpool FC llega mejor (2G-2E-1P vs 1G-1E-3P).",
+    "explicacion": "Liverpool FC es más fuerte de fondo (neto +0.50 vs -0.47): ataca ~34% más que el promedio, encaja ~19% menos. Liverpool FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 2.78 – 0.89; el modelo ve marcando más a Liverpool FC. Y la forma reciente lo confirma: Liverpool FC llega mejor (2G-2E-1P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "1",
      "prob": 0.761,
-     "por_que": "Liverpool FC es favorito en casa: marca más (2.79 vs 0.89) y es más fuerte de fondo (neto +0.49 vs -0.47). Probabilidad: 76%.",
+     "por_que": "Liverpool FC es favorito en casa: marca más (2.78 vs 0.89) y es más fuerte de fondo (neto +0.50 vs -0.47). Probabilidad: 76%.",
      "alternativa": {
       "mercado": "1X",
       "prob": 0.914
@@ -1110,32 +1110,32 @@
    "visitante": "Fulham FC",
    "prediccion": {
     "prob_1": 0.452,
-    "prob_X": 0.293,
+    "prob_X": 0.294,
     "prob_2": 0.255,
     "goles_esperados": [
-     1.422,
-     1.009
+     1.421,
+     1.01
     ],
-    "prob_over_2_5": 0.438,
+    "prob_over_2_5": 0.439,
     "prob_btts": 0.495,
     "marcadores": [
      [
       "1-1",
-      0.1389
+      0.1394
      ],
      [
       "1-0",
-      0.1123
+      0.1118
      ],
      [
       "0-0",
-      0.1007
+      0.1011
      ]
     ],
     "cuotas_justas": [
      2.21,
-     3.42,
-     3.92
+     3.4,
+     3.93
     ],
     "resumen": "Gana Nottingham Forest FC (ligero favorito, 45%).",
     "confianza": "alta"
@@ -1143,14 +1143,14 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.014,
-     "defensa": 0.112,
+     "defensa": 0.111,
      "neto": 0.098,
      "peso": 48.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.111,
-     "defensa": 0.041,
+     "ataque": -0.11,
+     "defensa": 0.04,
      "neto": -0.071,
      "peso": 49.5,
      "fiable": true
@@ -1225,7 +1225,7 @@
     "explicacion": "Nottingham Forest FC es más fuerte de fondo (neto +0.10 vs -0.07): encaja ~11% menos. Nottingham Forest FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.42 – 1.01; el modelo ve marcando más a Nottingham Forest FC. Y la forma reciente lo confirma: Nottingham Forest FC llega mejor (2G-3E-0P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.562,
+     "prob": 0.561,
      "por_que": "Pocos goles esperados en total (1.42 + 1.01 = 2.43). El modelo ve el partido cerrado (56% al under).",
      "alternativa": {
       "mercado": "1X",
@@ -1280,14 +1280,14 @@
      "ataque": 0.031,
      "defensa": -0.144,
      "neto": -0.113,
-     "peso": 34.8,
+     "peso": 34.7,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.083,
      "defensa": 0.058,
-     "neto": -0.024,
-     "peso": 49.5,
+     "neto": -0.025,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {
@@ -1336,7 +1336,7 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.11 vs -0.02). Levante UD juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.42 – 1.22; el modelo ve marcando más a Levante UD. En forma reciente pinta algo mejor Valencia CF (0G-2E-3P vs 2G-2E-1P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.11 vs -0.03). Levante UD juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.42 – 1.22; el modelo ve marcando más a Levante UD. En forma reciente pinta algo mejor Valencia CF (0G-2E-3P vs 2G-2E-1P en 5).",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.59,
@@ -1360,7 +1360,7 @@
     "prob_2": 0.439,
     "goles_esperados": [
      1.495,
-     1.76
+     1.759
     ],
     "prob_over_2_5": 0.631,
     "prob_btts": 0.644,
@@ -1391,13 +1391,13 @@
      "ataque": 0.097,
      "defensa": -0.004,
      "neto": 0.092,
-     "peso": 43.0,
+     "peso": 42.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.363,
      "defensa": 0.086,
-     "neto": 0.449,
+     "neto": 0.448,
      "peso": 42.9,
      "fiable": true
     },
@@ -1502,7 +1502,7 @@
     "marcadores": [
      [
       "2-1",
-      0.0812
+      0.0813
      ],
      [
       "3-1",
@@ -1604,19 +1604,19 @@
    "local": "AFC Bournemouth",
    "visitante": "Aston Villa FC",
    "prediccion": {
-    "prob_1": 0.375,
+    "prob_1": 0.374,
     "prob_X": 0.268,
     "prob_2": 0.357,
     "goles_esperados": [
      1.501,
-     1.461
+     1.462
     ],
-    "prob_over_2_5": 0.568,
-    "prob_btts": 0.608,
+    "prob_over_2_5": 0.569,
+    "prob_btts": 0.609,
     "marcadores": [
      [
       "1-1",
-      0.1249
+      0.1252
      ],
      [
       "2-1",
@@ -1624,12 +1624,12 @@
      ],
      [
       "1-2",
-      0.0828
+      0.0829
      ]
     ],
     "cuotas_justas": [
      2.67,
-     3.74,
+     3.73,
      2.8
     ],
     "resumen": "Partido parejo. ambos marcan.",
@@ -1637,17 +1637,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.09,
-     "defensa": 0.086,
+     "ataque": 0.091,
+     "defensa": 0.085,
      "neto": 0.176,
      "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.232,
-     "defensa": 0.091,
+     "ataque": 0.233,
+     "defensa": 0.09,
      "neto": 0.323,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {
@@ -1720,11 +1720,11 @@
     "explicacion": "Aston Villa FC es más fuerte de fondo (neto +0.32 vs +0.18): ataca ~26% más que el promedio. AFC Bournemouth juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.50 – 1.46; el modelo ve marcando más a AFC Bournemouth. Y la forma reciente lo confirma: Aston Villa FC llega mejor (4G-1E-0P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
-     "prob": 0.608,
+     "prob": 0.609,
      "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.50 y 1.46. Probabilidad: 61%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.806
+      "prob": 0.807
      },
      "confianza": "alta"
     }
@@ -1755,7 +1755,7 @@
      ],
      [
       "2-1",
-      0.0968
+      0.0969
      ],
      [
       "1-0",
@@ -1775,14 +1775,14 @@
      "ataque": 0.148,
      "defensa": -0.088,
      "neto": 0.06,
-     "peso": 50.4,
+     "peso": 50.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.077,
      "defensa": -0.038,
      "neto": -0.115,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {
@@ -1879,7 +1879,7 @@
     "prob_2": 0.595,
     "goles_esperados": [
      1.067,
-     2.02
+     2.019
     ],
     "prob_over_2_5": 0.596,
     "prob_btts": 0.568,
@@ -1910,13 +1910,13 @@
      "ataque": 0.026,
      "defensa": -0.245,
      "neto": -0.219,
-     "peso": 29.0,
+     "peso": 28.9,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.292,
      "defensa": 0.248,
-     "neto": 0.541,
+     "neto": 0.54,
      "peso": 48.8,
      "fiable": true
     },
@@ -2045,7 +2045,7 @@
      "ataque": 0.832,
      "defensa": 0.331,
      "neto": 1.164,
-     "peso": 50.4,
+     "peso": 50.3,
      "fiable": true
     },
     "forma_local": {
@@ -2111,7 +2111,7 @@
     "explicacion": "FC Barcelona es más fuerte de fondo (neto +1.16 vs +0.03): ataca ~130% más que el promedio, encaja ~28% menos. RCD Espanyol de Barcelona juega en casa (~+27% de ventaja, ya contada). Goles esperados: 0.94 – 2.31; el modelo ve marcando más a FC Barcelona. Y la forma reciente lo confirma: FC Barcelona llega mejor (5G-0E-0P vs 2G-3E-0P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.867,
+     "prob": 0.866,
      "por_que": "Doble oportunidad: cubre que RCD Espanyol de Barcelona no gane. El escenario que queda afuera (gane RCD Espanyol de Barcelona) es el menos probable (13%), así que el mercado se cumple ~87% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
@@ -2137,7 +2137,7 @@
      1.339,
      1.916
     ],
-    "prob_over_2_5": 0.631,
+    "prob_over_2_5": 0.632,
     "prob_btts": 0.631,
     "marcadores": [
      [
@@ -2171,7 +2171,7 @@
     },
     "fuerza_visitante": {
      "ataque": 0.348,
-     "defensa": -0.127,
+     "defensa": -0.128,
      "neto": 0.22,
      "peso": 42.9,
      "fiable": true
@@ -2234,7 +2234,7 @@
     "prob_2": 0.162,
     "goles_esperados": [
      1.761,
-     0.787
+     0.786
     ],
     "prob_over_2_5": 0.468,
     "prob_btts": 0.453,
@@ -2265,14 +2265,14 @@
      "ataque": 0.054,
      "defensa": 0.079,
      "neto": 0.133,
-     "peso": 42.3,
+     "peso": 42.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.359,
      "defensa": -0.121,
      "neto": -0.479,
-     "peso": 38.6,
+     "peso": 38.5,
      "fiable": true
     },
     "forma_local": {
@@ -2377,7 +2377,7 @@
      ],
      [
       "1-0",
-      0.0801
+      0.0802
      ]
     ],
     "cuotas_justas": [
@@ -2393,7 +2393,7 @@
      "ataque": 0.281,
      "defensa": 0.052,
      "neto": 0.333,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -2496,7 +2496,7 @@
     "prob_X": 0.267,
     "prob_2": 0.236,
     "goles_esperados": [
-     1.48,
+     1.481,
      0.934
     ],
     "prob_over_2_5": 0.434,
@@ -2535,7 +2535,7 @@
      "ataque": -0.114,
      "defensa": -0.036,
      "neto": -0.15,
-     "peso": 38.6,
+     "peso": 38.5,
      "fiable": true
     },
     "forma_local": {

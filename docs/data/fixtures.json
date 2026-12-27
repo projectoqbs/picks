@@ -1,26 +1,6 @@
 {
- "actualizado": "2026-12-26T18:35:19+00:00",
+ "actualizado": "2026-12-27T12:26:13+00:00",
  "fixtures": [
-  {
-   "id": 560710,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-26T17:30:00Z",
-   "estado": "IN_PLAY",
-   "jornada": 17,
-   "local": "Hull City AFC",
-   "visitante": "Liverpool FC"
-  },
-  {
-   "id": 560707,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2026-12-26T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 17,
-   "local": "Newcastle United FC",
-   "visitante": "Manchester City FC"
-  },
   {
    "id": 560706,
    "competicion_codigo": "PL",
@@ -620,6 +600,96 @@
    "jornada": 20,
    "local": "Sunderland AFC",
    "visitante": "Liverpool FC"
+  },
+  {
+   "id": 558465,
+   "competicion_codigo": "SA",
+   "competicion": "Serie A",
+   "fecha_utc": "2027-01-06T11:30:00Z",
+   "estado": "TIMED",
+   "jornada": 18,
+   "local": "Juventus FC",
+   "visitante": "Torino FC"
+  },
+  {
+   "id": 558459,
+   "competicion_codigo": "SA",
+   "competicion": "Serie A",
+   "fecha_utc": "2027-01-06T14:00:00Z",
+   "estado": "TIMED",
+   "jornada": 18,
+   "local": "Frosinone Calcio",
+   "visitante": "Bologna FC 1909"
+  },
+  {
+   "id": 558468,
+   "competicion_codigo": "SA",
+   "competicion": "Serie A",
+   "fecha_utc": "2027-01-06T14:00:00Z",
+   "estado": "TIMED",
+   "jornada": 18,
+   "local": "US Lecce",
+   "visitante": "Parma Calcio 1913"
+  },
+  {
+   "id": 558466,
+   "competicion_codigo": "SA",
+   "competicion": "Serie A",
+   "fecha_utc": "2027-01-06T17:00:00Z",
+   "estado": "TIMED",
+   "jornada": 18,
+   "local": "Atalanta BC",
+   "visitante": "Como 1907"
+  },
+  {
+   "id": 560737,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2027-01-06T19:30:00Z",
+   "estado": "TIMED",
+   "jornada": 20,
+   "local": "Fulham FC",
+   "visitante": "Tottenham Hotspur FC"
+  },
+  {
+   "id": 560740,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2027-01-06T19:30:00Z",
+   "estado": "TIMED",
+   "jornada": 20,
+   "local": "Crystal Palace FC",
+   "visitante": "Chelsea FC"
+  },
+  {
+   "id": 560741,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2027-01-06T19:30:00Z",
+   "estado": "TIMED",
+   "jornada": 20,
+   "local": "Ipswich Town FC",
+   "visitante": "Coventry City FC"
+  },
+  {
+   "id": 558467,
+   "competicion_codigo": "SA",
+   "competicion": "Serie A",
+   "fecha_utc": "2027-01-06T19:45:00Z",
+   "estado": "TIMED",
+   "jornada": 18,
+   "local": "SS Lazio",
+   "visitante": "FC Internazionale Milano"
+  },
+  {
+   "id": 560733,
+   "competicion_codigo": "PL",
+   "competicion": "Premier League",
+   "fecha_utc": "2027-01-06T20:15:00Z",
+   "estado": "TIMED",
+   "jornada": 20,
+   "local": "Leeds United FC",
+   "visitante": "Manchester City FC"
   }
  ]
 }

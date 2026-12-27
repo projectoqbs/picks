@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-27",
- "actualizado": "2026-12-26T18:35:21+00:00",
+ "actualizado": "2026-12-27T12:26:16+00:00",
  "partidos": [
   {
    "id": 560706,
@@ -11,12 +11,12 @@
    "local": "Coventry City FC",
    "visitante": "Chelsea FC",
    "prediccion": {
-    "prob_1": 0.203,
+    "prob_1": 0.202,
     "prob_X": 0.215,
     "prob_2": 0.583,
     "goles_esperados": [
-     1.294,
-     2.256
+     1.293,
+     2.258
     ],
     "prob_over_2_5": 0.688,
     "prob_btts": 0.658,
@@ -27,16 +27,16 @@
      ],
      [
       "1-1",
-      0.0923
+      0.0926
      ],
      [
       "0-2",
-      0.0731
+      0.0732
      ]
     ],
     "cuotas_justas": [
-     4.93,
-     4.66,
+     4.95,
+     4.65,
      1.72
     ],
     "resumen": "Gana Chelsea FC (claro favorito, 58%). se esperan goles (+2.5). ambos marcan.",
@@ -45,16 +45,16 @@
    "analisis": {
     "fuerza_local": {
      "ataque": -0.147,
-     "defensa": -0.326,
+     "defensa": -0.327,
      "neto": -0.473,
      "peso": 14.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.255,
+     "ataque": 0.256,
      "defensa": 0.002,
      "neto": 0.258,
-     "peso": 48.6,
+     "peso": 48.5,
      "fiable": true
     },
     "forma_local": {
@@ -91,7 +91,7 @@
     "explicacion": "Chelsea FC es más fuerte de fondo (neto +0.26 vs -0.47): ataca ~29% más que el promedio. Coventry City FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.29 – 2.26; el modelo ve marcando más a Chelsea FC. Y la forma reciente lo confirma: Chelsea FC llega mejor (2G-1E-2P vs 1G-1E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.797,
+     "prob": 0.798,
      "por_que": "Doble oportunidad: cubre que Coventry City FC no gane. El escenario que queda afuera (gane Coventry City FC) es el menos probable (20%), así que el mercado se cumple ~80% de las veces.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
@@ -110,32 +110,32 @@
    "local": "Manchester United FC",
    "visitante": "Nottingham Forest FC",
    "prediccion": {
-    "prob_1": 0.415,
-    "prob_X": 0.271,
+    "prob_1": 0.414,
+    "prob_X": 0.272,
     "prob_2": 0.314,
     "goles_esperados": [
      1.544,
-     1.32
+     1.321
     ],
     "prob_over_2_5": 0.546,
-    "prob_btts": 0.588,
+    "prob_btts": 0.589,
     "marcadores": [
      [
       "1-1",
-      0.128
+      0.1284
      ],
      [
       "2-1",
-      0.0898
+      0.0897
      ],
      [
       "1-2",
-      0.0767
+      0.0768
      ]
     ],
     "cuotas_justas": [
-     2.41,
-     3.69,
+     2.42,
+     3.68,
      3.18
     ],
     "resumen": "Partido parejo. ambos marcan.",
@@ -143,15 +143,15 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.14,
-     "defensa": -0.059,
+     "ataque": 0.141,
+     "defensa": -0.06,
      "neto": 0.081,
-     "peso": 48.6,
+     "peso": 48.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.014,
-     "defensa": 0.112,
+     "defensa": 0.111,
      "neto": 0.098,
      "peso": 48.5,
      "fiable": true
@@ -226,11 +226,11 @@
     "explicacion": "En fuerza de temporada están parejos (neto +0.08 vs +0.10). Manchester United FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.54 – 1.32; el modelo ve marcando más a Manchester United FC. En forma reciente pinta algo mejor Nottingham Forest FC (1G-0E-4P vs 2G-3E-0P en 5).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
-     "prob": 0.588,
+     "prob": 0.589,
      "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.54 y 1.32. Probabilidad: 59%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.791
+      "prob": 0.792
      },
      "confianza": "alta"
     }
@@ -245,31 +245,31 @@
    "local": "Crystal Palace FC",
    "visitante": "Arsenal FC",
    "prediccion": {
-    "prob_1": 0.14,
+    "prob_1": 0.139,
     "prob_X": 0.229,
     "prob_2": 0.632,
     "goles_esperados": [
      0.829,
-     1.975
+     1.977
     ],
-    "prob_over_2_5": 0.531,
-    "prob_btts": 0.495,
+    "prob_over_2_5": 0.532,
+    "prob_btts": 0.496,
     "marcadores": [
      [
       "0-2",
       0.1181
      ],
      [
-      "0-1",
-      0.1096
+      "1-1",
+      0.1094
      ],
      [
-      "1-1",
-      0.1092
+      "0-1",
+      0.1091
      ]
     ],
     "cuotas_justas": [
-     7.17,
+     7.2,
      4.37,
      1.58
     ],
@@ -278,17 +278,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.004,
-     "defensa": -0.112,
+     "ataque": -0.003,
+     "defensa": -0.113,
      "neto": -0.116,
      "peso": 48.6,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.336,
+     "ataque": 0.337,
      "defensa": 0.589,
-     "neto": 0.925,
-     "peso": 48.5,
+     "neto": 0.926,
+     "peso": 48.4,
      "fiable": true
     },
     "forma_local": {
@@ -361,11 +361,11 @@
     "explicacion": "Arsenal FC es más fuerte de fondo (neto +0.93 vs -0.12): ataca ~40% más que el promedio, encaja ~45% menos. Crystal Palace FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 0.83 – 1.98; el modelo ve marcando más a Arsenal FC. Y la forma reciente lo confirma: Arsenal FC llega mejor (2G-3E-0P vs 1G-2E-2P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.86,
+     "prob": 0.861,
      "por_que": "Doble oportunidad: cubre que Crystal Palace FC no gane. El escenario que queda afuera (gane Crystal Palace FC) es el menos probable (14%), así que el mercado se cumple ~86% de las veces.",
      "alternativa": {
-      "mercado": "12",
-      "prob": 0.771
+      "mercado": "Más de 1.5 goles",
+      "prob": 0.78
      },
      "confianza": "alta"
     }
