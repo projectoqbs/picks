@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-29",
- "actualizado": "2026-12-27T12:26:16+00:00",
+ "actualizado": "2026-12-27T18:40:59+00:00",
  "partidos": [
   {
    "id": 560716,
@@ -27,11 +27,11 @@
      ],
      [
       "0-0",
-      0.1396
+      0.1397
      ],
      [
       "1-0",
-      0.1372
+      0.1371
      ]
     ],
     "cuotas_justas": [
@@ -51,9 +51,9 @@
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.0,
+     "ataque": 0.001,
      "defensa": 0.253,
-     "neto": 0.253,
+     "neto": 0.254,
      "peso": 34.7,
      "fiable": true
     },
@@ -114,8 +114,8 @@
     "prob_X": 0.282,
     "prob_2": 0.436,
     "goles_esperados": [
-     1.163,
-     1.496
+     1.164,
+     1.495
     ],
     "prob_over_2_5": 0.496,
     "prob_btts": 0.546,
@@ -126,7 +126,7 @@
      ],
      [
       "0-1",
-      0.092
+      0.0919
      ],
      [
       "1-2",
@@ -136,24 +136,24 @@
     "cuotas_justas": [
      3.54,
      3.55,
-     2.29
+     2.3
     ],
     "resumen": "Gana Brighton & Hove Albion FC (ligero favorito, 44%).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.0,
+     "ataque": 0.001,
      "defensa": 0.052,
-     "neto": 0.052,
+     "neto": 0.053,
      "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.223,
      "defensa": 0.254,
-     "neto": 0.477,
-     "peso": 49.5,
+     "neto": 0.478,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {
@@ -246,8 +246,8 @@
     "prob_X": 0.265,
     "prob_2": 0.535,
     "goles_esperados": [
-     0.958,
-     1.695
+     0.959,
+     1.694
     ],
     "prob_over_2_5": 0.495,
     "prob_btts": 0.515,
@@ -258,15 +258,15 @@
      ],
      [
       "0-1",
-      0.1074
+      0.1073
      ],
      [
       "0-2",
-      0.1012
+      0.1011
      ]
     ],
     "cuotas_justas": [
-     4.99,
+     4.98,
      3.78,
      1.87
     ],
@@ -275,16 +275,16 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.136,
+     "ataque": -0.135,
      "defensa": 0.118,
-     "neto": -0.017,
+     "neto": -0.016,
      "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.414,
+     "ataque": 0.415,
      "defensa": 0.312,
-     "neto": 0.726,
+     "neto": 0.727,
      "peso": 49.5,
      "fiable": true
     },
@@ -355,7 +355,7 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.73 vs -0.02): ataca ~51% más que el promedio, encaja ~27% menos. Everton FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 0.96 – 1.70; el modelo ve marcando más a Manchester City FC. Y la forma reciente lo confirma: Manchester City FC llega mejor (3G-2E-0P vs 0G-1E-4P).",
+    "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.73 vs -0.02): ataca ~51% más que el promedio, encaja ~27% menos. Everton FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 0.96 – 1.69; el modelo ve marcando más a Manchester City FC. Y la forma reciente lo confirma: Manchester City FC llega mejor (3G-2E-0P vs 0G-1E-4P).",
     "recomendacion": {
      "mercado": "X2",
      "prob": 0.799,

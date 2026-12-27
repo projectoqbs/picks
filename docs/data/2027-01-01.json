@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-01",
- "actualizado": "2026-12-27T12:26:16+00:00",
+ "actualizado": "2026-12-27T18:40:59+00:00",
  "partidos": [
   {
    "id": 560724,
@@ -11,15 +11,15 @@
    "local": "Leeds United FC",
    "visitante": "Everton FC",
    "prediccion": {
-    "prob_1": 0.465,
+    "prob_1": 0.466,
     "prob_X": 0.308,
-    "prob_2": 0.227,
+    "prob_2": 0.226,
     "goles_esperados": [
-     1.333,
+     1.334,
      0.855
     ],
     "prob_over_2_5": 0.374,
-    "prob_btts": 0.436,
+    "prob_btts": 0.437,
     "marcadores": [
      [
       "1-1",
@@ -27,33 +27,33 @@
      ],
      [
       "1-0",
-      0.1362
+      0.1361
      ],
      [
       "0-0",
-      0.1256
+      0.1255
      ]
     ],
     "cuotas_justas": [
      2.15,
      3.25,
-     4.41
+     4.42
     ],
     "resumen": "Gana Leeds United FC (ligero favorito, 47%). pocos goles (-2.5).",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.0,
+     "ataque": 0.001,
      "defensa": 0.253,
-     "neto": 0.253,
+     "neto": 0.254,
      "peso": 34.7,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.136,
+     "ataque": -0.135,
      "defensa": 0.118,
-     "neto": -0.017,
+     "neto": -0.016,
      "peso": 49.5,
      "fiable": true
     },
