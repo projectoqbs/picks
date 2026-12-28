@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-01",
- "actualizado": "2026-12-27T18:40:59+00:00",
+ "actualizado": "2026-12-28T15:14:10+00:00",
  "partidos": [
   {
    "id": 560724,
@@ -12,32 +12,32 @@
    "visitante": "Everton FC",
    "prediccion": {
     "prob_1": 0.466,
-    "prob_X": 0.308,
+    "prob_X": 0.309,
     "prob_2": 0.226,
     "goles_esperados": [
-     1.334,
-     0.855
+     1.335,
+     0.854
     ],
     "prob_over_2_5": 0.374,
     "prob_btts": 0.437,
     "marcadores": [
      [
       "1-1",
-      0.1412
+      0.1415
      ],
      [
       "1-0",
-      0.1361
+      0.1357
      ],
      [
       "0-0",
-      0.1255
+      0.1258
      ]
     ],
     "cuotas_justas": [
      2.15,
-     3.25,
-     4.42
+     3.24,
+     4.43
     ],
     "resumen": "Gana Leeds United FC (ligero favorito, 47%). pocos goles (-2.5).",
     "confianza": "alta"
@@ -54,7 +54,7 @@
      "ataque": -0.135,
      "defensa": 0.118,
      "neto": -0.016,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {
@@ -106,11 +106,11 @@
     "explicacion": "Leeds United FC es más fuerte de fondo (neto +0.25 vs -0.02): encaja ~22% menos. Leeds United FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.33 – 0.85; el modelo ve marcando más a Leeds United FC. Y la forma reciente lo confirma: Leeds United FC llega mejor (2G-1E-2P vs 0G-1E-4P).",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.626,
+     "prob": 0.625,
      "por_que": "Pocos goles esperados en total (1.33 + 0.85 = 2.19); la defensa de Leeds United FC aprieta. El modelo ve el partido cerrado (63% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.822
+      "prob": 0.821
      },
      "confianza": "alta"
     }

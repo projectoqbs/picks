@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-29",
- "actualizado": "2026-12-27T18:40:59+00:00",
+ "actualizado": "2026-12-28T15:14:10+00:00",
  "partidos": [
   {
    "id": 560716,
@@ -12,32 +12,32 @@
    "visitante": "Leeds United FC",
    "prediccion": {
     "prob_1": 0.422,
-    "prob_X": 0.324,
-    "prob_2": 0.254,
+    "prob_X": 0.325,
+    "prob_2": 0.253,
     "goles_esperados": [
-     1.2,
+     1.201,
      0.873
     ],
-    "prob_over_2_5": 0.343,
+    "prob_over_2_5": 0.344,
     "prob_btts": 0.421,
     "marcadores": [
      [
       "1-1",
-      0.1456
+      0.146
      ],
      [
       "0-0",
-      0.1397
+      0.1399
      ],
      [
       "1-0",
-      0.1371
+      0.1367
      ]
     ],
     "cuotas_justas": [
      2.37,
-     3.09,
-     3.94
+     3.08,
+     3.95
     ],
     "resumen": "Gana Hull City AFC (ligero favorito, 42%). pocos goles (-2.5).",
     "confianza": "alta"
@@ -45,7 +45,7 @@
    "analisis": {
     "fuerza_local": {
      "ataque": 0.03,
-     "defensa": 0.368,
+     "defensa": 0.367,
      "neto": 0.398,
      "peso": 15.2,
      "fiable": true
@@ -91,11 +91,11 @@
     "explicacion": "Hull City AFC es más fuerte de fondo (neto +0.40 vs +0.25): encaja ~31% menos. Hull City AFC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.20 – 0.87; el modelo ve marcando más a Hull City AFC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
-     "prob": 0.657,
+     "prob": 0.656,
      "por_que": "Pocos goles esperados en total (1.20 + 0.87 = 2.07); la defensa de Hull City AFC aprieta. El modelo ve el partido cerrado (66% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
-      "prob": 0.844
+      "prob": 0.843
      },
      "confianza": "alta"
     }
@@ -110,35 +110,35 @@
    "local": "Tottenham Hotspur FC",
    "visitante": "Brighton & Hove Albion FC",
    "prediccion": {
-    "prob_1": 0.282,
-    "prob_X": 0.282,
-    "prob_2": 0.436,
+    "prob_1": 0.283,
+    "prob_X": 0.283,
+    "prob_2": 0.435,
     "goles_esperados": [
-     1.164,
-     1.495
+     1.165,
+     1.494
     ],
     "prob_over_2_5": 0.496,
-    "prob_btts": 0.546,
+    "prob_btts": 0.547,
     "marcadores": [
      [
       "1-1",
-      0.1346
+      0.135
      ],
      [
       "0-1",
-      0.0919
+      0.0914
      ],
      [
       "1-2",
-      0.0911
+      0.091
      ]
     ],
     "cuotas_justas": [
      3.54,
-     3.55,
+     3.54,
      2.3
     ],
-    "resumen": "Gana Brighton & Hove Albion FC (ligero favorito, 44%).",
+    "resumen": "Gana Brighton & Hove Albion FC (ligero favorito, 43%).",
     "confianza": "alta"
    },
    "analisis": {
@@ -146,11 +146,11 @@
      "ataque": 0.001,
      "defensa": 0.052,
      "neto": 0.053,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.223,
+     "ataque": 0.224,
      "defensa": 0.254,
      "neto": 0.478,
      "peso": 49.4,
@@ -223,10 +223,10 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.48 vs +0.05): ataca ~25% más que el promedio, encaja ~22% menos. Tottenham Hotspur FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.16 – 1.50; el modelo ve marcando más a Brighton & Hove Albion FC. Y la forma reciente lo confirma: Brighton & Hove Albion FC llega mejor (3G-2E-0P vs 1G-2E-2P).",
+    "explicacion": "Brighton & Hove Albion FC es más fuerte de fondo (neto +0.48 vs +0.05): ataca ~25% más que el promedio, encaja ~22% menos. Tottenham Hotspur FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.17 – 1.49; el modelo ve marcando más a Brighton & Hove Albion FC. Y la forma reciente lo confirma: Brighton & Hove Albion FC llega mejor (3G-2E-0P vs 1G-2E-2P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.718,
+     "prob": 0.717,
      "por_que": "Doble oportunidad: cubre que Tottenham Hotspur FC no gane. El escenario que queda afuera (gane Tottenham Hotspur FC) es el menos probable (28%), así que el mercado se cumple ~72% de las veces.",
      "alternativa": null,
      "confianza": "alta"
@@ -243,31 +243,31 @@
    "visitante": "Manchester City FC",
    "prediccion": {
     "prob_1": 0.201,
-    "prob_X": 0.265,
-    "prob_2": 0.535,
+    "prob_X": 0.266,
+    "prob_2": 0.534,
     "goles_esperados": [
-     0.959,
-     1.694
+     0.96,
+     1.693
     ],
     "prob_over_2_5": 0.495,
-    "prob_btts": 0.515,
+    "prob_btts": 0.516,
     "marcadores": [
      [
       "1-1",
-      0.1264
+      0.1268
      ],
      [
       "0-1",
-      0.1073
+      0.1069
      ],
      [
       "0-2",
-      0.1011
+      0.101
      ]
     ],
     "cuotas_justas": [
      4.98,
-     3.78,
+     3.77,
      1.87
     ],
     "resumen": "Gana Manchester City FC (ligero favorito, 53%).",
@@ -278,14 +278,14 @@
      "ataque": -0.135,
      "defensa": 0.118,
      "neto": -0.016,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.415,
      "defensa": 0.312,
      "neto": 0.727,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {

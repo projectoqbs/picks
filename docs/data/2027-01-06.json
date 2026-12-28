@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-06",
- "actualizado": "2026-12-27T18:40:59+00:00",
+ "actualizado": "2026-12-28T15:14:10+00:00",
  "partidos": [
   {
    "id": 558465,
@@ -47,12 +47,12 @@
      "ataque": 0.242,
      "defensa": 0.329,
      "neto": 0.571,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.029,
-     "defensa": -0.048,
+     "defensa": -0.047,
      "neto": -0.076,
      "peso": 48.6,
      "fiable": true
@@ -158,7 +158,7 @@
     "marcadores": [
      [
       "1-1",
-      0.0832
+      0.0833
      ],
      [
       "1-2",
@@ -182,11 +182,11 @@
      "ataque": 0.476,
      "defensa": -0.353,
      "neto": 0.123,
-     "peso": 19.1,
+     "peso": 19.0,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.116,
+     "ataque": 0.115,
      "defensa": 0.157,
      "neto": 0.273,
      "peso": 48.7,
@@ -296,7 +296,7 @@
      "ataque": -0.382,
      "defensa": -0.104,
      "neto": -0.487,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -424,7 +424,7 @@
      "ataque": 0.317,
      "defensa": 0.105,
      "neto": 0.422,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "fuerza_visitante": {
@@ -515,48 +515,48 @@
    "prediccion": {
     "prob_1": 0.367,
     "prob_X": 0.298,
-    "prob_2": 0.336,
+    "prob_2": 0.335,
     "goles_esperados": [
-     1.276,
-     1.211
+     1.277,
+     1.21
     ],
     "prob_over_2_5": 0.453,
-    "prob_btts": 0.519,
+    "prob_btts": 0.52,
     "marcadores": [
      [
       "1-1",
-      0.142
+      0.1424
      ],
      [
       "0-0",
-      0.0967
+      0.097
      ],
      [
       "1-0",
-      0.0926
+      0.0923
      ]
     ],
     "cuotas_justas": [
      2.73,
-     3.36,
-     2.98
+     3.35,
+     2.99
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.11,
+     "ataque": -0.109,
      "defensa": 0.04,
      "neto": -0.069,
-     "peso": 49.4,
+     "peso": 49.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.001,
      "defensa": 0.052,
      "neto": 0.053,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {
@@ -645,64 +645,64 @@
    "local": "Crystal Palace FC",
    "visitante": "Chelsea FC",
    "prediccion": {
-    "prob_1": 0.304,
-    "prob_X": 0.246,
-    "prob_2": 0.45,
+    "prob_1": 0.308,
+    "prob_X": 0.248,
+    "prob_2": 0.444,
     "goles_esperados": [
-     1.489,
-     1.838
+     1.494,
+     1.817
     ],
-    "prob_over_2_5": 0.646,
-    "prob_btts": 0.661,
+    "prob_over_2_5": 0.643,
+    "prob_btts": 0.66,
     "marcadores": [
      [
       "1-1",
-      0.1086
+      0.1097
      ],
      [
       "1-2",
-      0.0903
+      0.09
      ],
      [
       "2-1",
-      0.0731
+      0.074
      ]
     ],
     "cuotas_justas": [
-     3.29,
-     4.06,
-     2.22
+     3.24,
+     4.03,
+     2.25
     ],
-    "resumen": "Gana Chelsea FC (ligero favorito, 45%). se esperan goles (+2.5). ambos marcan.",
+    "resumen": "Gana Chelsea FC (ligero favorito, 44%). se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.002,
-     "defensa": -0.113,
-     "neto": -0.115,
-     "peso": 48.5,
+     "ataque": 0.0,
+     "defensa": -0.102,
+     "neto": -0.102,
+     "peso": 49.5,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.265,
      "defensa": 0.005,
      "neto": 0.27,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
      "g": 1,
-     "e": 2,
-     "p": 2,
-     "gf": 10,
-     "gc": 11,
+     "e": 3,
+     "p": 1,
+     "gf": 9,
+     "gc": 9,
      "racha": [
-      "P",
       "P",
       "E",
       "G",
+      "E",
       "E"
      ]
     },
@@ -758,14 +758,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Chelsea FC es más fuerte de fondo (neto +0.27 vs -0.12): ataca ~30% más que el promedio. Crystal Palace FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.49 – 1.84; el modelo ve marcando más a Chelsea FC. Y la forma reciente lo confirma: Chelsea FC llega mejor (3G-1E-1P vs 1G-2E-2P).",
+    "explicacion": "Chelsea FC es más fuerte de fondo (neto +0.27 vs -0.10): ataca ~30% más que el promedio. Crystal Palace FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.49 – 1.82; el modelo ve marcando más a Chelsea FC. Y la forma reciente lo confirma: Chelsea FC llega mejor (3G-1E-1P vs 1G-3E-1P).",
     "recomendacion": {
-     "mercado": "X2",
-     "prob": 0.696,
-     "por_que": "Doble oportunidad: cubre que Crystal Palace FC no gane. El escenario que queda afuera (gane Crystal Palace FC) es el menos probable (30%), así que el mercado se cumple ~70% de las veces.",
+     "mercado": "Ambos marcan: Sí",
+     "prob": 0.66,
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.49 y 1.82. Probabilidad: 66%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.855
+      "prob": 0.854
      },
      "confianza": "alta"
     }
@@ -781,47 +781,47 @@
    "visitante": "Coventry City FC",
    "prediccion": {
     "prob_1": 0.412,
-    "prob_X": 0.257,
-    "prob_2": 0.331,
+    "prob_X": 0.258,
+    "prob_2": 0.33,
     "goles_esperados": [
-     1.674,
-     1.486
+     1.676,
+     1.485
     ],
     "prob_over_2_5": 0.612,
     "prob_btts": 0.64,
     "marcadores": [
      [
       "1-1",
-      0.1166
+      0.1169
      ],
      [
       "2-1",
-      0.0883
+      0.0884
      ],
      [
       "1-2",
-      0.0784
+      0.0783
      ]
     ],
     "cuotas_justas": [
      2.43,
-     3.89,
-     3.02
+     3.88,
+     3.03
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.238,
-     "defensa": -0.325,
+     "ataque": -0.237,
+     "defensa": -0.326,
      "neto": -0.563,
      "peso": 25.0,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.16,
-     "defensa": -0.347,
+     "defensa": -0.348,
      "neto": -0.508,
      "peso": 15.2,
      "fiable": true
@@ -865,11 +865,11 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.56 vs -0.51). Ipswich Town FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.67 – 1.49; el modelo ve marcando más a Ipswich Town FC. En forma reciente pinta algo mejor Coventry City FC (0G-1E-4P vs 1G-1E-3P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.56 vs -0.51). Ipswich Town FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.68 – 1.49; el modelo ve marcando más a Ipswich Town FC. En forma reciente pinta algo mejor Coventry City FC (0G-1E-4P vs 1G-1E-3P en 5).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
      "prob": 0.64,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.67 y 1.49. Probabilidad: 64%.",
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.68 y 1.49. Probabilidad: 64%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
       "prob": 0.835
@@ -899,7 +899,7 @@
     "marcadores": [
      [
       "1-1",
-      0.0963
+      0.0962
      ],
      [
       "1-2",
@@ -923,14 +923,14 @@
      "ataque": 0.264,
      "defensa": 0.21,
      "neto": 0.474,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.684,
      "defensa": 0.183,
      "neto": 0.867,
-     "peso": 48.7,
+     "peso": 48.6,
      "fiable": true
     },
     "forma_local": {
@@ -1023,22 +1023,22 @@
    "visitante": "Manchester City FC",
    "prediccion": {
     "prob_1": 0.268,
-    "prob_X": 0.285,
-    "prob_2": 0.447,
+    "prob_X": 0.286,
+    "prob_2": 0.446,
     "goles_esperados": [
-     1.098,
+     1.1,
      1.48
     ],
     "prob_over_2_5": 0.476,
-    "prob_btts": 0.528,
+    "prob_btts": 0.529,
     "marcadores": [
      [
       "1-1",
-      0.1363
+      0.1367
      ],
      [
       "0-1",
-      0.0993
+      0.0988
      ],
      [
       "1-2",
@@ -1065,7 +1065,7 @@
      "ataque": 0.415,
      "defensa": 0.312,
      "neto": 0.727,
-     "peso": 49.5,
+     "peso": 49.4,
      "fiable": true
     },
     "forma_local": {
