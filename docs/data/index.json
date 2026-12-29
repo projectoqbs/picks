@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T15:14:10+00:00",
+ "actualizado": "2026-12-29T14:19:19+00:00",
  "dias": [
   "2026-12-29",
   "2026-12-30",
@@ -9,7 +9,8 @@
   "2027-01-04",
   "2027-01-05",
   "2027-01-06",
-  "2027-01-07"
+  "2027-01-07",
+  "2027-01-08"
  ],
  "competiciones": [
   {
@@ -57,7 +58,12 @@
    "codigo": "FL1",
    "nombre": "Ligue 1",
    "archivo": "tabla_FL1.json"
+  },
+  {
+   "codigo": "BL1",
+   "nombre": "Bundesliga",
+   "archivo": "tabla_BL1.json"
   }
  ],
- "total_partidos": 69
+ "total_partidos": 71
 }

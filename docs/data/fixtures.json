@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T15:14:08+00:00",
+ "actualizado": "2026-12-29T14:19:17+00:00",
  "fixtures": [
   {
    "id": 560716,
@@ -690,6 +690,26 @@
    "jornada": 20,
    "local": "Manchester United FC",
    "visitante": "Newcastle United FC"
+  },
+  {
+   "id": 565908,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2027-01-08T19:30:00Z",
+   "estado": "TIMED",
+   "jornada": 15,
+   "local": "Borussia Dortmund",
+   "visitante": "1. FSV Mainz 05"
+  },
+  {
+   "id": 564809,
+   "competicion_codigo": "PD",
+   "competicion": "La Liga",
+   "fecha_utc": "2027-01-08T20:00:00Z",
+   "estado": "TIMED",
+   "jornada": 19,
+   "local": "Elche CF",
+   "visitante": "Getafe CF"
   }
  ]
 }

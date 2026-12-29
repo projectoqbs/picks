@@ -1,0 +1,255 @@
+{
+ "fecha": "2027-01-08",
+ "actualizado": "2026-12-29T14:19:19+00:00",
+ "partidos": [
+  {
+   "id": 565908,
+   "competicion": "Bundesliga",
+   "competicion_codigo": "BL1",
+   "fecha_utc": "2027-01-08T19:30:00Z",
+   "jornada": 15,
+   "local": "Borussia Dortmund",
+   "visitante": "1. FSV Mainz 05",
+   "prediccion": {
+    "prob_1": 0.648,
+    "prob_X": 0.207,
+    "prob_2": 0.145,
+    "goles_esperados": [
+     2.157,
+     0.931
+    ],
+    "prob_over_2_5": 0.596,
+    "prob_btts": 0.542,
+    "marcadores": [
+     [
+      "2-0",
+      0.1061
+     ],
+     [
+      "2-1",
+      0.0988
+     ],
+     [
+      "1-1",
+      0.0977
+     ]
+    ],
+    "cuotas_justas": [
+     1.54,
+     4.83,
+     6.89
+    ],
+    "resumen": "Gana Borussia Dortmund (claro favorito, 65%). se esperan goles (+2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.239,
+     "defensa": 0.401,
+     "neto": 0.64,
+     "peso": 43.1,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.025,
+     "defensa": 0.009,
+     "neto": 0.034,
+     "peso": 43.1,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 3,
+     "e": 0,
+     "p": 2,
+     "gf": 7,
+     "gc": 6,
+     "racha": [
+      "G",
+      "P",
+      "G",
+      "G",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 9,
+     "gc": 11,
+     "racha": [
+      "P",
+      "G",
+      "G",
+      "P",
+      "E"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-02-13",
+      "local": "Borussia Dortmund",
+      "visitante": "1. FSV Mainz 05",
+      "goles_local": 4,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-09-27",
+      "local": "1. FSV Mainz 05",
+      "visitante": "Borussia Dortmund",
+      "goles_local": 0,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2025-03-30",
+      "local": "Borussia Dortmund",
+      "visitante": "1. FSV Mainz 05",
+      "goles_local": 3,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-11-09",
+      "local": "1. FSV Mainz 05",
+      "visitante": "Borussia Dortmund",
+      "goles_local": 3,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-05-11",
+      "local": "1. FSV Mainz 05",
+      "visitante": "Borussia Dortmund",
+      "goles_local": 3,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Borussia Dortmund es más fuerte de fondo (neto +0.64 vs +0.03): ataca ~27% más que el promedio, encaja ~33% menos. Borussia Dortmund juega en casa (~+26% de ventaja, ya contada). Goles esperados: 2.16 – 0.93; el modelo ve marcando más a Borussia Dortmund. Y la forma reciente lo confirma: Borussia Dortmund llega mejor (3G-0E-2P vs 2G-1E-2P).",
+    "recomendacion": {
+     "mercado": "1",
+     "prob": 0.648,
+     "por_que": "Borussia Dortmund es favorito en casa: marca más (2.16 vs 0.93) y es más fuerte de fondo (neto +0.64 vs +0.03). Probabilidad: 65%.",
+     "alternativa": {
+      "mercado": "1X",
+      "prob": 0.855
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 564809,
+   "competicion": "La Liga",
+   "competicion_codigo": "PD",
+   "fecha_utc": "2027-01-08T20:00:00Z",
+   "jornada": 19,
+   "local": "Elche CF",
+   "visitante": "Getafe CF",
+   "prediccion": {
+    "prob_1": 0.439,
+    "prob_X": 0.323,
+    "prob_2": 0.238,
+    "goles_esperados": [
+     1.145,
+     0.764
+    ],
+    "prob_over_2_5": 0.299,
+    "prob_btts": 0.371,
+    "marcadores": [
+     [
+      "1-0",
+      0.1627
+     ],
+     [
+      "0-0",
+      0.1551
+     ],
+     [
+      "1-1",
+      0.1366
+     ]
+    ],
+    "cuotas_justas": [
+     2.28,
+     3.1,
+     4.21
+    ],
+    "resumen": "Gana Elche CF (ligero favorito, 44%). pocos goles (-2.5).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.037,
+     "defensa": -0.04,
+     "neto": -0.077,
+     "peso": 34.5,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": -0.449,
+     "defensa": 0.207,
+     "neto": -0.242,
+     "peso": 49.2,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 0,
+     "e": 2,
+     "p": 3,
+     "gf": 3,
+     "gc": 8,
+     "racha": [
+      "E",
+      "P",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 1,
+     "e": 1,
+     "p": 3,
+     "gf": 1,
+     "gc": 8,
+     "racha": [
+      "P",
+      "E",
+      "P",
+      "P",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-05-17",
+      "local": "Elche CF",
+      "visitante": "Getafe CF",
+      "goles_local": 1,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-11-28",
+      "local": "Getafe CF",
+      "visitante": "Elche CF",
+      "goles_local": 1,
+      "goles_visitante": 0
+     }
+    ],
+    "explicacion": "Elche CF es más fuerte de fondo (neto -0.08 vs -0.24): es más completo en general. Elche CF juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.15 – 0.76; el modelo ve marcando más a Elche CF. Pero ojo: en forma reciente Getafe CF llega mejor que Elche CF, así que puede estar más cerca de lo que dice el neto.",
+    "recomendacion": {
+     "mercado": "Menos de 2.5 goles",
+     "prob": 0.701,
+     "por_que": "Pocos goles esperados en total (1.15 + 0.76 = 1.91); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (70% al under).",
+     "alternativa": {
+      "mercado": "Menos de 3.5 goles",
+      "prob": 0.873
+     },
+     "confianza": "alta"
+    }
+   }
+  }
+ ]
+}
