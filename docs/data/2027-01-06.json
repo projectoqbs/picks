@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-06",
- "actualizado": "2026-12-29T14:19:19+00:00",
+ "actualizado": "2026-12-30T13:29:17+00:00",
  "partidos": [
   {
    "id": 558465,
@@ -23,7 +23,7 @@
     "marcadores": [
      [
       "1-0",
-      0.1321
+      0.1322
      ],
      [
       "2-0",
@@ -47,14 +47,14 @@
      "ataque": 0.242,
      "defensa": 0.328,
      "neto": 0.571,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.029,
      "defensa": -0.048,
      "neto": -0.076,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "forma_local": {
@@ -151,14 +151,14 @@
     "prob_2": 0.403,
     "goles_esperados": [
      1.833,
-     1.886
+     1.885
     ],
     "prob_over_2_5": 0.718,
     "prob_btts": 0.712,
     "marcadores": [
      [
       "1-1",
-      0.0832
+      0.0833
      ],
      [
       "1-2",
@@ -188,8 +188,8 @@
     "fuerza_visitante": {
      "ataque": 0.115,
      "defensa": 0.157,
-     "neto": 0.273,
-     "peso": 48.6,
+     "neto": 0.272,
+     "peso": 48.5,
      "fiable": true
     },
     "forma_local": {
@@ -296,14 +296,14 @@
      "ataque": -0.382,
      "defensa": -0.104,
      "neto": -0.487,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.341,
      "defensa": -0.038,
      "neto": -0.378,
-     "peso": 43.6,
+     "peso": 43.5,
      "fiable": true
     },
     "forma_local": {
@@ -424,14 +424,14 @@
      "ataque": 0.317,
      "defensa": 0.105,
      "neto": 0.422,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.254,
      "defensa": 0.368,
      "neto": 0.622,
-     "peso": 43.6,
+     "peso": 43.5,
      "fiable": true
     },
     "forma_local": {
@@ -513,50 +513,50 @@
    "local": "Fulham FC",
    "visitante": "Tottenham Hotspur FC",
    "prediccion": {
-    "prob_1": 0.367,
-    "prob_X": 0.298,
-    "prob_2": 0.335,
+    "prob_1": 0.362,
+    "prob_X": 0.302,
+    "prob_2": 0.336,
     "goles_esperados": [
-     1.277,
-     1.21
+     1.263,
+     1.209
     ],
-    "prob_over_2_5": 0.453,
-    "prob_btts": 0.52,
+    "prob_over_2_5": 0.449,
+    "prob_btts": 0.518,
     "marcadores": [
      [
       "1-1",
-      0.1424
+      0.1442
      ],
      [
       "0-0",
-      0.097
+      0.0997
      ],
      [
       "1-0",
-      0.0923
+      0.0913
      ]
     ],
     "cuotas_justas": [
-     2.73,
-     3.35,
-     2.99
+     2.76,
+     3.31,
+     2.98
     ],
     "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.109,
-     "defensa": 0.04,
-     "neto": -0.069,
-     "peso": 49.3,
+     "ataque": -0.11,
+     "defensa": 0.046,
+     "neto": -0.065,
+     "peso": 49.2,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.001,
-     "defensa": 0.052,
-     "neto": 0.053,
-     "peso": 49.3,
+     "ataque": -0.002,
+     "defensa": 0.064,
+     "neto": 0.062,
+     "peso": 50.2,
      "fiable": true
     },
     "forma_local": {
@@ -583,10 +583,10 @@
      "gc": 6,
      "racha": [
       "E",
-      "E",
       "P",
       "P",
-      "G"
+      "G",
+      "E"
      ]
     },
     "cara_a_cara": [
@@ -626,12 +626,15 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Tottenham Hotspur FC es más fuerte de fondo (neto +0.05 vs -0.07): es más completo en general. Fulham FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.28 – 1.21; el modelo ve marcando más a Fulham FC. Y la forma reciente lo confirma: Tottenham Hotspur FC llega mejor (1G-2E-2P vs 0G-2E-3P).",
+    "explicacion": "Tottenham Hotspur FC es más fuerte de fondo (neto +0.06 vs -0.07): es más completo en general. Fulham FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.26 – 1.21; el modelo ve marcando más a Fulham FC. Y la forma reciente lo confirma: Tottenham Hotspur FC llega mejor (1G-2E-2P vs 0G-2E-3P).",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.633,
-     "por_que": "Doble oportunidad: cubre que Fulham FC no gane. El escenario que queda afuera (gane Fulham FC) es el menos probable (37%), así que el mercado se cumple ~63% de las veces.",
-     "alternativa": null,
+     "prob": 0.638,
+     "por_que": "Doble oportunidad: cubre que Fulham FC no gane. El escenario que queda afuera (gane Fulham FC) es el menos probable (36%), así que el mercado se cumple ~64% de las veces.",
+     "alternativa": {
+      "mercado": "Menos de 2.5 goles",
+      "prob": 0.551
+     },
      "confianza": "alta"
     }
    }
@@ -645,32 +648,32 @@
    "local": "Crystal Palace FC",
    "visitante": "Chelsea FC",
    "prediccion": {
-    "prob_1": 0.308,
-    "prob_X": 0.248,
-    "prob_2": 0.444,
+    "prob_1": 0.305,
+    "prob_X": 0.25,
+    "prob_2": 0.445,
     "goles_esperados": [
-     1.494,
-     1.817
+     1.491,
+     1.823
     ],
     "prob_over_2_5": 0.643,
-    "prob_btts": 0.66,
+    "prob_btts": 0.661,
     "marcadores": [
      [
       "1-1",
-      0.1097
+      0.1106
      ],
      [
       "1-2",
-      0.09
+      0.0901
      ],
      [
       "2-1",
-      0.074
+      0.0737
      ]
     ],
     "cuotas_justas": [
-     3.24,
-     4.03,
+     3.27,
+     4.0,
      2.25
     ],
     "resumen": "Gana Chelsea FC (ligero favorito, 44%). se esperan goles (+2.5). ambos marcan.",
@@ -678,17 +681,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.0,
-     "defensa": -0.102,
-     "neto": -0.102,
-     "peso": 49.4,
+     "ataque": 0.001,
+     "defensa": -0.098,
+     "neto": -0.097,
+     "peso": 49.3,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.265,
-     "defensa": 0.005,
-     "neto": 0.27,
-     "peso": 49.3,
+     "defensa": 0.009,
+     "neto": 0.275,
+     "peso": 49.2,
      "fiable": true
     },
     "forma_local": {
@@ -758,14 +761,14 @@
       "goles_visitante": 1
      }
     ],
-    "explicacion": "Chelsea FC es más fuerte de fondo (neto +0.27 vs -0.10): ataca ~30% más que el promedio. Crystal Palace FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.49 – 1.82; el modelo ve marcando más a Chelsea FC. Y la forma reciente lo confirma: Chelsea FC llega mejor (3G-1E-1P vs 1G-3E-1P).",
+    "explicacion": "Chelsea FC es más fuerte de fondo (neto +0.28 vs -0.10): ataca ~30% más que el promedio. Crystal Palace FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.49 – 1.82; el modelo ve marcando más a Chelsea FC. Y la forma reciente lo confirma: Chelsea FC llega mejor (3G-1E-1P vs 1G-3E-1P).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
-     "prob": 0.66,
+     "prob": 0.661,
      "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.49 y 1.82. Probabilidad: 66%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.853
+      "prob": 0.855
      },
      "confianza": "alta"
     }
@@ -780,32 +783,32 @@
    "local": "Ipswich Town FC",
    "visitante": "Coventry City FC",
    "prediccion": {
-    "prob_1": 0.412,
-    "prob_X": 0.258,
+    "prob_1": 0.409,
+    "prob_X": 0.261,
     "prob_2": 0.33,
     "goles_esperados": [
-     1.675,
-     1.485
+     1.665,
+     1.482
     ],
-    "prob_over_2_5": 0.612,
-    "prob_btts": 0.64,
+    "prob_over_2_5": 0.609,
+    "prob_btts": 0.639,
     "marcadores": [
      [
       "1-1",
-      0.1169
+      0.1186
      ],
      [
       "2-1",
-      0.0884
+      0.0883
      ],
      [
       "1-2",
-      0.0783
+      0.0786
      ]
     ],
     "cuotas_justas": [
-     2.43,
-     3.88,
+     2.44,
+     3.84,
      3.03
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
@@ -813,17 +816,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": -0.237,
-     "defensa": -0.326,
-     "neto": -0.563,
+     "ataque": -0.24,
+     "defensa": -0.323,
+     "neto": -0.562,
      "peso": 24.9,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": -0.16,
-     "defensa": -0.348,
-     "neto": -0.508,
-     "peso": 15.2,
+     "ataque": -0.167,
+     "defensa": -0.342,
+     "neto": -0.509,
+     "peso": 15.1,
      "fiable": true
     },
     "forma_local": {
@@ -865,14 +868,14 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "En fuerza de temporada están parejos (neto -0.56 vs -0.51). Ipswich Town FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.68 – 1.49; el modelo ve marcando más a Ipswich Town FC. En forma reciente pinta algo mejor Coventry City FC (0G-1E-4P vs 1G-1E-3P en 5).",
+    "explicacion": "En fuerza de temporada están parejos (neto -0.56 vs -0.51). Ipswich Town FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.67 – 1.48; el modelo ve marcando más a Ipswich Town FC. En forma reciente pinta algo mejor Coventry City FC (0G-1E-4P vs 1G-1E-3P en 5).",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
-     "prob": 0.64,
-     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.68 y 1.49. Probabilidad: 64%.",
+     "prob": 0.639,
+     "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.67 y 1.48. Probabilidad: 64%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.835
+      "prob": 0.834
      },
      "confianza": "alta"
     }
@@ -923,14 +926,14 @@
      "ataque": 0.264,
      "defensa": 0.21,
      "neto": 0.474,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.684,
      "defensa": 0.183,
      "neto": 0.867,
-     "peso": 48.5,
+     "peso": 48.4,
      "fiable": true
     },
     "forma_local": {
@@ -1022,80 +1025,80 @@
    "local": "Leeds United FC",
    "visitante": "Manchester City FC",
    "prediccion": {
-    "prob_1": 0.268,
-    "prob_X": 0.286,
-    "prob_2": 0.446,
+    "prob_1": 0.294,
+    "prob_X": 0.291,
+    "prob_2": 0.415,
     "goles_esperados": [
-     1.1,
-     1.48
+     1.17,
+     1.429
     ],
-    "prob_over_2_5": 0.476,
-    "prob_btts": 0.529,
+    "prob_over_2_5": 0.481,
+    "prob_btts": 0.539,
     "marcadores": [
      [
       "1-1",
-      0.1367
+      0.139
      ],
      [
       "0-1",
-      0.0988
+      0.0915
      ],
      [
-      "1-2",
-      0.0913
+      "0-0",
+      0.0891
      ]
     ],
     "cuotas_justas": [
-     3.73,
-     3.5,
-     2.24
+     3.4,
+     3.44,
+     2.41
     ],
-    "resumen": "Gana Manchester City FC (ligero favorito, 45%).",
+    "resumen": "Partido parejo.",
     "confianza": "alta"
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.001,
-     "defensa": 0.253,
-     "neto": 0.254,
-     "peso": 34.6,
+     "ataque": 0.081,
+     "defensa": 0.279,
+     "neto": 0.36,
+     "peso": 35.5,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.415,
-     "defensa": 0.312,
-     "neto": 0.727,
-     "peso": 49.4,
+     "ataque": 0.399,
+     "defensa": 0.332,
+     "neto": 0.731,
+     "peso": 50.3,
      "fiable": true
     },
     "forma_local": {
      "pj": 5,
-     "g": 2,
+     "g": 3,
      "e": 1,
-     "p": 2,
-     "gf": 5,
-     "gc": 5,
+     "p": 1,
+     "gf": 10,
+     "gc": 3,
      "racha": [
-      "P",
       "G",
       "E",
       "G",
-      "P"
+      "P",
+      "G"
      ]
     },
     "forma_visitante": {
      "pj": 5,
-     "g": 3,
-     "e": 2,
+     "g": 2,
+     "e": 3,
      "p": 0,
-     "gf": 10,
+     "gf": 8,
      "gc": 6,
      "racha": [
-      "G",
       "E",
       "E",
       "G",
-      "G"
+      "G",
+      "E"
      ]
     },
     "cara_a_cara": [
@@ -1121,11 +1124,11 @@
       "goles_visitante": 2
      }
     ],
-    "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.73 vs +0.25): ataca ~51% más que el promedio, encaja ~27% menos. Leeds United FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.10 – 1.48; el modelo ve marcando más a Manchester City FC. Y la forma reciente lo confirma: Manchester City FC llega mejor (3G-2E-0P vs 2G-1E-2P).",
+    "explicacion": "Manchester City FC es más fuerte de fondo (neto +0.73 vs +0.36): ataca ~49% más que el promedio, encaja ~28% menos. Leeds United FC juega en casa (~+19% de ventaja, ya contada). Goles esperados: 1.17 – 1.43; el modelo ve marcando más a Manchester City FC. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
     "recomendacion": {
      "mercado": "X2",
-     "prob": 0.732,
-     "por_que": "Doble oportunidad: cubre que Leeds United FC no gane. El escenario que queda afuera (gane Leeds United FC) es el menos probable (27%), así que el mercado se cumple ~73% de las veces.",
+     "prob": 0.706,
+     "por_que": "Doble oportunidad: cubre que Leeds United FC no gane. El escenario que queda afuera (gane Leeds United FC) es el menos probable (29%), así que el mercado se cumple ~71% de las veces.",
      "alternativa": null,
      "confianza": "alta"
     }
