@@ -1,0 +1,392 @@
+{
+ "fecha": "2027-01-11",
+ "actualizado": "2027-01-01T14:16:11+00:00",
+ "partidos": [
+  {
+   "id": 558456,
+   "competicion": "Serie A",
+   "competicion_codigo": "SA",
+   "fecha_utc": "2027-01-11T17:30:00Z",
+   "jornada": 19,
+   "local": "Cagliari Calcio",
+   "visitante": "US Sassuolo Calcio",
+   "prediccion": {
+    "prob_1": 0.377,
+    "prob_X": 0.264,
+    "prob_2": 0.358,
+    "goles_esperados": [
+     1.301,
+     1.261
+    ],
+    "prob_over_2_5": 0.472,
+    "prob_btts": 0.521,
+    "marcadores": [
+     [
+      "1-1",
+      0.1256
+     ],
+     [
+      "1-0",
+      0.1013
+     ],
+     [
+      "0-1",
+      0.0982
+     ]
+    ],
+    "cuotas_justas": [
+     2.65,
+     3.78,
+     2.79
+    ],
+    "resumen": "Partido parejo.",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.225,
+     "defensa": -0.029,
+     "neto": -0.253,
+     "peso": 48.2,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.038,
+     "defensa": -0.201,
+     "neto": -0.163,
+     "peso": 38.5,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 0,
+     "e": 1,
+     "p": 4,
+     "gf": 1,
+     "gc": 7,
+     "racha": [
+      "P",
+      "P",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 6,
+     "gc": 5,
+     "racha": [
+      "P",
+      "E",
+      "P",
+      "G",
+      "G"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-04-04",
+      "local": "US Sassuolo Calcio",
+      "visitante": "Cagliari Calcio",
+      "goles_local": 2,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-10-30",
+      "local": "Cagliari Calcio",
+      "visitante": "US Sassuolo Calcio",
+      "goles_local": 1,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-05-19",
+      "local": "US Sassuolo Calcio",
+      "visitante": "Cagliari Calcio",
+      "goles_local": 0,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2023-12-11",
+      "local": "Cagliari Calcio",
+      "visitante": "US Sassuolo Calcio",
+      "goles_local": 2,
+      "goles_visitante": 1
+     }
+    ],
+    "explicacion": "En fuerza de temporada están parejos (neto -0.25 vs -0.16). Cagliari Calcio juega en casa (~+13% de ventaja, ya contada). Goles esperados: 1.30 – 1.26; el modelo ve marcando más a Cagliari Calcio. En forma reciente pinta algo mejor US Sassuolo Calcio (0G-1E-4P vs 2G-1E-2P en 5).",
+    "recomendacion": {
+     "mercado": "X2",
+     "prob": 0.623,
+     "por_que": "Doble oportunidad: cubre que Cagliari Calcio no gane. El escenario que queda afuera (gane Cagliari Calcio) es el menos probable (38%), así que el mercado se cumple ~62% de las veces.",
+     "alternativa": null,
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 558450,
+   "competicion": "Serie A",
+   "competicion_codigo": "SA",
+   "fecha_utc": "2027-01-11T19:45:00Z",
+   "jornada": 19,
+   "local": "Udinese Calcio",
+   "visitante": "SSC Napoli",
+   "prediccion": {
+    "prob_1": 0.22,
+    "prob_X": 0.255,
+    "prob_2": 0.526,
+    "goles_esperados": [
+     0.897,
+     1.545
+    ],
+    "prob_over_2_5": 0.441,
+    "prob_btts": 0.465,
+    "marcadores": [
+     [
+      "0-1",
+      0.1353
+     ],
+     [
+      "1-1",
+      0.1197
+     ],
+     [
+      "0-2",
+      0.1039
+     ]
+    ],
+    "cuotas_justas": [
+     4.56,
+     3.93,
+     1.9
+    ],
+    "resumen": "Gana SSC Napoli (ligero favorito, 53%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": -0.072,
+     "defensa": -0.099,
+     "neto": -0.17,
+     "peso": 48.2,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.17,
+     "defensa": 0.325,
+     "neto": 0.495,
+     "peso": 48.2,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 2,
+     "e": 1,
+     "p": 2,
+     "gf": 6,
+     "gc": 8,
+     "racha": [
+      "E",
+      "G",
+      "P",
+      "P",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 1,
+     "e": 3,
+     "p": 1,
+     "gf": 4,
+     "gc": 4,
+     "racha": [
+      "G",
+      "E",
+      "P",
+      "E",
+      "E"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-05-24",
+      "local": "SSC Napoli",
+      "visitante": "Udinese Calcio",
+      "goles_local": 1,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-12-14",
+      "local": "Udinese Calcio",
+      "visitante": "SSC Napoli",
+      "goles_local": 1,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2025-02-09",
+      "local": "SSC Napoli",
+      "visitante": "Udinese Calcio",
+      "goles_local": 1,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2024-12-14",
+      "local": "Udinese Calcio",
+      "visitante": "SSC Napoli",
+      "goles_local": 1,
+      "goles_visitante": 3
+     },
+     {
+      "fecha": "2024-05-06",
+      "local": "Udinese Calcio",
+      "visitante": "SSC Napoli",
+      "goles_local": 1,
+      "goles_visitante": 1
+     }
+    ],
+    "explicacion": "SSC Napoli es más fuerte de fondo (neto +0.49 vs -0.17): ataca ~19% más que el promedio, encaja ~28% menos. Udinese Calcio juega en casa (~+13% de ventaja, ya contada). Goles esperados: 0.90 – 1.54; el modelo ve marcando más a SSC Napoli. En los últimos 5 van parejos, así que la ventaja viene de la calidad de temporada, no del momento.",
+    "recomendacion": {
+     "mercado": "X2",
+     "prob": 0.78,
+     "por_que": "Doble oportunidad: cubre que Udinese Calcio no gane. El escenario que queda afuera (gane Udinese Calcio) es el menos probable (22%), así que el mercado se cumple ~78% de las veces.",
+     "alternativa": {
+      "mercado": "Menos de 2.5 goles",
+      "prob": 0.559
+     },
+     "confianza": "alta"
+    }
+   }
+  },
+  {
+   "id": 564815,
+   "competicion": "La Liga",
+   "competicion_codigo": "PD",
+   "fecha_utc": "2027-01-11T20:00:00Z",
+   "jornada": 19,
+   "local": "Sevilla FC",
+   "visitante": "RC Celta de Vigo",
+   "prediccion": {
+    "prob_1": 0.436,
+    "prob_X": 0.272,
+    "prob_2": 0.292,
+    "goles_esperados": [
+     1.469,
+     1.16
+    ],
+    "prob_over_2_5": 0.489,
+    "prob_btts": 0.535,
+    "marcadores": [
+     [
+      "1-1",
+      0.1295
+     ],
+     [
+      "1-0",
+      0.0994
+     ],
+     [
+      "2-1",
+      0.0903
+     ]
+    ],
+    "cuotas_justas": [
+     2.29,
+     3.68,
+     3.42
+    ],
+    "resumen": "Gana Sevilla FC (ligero favorito, 44%).",
+    "confianza": "alta"
+   },
+   "analisis": {
+    "fuerza_local": {
+     "ataque": 0.11,
+     "defensa": 0.004,
+     "neto": 0.114,
+     "peso": 48.9,
+     "fiable": true
+    },
+    "fuerza_visitante": {
+     "ataque": 0.011,
+     "defensa": 0.106,
+     "neto": 0.117,
+     "peso": 48.9,
+     "fiable": true
+    },
+    "forma_local": {
+     "pj": 5,
+     "g": 3,
+     "e": 2,
+     "p": 0,
+     "gf": 15,
+     "gc": 4,
+     "racha": [
+      "E",
+      "G",
+      "G",
+      "E",
+      "G"
+     ]
+    },
+    "forma_visitante": {
+     "pj": 5,
+     "g": 0,
+     "e": 1,
+     "p": 4,
+     "gf": 4,
+     "gc": 11,
+     "racha": [
+      "P",
+      "P",
+      "P",
+      "E",
+      "P"
+     ]
+    },
+    "cara_a_cara": [
+     {
+      "fecha": "2026-05-23",
+      "local": "RC Celta de Vigo",
+      "visitante": "Sevilla FC",
+      "goles_local": 1,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2026-01-12",
+      "local": "Sevilla FC",
+      "visitante": "RC Celta de Vigo",
+      "goles_local": 0,
+      "goles_visitante": 1
+     },
+     {
+      "fecha": "2025-05-10",
+      "local": "RC Celta de Vigo",
+      "visitante": "Sevilla FC",
+      "goles_local": 3,
+      "goles_visitante": 2
+     },
+     {
+      "fecha": "2024-12-14",
+      "local": "Sevilla FC",
+      "visitante": "RC Celta de Vigo",
+      "goles_local": 1,
+      "goles_visitante": 0
+     },
+     {
+      "fecha": "2024-03-17",
+      "local": "Sevilla FC",
+      "visitante": "RC Celta de Vigo",
+      "goles_local": 1,
+      "goles_visitante": 2
+     }
+    ],
+    "explicacion": "En fuerza de temporada están parejos (neto +0.11 vs +0.12). Sevilla FC juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.47 – 1.16; el modelo ve marcando más a Sevilla FC. En forma reciente pinta algo mejor Sevilla FC (3G-2E-0P vs 0G-1E-4P en 5).",
+    "recomendacion": null
+   }
+  }
+ ]
+}
