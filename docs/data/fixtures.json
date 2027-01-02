@@ -1,22 +1,12 @@
 {
- "actualizado": "2027-01-01T14:16:08+00:00",
+ "actualizado": "2027-01-02T12:52:14+00:00",
  "fixtures": [
-  {
-   "id": 560724,
-   "competicion_codigo": "PL",
-   "competicion": "Premier League",
-   "fecha_utc": "2027-01-01T20:00:00Z",
-   "estado": "TIMED",
-   "jornada": 19,
-   "local": "Leeds United FC",
-   "visitante": "Everton FC"
-  },
   {
    "id": 558473,
    "competicion_codigo": "SA",
    "competicion": "Serie A",
    "fecha_utc": "2027-01-02T11:30:00Z",
-   "estado": "TIMED",
+   "estado": "IN_PLAY",
    "jornada": 17,
    "local": "Cagliari Calcio",
    "visitante": "Genoa CFC"
@@ -880,6 +870,46 @@
    "jornada": 19,
    "local": "Sevilla FC",
    "visitante": "RC Celta de Vigo"
+  },
+  {
+   "id": 565914,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2027-01-12T17:30:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "RB Leipzig",
+   "visitante": "VfB Stuttgart"
+  },
+  {
+   "id": 565911,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2027-01-12T19:30:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "1. FSV Mainz 05",
+   "visitante": "TSG 1899 Hoffenheim"
+  },
+  {
+   "id": 565917,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2027-01-12T19:30:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "FC Augsburg",
+   "visitante": "Borussia Mönchengladbach"
+  },
+  {
+   "id": 565919,
+   "competicion_codigo": "BL1",
+   "competicion": "Bundesliga",
+   "fecha_utc": "2027-01-12T19:30:00Z",
+   "estado": "TIMED",
+   "jornada": 16,
+   "local": "1. FC Köln",
+   "visitante": "Borussia Dortmund"
   }
  ]
 }

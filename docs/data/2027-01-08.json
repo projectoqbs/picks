@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-08",
- "actualizado": "2027-01-01T14:16:11+00:00",
+ "actualizado": "2027-01-02T12:52:16+00:00",
  "partidos": [
   {
    "id": 565908,
@@ -23,7 +23,7 @@
     "marcadores": [
      [
       "2-0",
-      0.1061
+      0.106
      ],
      [
       "2-1",
@@ -47,14 +47,14 @@
      "ataque": 0.239,
      "defensa": 0.401,
      "neto": 0.64,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": 0.025,
      "defensa": 0.009,
      "neto": 0.034,
-     "peso": 42.9,
+     "peso": 42.8,
      "fiable": true
     },
     "forma_local": {
@@ -151,7 +151,7 @@
     "prob_2": 0.238,
     "goles_esperados": [
      1.145,
-     0.764
+     0.765
     ],
     "prob_over_2_5": 0.299,
     "prob_btts": 0.371,
@@ -162,7 +162,7 @@
      ],
      [
       "0-0",
-      0.1551
+      0.155
      ],
      [
       "1-1",
@@ -182,14 +182,14 @@
      "ataque": -0.037,
      "defensa": -0.04,
      "neto": -0.077,
-     "peso": 34.3,
+     "peso": 34.2,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.449,
      "defensa": 0.207,
      "neto": -0.242,
-     "peso": 48.9,
+     "peso": 48.8,
      "fiable": true
     },
     "forma_local": {
@@ -238,11 +238,11 @@
       "goles_visitante": 0
      }
     ],
-    "explicacion": "Elche CF es más fuerte de fondo (neto -0.08 vs -0.24): es más completo en general. Elche CF juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.15 – 0.76; el modelo ve marcando más a Elche CF. Pero ojo: en forma reciente Getafe CF llega mejor que Elche CF, así que puede estar más cerca de lo que dice el neto.",
+    "explicacion": "Elche CF es más fuerte de fondo (neto -0.08 vs -0.24): es más completo en general. Elche CF juega en casa (~+27% de ventaja, ya contada). Goles esperados: 1.15 – 0.77; el modelo ve marcando más a Elche CF. Pero ojo: en forma reciente Getafe CF llega mejor que Elche CF, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "Menos de 2.5 goles",
      "prob": 0.701,
-     "por_que": "Pocos goles esperados en total (1.15 + 0.76 = 1.91); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (70% al under).",
+     "por_que": "Pocos goles esperados en total (1.15 + 0.77 = 1.91); la defensa de Getafe CF aprieta. El modelo ve el partido cerrado (70% al under).",
      "alternativa": {
       "mercado": "Menos de 3.5 goles",
       "prob": 0.873

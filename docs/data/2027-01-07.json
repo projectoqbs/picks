@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-07",
- "actualizado": "2027-01-01T14:16:11+00:00",
+ "actualizado": "2027-01-02T12:52:16+00:00",
  "partidos": [
   {
    "id": 558460,
@@ -47,14 +47,14 @@
      "ataque": 0.038,
      "defensa": -0.201,
      "neto": -0.163,
-     "peso": 38.5,
+     "peso": 38.4,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.072,
      "defensa": -0.099,
      "neto": -0.17,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
@@ -148,7 +148,7 @@
     "marcadores": [
      [
       "1-0",
-      0.1627
+      0.1626
      ],
      [
       "2-0",
@@ -172,14 +172,14 @@
      "ataque": 0.17,
      "defensa": 0.325,
      "neto": 0.495,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "fuerza_visitante": {
      "ataque": -0.225,
      "defensa": -0.029,
      "neto": -0.253,
-     "peso": 48.2,
+     "peso": 48.1,
      "fiable": true
     },
     "forma_local": {
@@ -273,30 +273,30 @@
    "prediccion": {
     "prob_1": 0.382,
     "prob_X": 0.257,
-    "prob_2": 0.361,
+    "prob_2": 0.36,
     "goles_esperados": [
-     1.639,
-     1.591
+     1.638,
+     1.587
     ],
-    "prob_over_2_5": 0.626,
-    "prob_btts": 0.654,
+    "prob_over_2_5": 0.625,
+    "prob_btts": 0.653,
     "marcadores": [
      [
       "1-1",
-      0.1153
+      0.1155
      ],
      [
       "2-1",
-      0.0845
+      0.0846
      ],
      [
       "1-2",
-      0.0821
+      0.082
      ]
     ],
     "cuotas_justas": [
      2.62,
-     3.89,
+     3.88,
      2.77
     ],
     "resumen": "Partido parejo. se esperan goles (+2.5). ambos marcan.",
@@ -304,17 +304,17 @@
    },
    "analisis": {
     "fuerza_local": {
-     "ataque": 0.15,
-     "defensa": -0.021,
+     "ataque": 0.149,
+     "defensa": -0.02,
      "neto": 0.129,
-     "peso": 50.0,
+     "peso": 49.9,
      "fiable": true
     },
     "fuerza_visitante": {
-     "ataque": 0.199,
-     "defensa": 0.06,
-     "neto": 0.259,
-     "peso": 50.0,
+     "ataque": 0.197,
+     "defensa": 0.061,
+     "neto": 0.258,
+     "peso": 49.9,
      "fiable": true
     },
     "forma_local": {
@@ -387,11 +387,11 @@
     "explicacion": "Newcastle United FC es más fuerte de fondo (neto +0.26 vs +0.13): ataca ~22% más que el promedio. Manchester United FC juega en casa (~+17% de ventaja, ya contada). Goles esperados: 1.64 – 1.59; el modelo ve marcando más a Manchester United FC. Pero ojo: en forma reciente Manchester United FC llega mejor que Newcastle United FC, así que puede estar más cerca de lo que dice el neto.",
     "recomendacion": {
      "mercado": "Ambos marcan: Sí",
-     "prob": 0.654,
+     "prob": 0.653,
      "por_que": "El modelo espera que los dos equipos marquen: goles esperados 1.64 y 1.59. Probabilidad: 65%.",
      "alternativa": {
       "mercado": "Más de 1.5 goles",
-      "prob": 0.845
+      "prob": 0.844
      },
      "confianza": "alta"
     }
